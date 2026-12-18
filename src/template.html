@@ -916,7 +916,39 @@ function fwSvg(kind){
   const T=(x,y,t,cls='ft',an='middle')=>{ const ls=String(t).split('|'); return `<text x="${x}" y="${y-(ls.length-1)*7}" class="${cls}" text-anchor="${an}">${ls.map((l,i)=>`<tspan x="${x}" dy="${i?14:0}">${escH(l)}</tspan>`).join('')}</text>`; };
   const B=(x,y,w,h,t,acc)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" class="${acc?'bxa':'bx'}"/>`+T(x+w/2,y+h/2+4,t,acc?'ft fb':'ft');
   let g='', H=170;
+  if(kind.includes(':')){
+    const type=kind.slice(0,kind.indexOf(':'));
+    const it=kind.slice(kind.indexOf(':')+1).split(';').map(x=>({acc:x.startsWith('*'), t:x.replace(/^\*/,'')}));
+    if(type==='chain'){
+      const n=it.length;
+      if(n<=3){ const w=(312-(n-1)*14)/n; it.forEach((o,i)=>{ const x=4+i*(w+14); g+=B(x,60,w,46,o.t,o.acc); if(i<n-1) g+=A(x+w,83,x+w+12,83); }); }
+      else { H=Math.max(170,12+n*34); it.forEach((o,i)=>{ const y=8+i*34; g+=B(70,y,180,26,o.t.replace('|',' '),o.acc); if(i<n-1) g+=A(160,y+26,160,y+33); }); }
+    } else if(type==='cols'){
+      it.forEach((o,i)=>{ const x=8+i*104; g+=T(x+48,18,o.t,'ft fb')+`<rect x="${x}" y="26" width="96" height="134" rx="10" class="bx"/>`; const k=i===1?3:2; for(let j=0;j<k;j++) g+=`<rect x="${x+12}" y="${38+j*26}" width="72" height="18" rx="5" class="${i===1?'bxa':'dotm'}"/>`; if(i===1) g+=T(x+48,140,'maks 3','fts'); });
+    } else if(type==='tri'){
+      g+=`<path d="M160 52L92 124M160 52L228 124M120 136H200" class="fl"/>`;
+      [[160,36],[78,136],[242,136]].forEach(([x,y],i)=>g+=`<circle cx="${x}" cy="${y}" r="32" class="bx"/>`+T(x,y+4,it[i].t,'ftm'));
+      g+=T(160,104,it[3].t,'ft fb');
+    } else if(type==='grid2'){
+      const [cA,cB,rA,rB,...cells]=it;
+      g+=T(129,18,cA.t,'fts')+T(249,18,cB.t,'fts')+T(64,58,rA.t,'fts','end')+T(64,120,rB.t,'fts','end');
+      cells.forEach((o,i)=>{ g+=B(72+(i%2)*120,28+Math.floor(i/2)*62,114,56,o.t,o.acc); });
+    }
+    return `<svg class="fwd" viewBox="0 0 320 ${H}" aria-hidden="true">${mk}${g}</svg>`;
+  }
   switch(kind){
+    case 'funnel': {
+      const st=[['Bertanya',100],['Dihubungi',60],['Penawaran',25],['Bayar',10]];
+      st.forEach(([t,n],i)=>{ const w=220-i*46, x=128-w/2, y=14+i*36; g+=`<rect x="${x}" y="${y}" width="${w}" height="30" rx="6" class="${i===3?'bxa':'bx'}"/>`+T(x+w/2,y+20,t,i===3?'ft fb':'ft')+T(282,y+20,String(n),'ft','end'); });
+      g+=T(300,166,'mana yang paling bocor?','fts','end')+T(282,8,'orang','fts','end');
+      break; }
+    case 'onepage': {
+      H=196;
+      [['Sebelum',['1. Sasaran','2. Pesan','3. Media']],['Selama',['4. Kumpulkan|kontak','5. Rawat','6. Jual']],['Sesudah',['7. Pengalaman','8. Nilai|seumur','9. Rujukan']]].forEach(([h,cs],c)=>{
+        const x=8+c*104; g+=T(x+48,16,h,'ft fb'); cs.forEach((t,r)=>{ g+=B(x,26+r*56,96,48,t,false); }); if(c<2) g+=A(x+96,106,x+106,106);
+      });
+      break; }
+
     case 'whys': {
       const lab=['Masalah','Kenapa?','Kenapa?','Kenapa?','Akar sebab'];
       lab.forEach((t,i)=>{ const x=8+i*56, y=8+i*32; g+=B(x,y,80,24,t,i===4); if(i<4) g+=P(`M${x+20} ${y+24}V${y+44}H${x+54}`); });
