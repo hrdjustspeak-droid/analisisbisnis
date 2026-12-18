@@ -474,7 +474,7 @@
     1
    ],
    "name": "Ukuran kerja atau capaian tidak jelas",
-   "tool": "Angka pendahulu: telusuri mundur dari hasil",
+   "tool": "Leading indicators: telusuri mundur dari hasil",
    "when": "Orang sibuk tapi tidak ada yang tahu siapa berhasil, angka yang dipantau cuma hasil akhir, dan masalah baru ketahuan setelah omzet atau laba turun.",
    "steps": [
     "Mulai dari hasil yang kamu mau, misalnya omzet, pesanan tepat waktu, atau pelanggan yang kembali.",

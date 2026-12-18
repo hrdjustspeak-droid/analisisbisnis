@@ -972,7 +972,7 @@ function fwSvg(kind){
       lab.forEach(([t,a],i)=>{ g+=B(xs[i],64,68,44,t,a); });
       [3,2,1].forEach(i=>{ const x1=xs[i]+20, x2=xs[i-1]+48; g+=P(`M${x1} 64C${x1-6} 40 ${x2+6} 40 ${x2} 62`); });
       g+=T(160,22,'apa yang menghasilkan ini?','fts')+T(160,36,'tanya terus, mundur ke kiri','fts');
-      g+=`<path d="M8 118V126H150V118" class="fl"/>`+T(79,142,'masuk scorecard','ft fb')+T(79,156,'(angka pendahulu)','fts')+T(280,134,'hasil','fts');
+      g+=`<path d="M8 118V126H150V118" class="fl"/>`+T(79,142,'masuk scorecard','ft fb')+T(79,156,'(leading indicators)','fts')+T(280,134,'hasil','fts');
       g+=`<rect x="4" y="62" width="152" height="48" rx="10" fill="none" stroke="var(--brand-ink)" stroke-width="1.5" stroke-dasharray="4 3"/>`;
       break; }
     case 'culture': {
