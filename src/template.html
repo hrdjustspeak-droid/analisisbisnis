@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Peta Level Masalah · Bisa Academy</title>
-<meta name="claude:search" content="Alat belajar interaktif Bisa Academy untuk membedakan masalah operasional, manajerial, dan strategis dengan tiga parameter: Horizon, Batas, dan Reversibilitas. Peserta berlatih dengan 242 kasus bisnis, melihat rekap akurasi, dan mengaudit masalahnya sendiri untuk tahu apa yang harus didelegasikan, dipegang, atau dieskalasikan. Tampilan navy dengan header gelap, kartu putih, dan tab.">
+<meta name="claude:search" content="Alat belajar Bisa Academy untuk menentukan siapa yang harus memegang sebuah masalah bisnis: urusan harian, antarbagian, atau arah usaha. Peserta menjawab tiga pertanyaan sederhana (berapa lama dampaknya, siapa yang kena, bisa dibalikin atau tidak) pada 242 kasus, lalu mengecek masalahnya sendiri untuk tahu apa yang perlu diserahkan, dipegang, atau dinaikkan. Tampilan navy dengan header gelap dan tab.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -60,7 +60,7 @@ h2{font-size:20px;font-weight:600;letter-spacing:-.01em;margin:0 0 6px} h3{font-
 .l2{background:var(--str-soft);border-left:4px solid var(--str)}
 .src{font-size:12px;color:var(--muted);margin-top:8px}
 /* max rule visual */
-.maxrule{display:grid;grid-template-columns:110px 1fr;gap:8px 12px;align-items:center;margin:12px 0}
+.maxrule{display:grid;grid-template-columns:130px 1fr;gap:8px 12px;align-items:center;margin:12px 0}
 .bar{height:22px;border-radius:6px;background:var(--track);position:relative;overflow:hidden}
 .bar i{position:absolute;inset:0 auto 0 0;border-radius:6px}
 .arrow{font-weight:700}
@@ -158,11 +158,11 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 <header><div class="wrap">
   <a class="logo" href="https://bisa-academy.site.je/" aria-label="BISA Academy"><svg viewBox="0 0 392 190" aria-hidden="true"><use href="#wm"></use></svg><small>academy</small></a>
   <h1>Peta Level Masalah</h1>
-  <p>Masalah ini milik siapa: operasional, manajerial, atau strategis?</p>
+  <p>Cek dulu: masalah ini harusnya dipegang siapa?</p>
   <nav>
     <button data-tab="kerangka" class="on">Kerangka</button>
     <button data-tab="latihan">Latihan</button>
-    <button data-tab="audit">Audit Diri</button>
+    <button data-tab="audit">Cek Diri</button>
     <button data-tab="rekap">Rekap</button>
   </nav>
 </div></header>
@@ -171,98 +171,70 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 <!-- KERANGKA -->
 <section id="kerangka" class="on">
   <div class="card">
-    <div class="muted small">Prinsip pertama</div>
-    <p class="principle">Masalah diselesaikan oleh <em>level terendah</em> yang bisa <em>melihat seluruh konsekuensinya</em> dan <em>sanggup menanggung akibatnya</em>.</p>
-    <p class="muted small" style="margin:0">Level ditentukan oleh <b>sifat</b> masalah, bukan <b>topiknya</b>. "Retur tinggi" tidak otomatis operasional; "karyawan resign" tidak otomatis manajerial.</p>
+    <p class="principle">Serahkan masalah ke orang <em>paling bawah</em> yang paham akibatnya dan sanggup menanggungnya kalau salah.</p>
+    <p class="muted" style="margin:0">Yang menentukan bukan topiknya, tapi seberapa besar akibatnya. Karyawan resign bisa urusan kecil, bisa juga urusan owner.</p>
   </div>
 
   <div class="card">
-    <h2>Tiga parameter</h2>
-    <p class="muted small">Nilai setiap masalah dengan tiga pertanyaan ini.</p>
+    <h2>Cek pakai 3 pertanyaan</h2>
     <div class="params">
       <div class="param">
-        <div class="q">1. Horizon<br><span class="muted small">Berapa lama sampai dampaknya terasa penuh?</span></div>
-        <div class="scale">
-          <div class="l0">Hari sampai minggu</div>
-          <div class="l1">Bulan sampai ±1 tahun</div>
-          <div class="l2">Bertahun-tahun</div>
-        </div>
-        <div class="src">Jaques: time-span of discretion</div>
+        <div class="q">1. Berapa lama dampaknya?</div>
+        <div class="scale"><div class="l0">Hari atau minggu</div><div class="l1">Beberapa bulan</div><div class="l2">Bertahun-tahun</div></div>
       </div>
       <div class="param">
-        <div class="q">2. Batas<br><span class="muted small">Batas apa yang dilintasi?</span></div>
-        <div class="scale">
-          <div class="l0">Di dalam satu tim</div>
-          <div class="l1">Lintas fungsi atau departemen</div>
-          <div class="l2">Posisi perusahaan terhadap pasar, mitra kunci, pemodal, atau keberlangsungan</div>
-        </div>
-        <div class="src">Ansoff: operating, administrative, strategic</div>
+        <div class="q">2. Siapa yang kena?</div>
+        <div class="scale"><div class="l0">Satu tim saja</div><div class="l1">Beberapa bagian sekaligus</div><div class="l2">Pelanggan besar, mitra, investor, atau nasib usaha</div></div>
       </div>
       <div class="param">
-        <div class="q">3. Reversibilitas<br><span class="muted small">Seberapa mahal kalau salah, dan bisa dibatalkan?</span></div>
-        <div class="scale">
-          <div class="l0">Murah, mudah diulang</div>
-          <div class="l1">Biaya sedang atau ada preseden kecil</div>
-          <div class="l2">Mahal, sulit ditarik, atau preseden besar</div>
-        </div>
-        <div class="src">Grove: irreversible and precedent-setting calls escalate</div>
+        <div class="q">3. Kalau salah, bisa dibalikin?</div>
+        <div class="scale"><div class="l0">Gampang dan murah</div><div class="l1">Lumayan repot</div><div class="l2">Susah, mahal, atau jadi patokan ke depan</div></div>
       </div>
     </div>
+    <div class="legend" style="margin-top:12px"><span><i style="background:var(--op)"></i>Operasional: urusan harian</span><span><i style="background:var(--man)"></i>Manajerial: urusan antarbagian</span><span><i style="background:var(--str)"></i>Strategis: urusan arah usaha</span></div>
   </div>
 
   <div class="card">
-    <h2>Aturan baca: ambil skor tertinggi</h2>
-    <p class="muted small">Jangan dirata-rata. Satu parameter yang tinggi sudah cukup menaikkan level.</p>
+    <h2>Ambil jawaban yang paling tinggi</h2>
+    <p class="muted" style="margin-top:0">Jangan dirata-rata. Satu jawaban tinggi sudah cukup.</p>
     <div class="maxrule">
-      <div>Horizon</div><div class="bar"><i style="width:33%;background:var(--op)"></i></div>
-      <div>Batas</div><div class="bar"><i style="width:100%;background:var(--str)"></i></div>
-      <div>Reversibilitas</div><div class="bar"><i style="width:66%;background:var(--man)"></i></div>
-      <div class="arrow">Level</div><div><span class="pill" style="background:var(--str);color:var(--on-brand)">Strategis</span></div>
+      <div>Lama dampak</div><div class="bar"><i style="width:33%;background:var(--op)"></i></div>
+      <div>Yang kena</div><div class="bar"><i style="width:100%;background:var(--str)"></i></div>
+      <div>Bisa dibalikin</div><div class="bar"><i style="width:66%;background:var(--man)"></i></div>
+      <div class="arrow">Hasilnya</div><div><span class="pill" style="background:var(--str);color:var(--on-brand)">Strategis</span></div>
     </div>
-    <p class="small" style="margin:0">Contoh: retur tinggi biasanya operasional. Tapi kalau penyebabnya kualitas produk yang mulai viral dan mengancam merek, sumbu <b>Batas</b> naik ke level pasar, dan masalahnya menjadi strategis.</p>
-    <p class="small muted" style="margin:8px 0 0">Ambang bersifat relatif terhadap ukuran perusahaan. Satu outlet rugi di jaringan 12 outlet berbeda dengan satu outlet rugi dari 2 outlet.</p>
+    <p style="margin:0">Barang retur biasanya urusan harian. Tapi kalau produknya cacat dan mulai viral, yang kena sudah pasar. Jadinya urusan strategis.</p>
+    <p class="muted" style="margin:8px 0 0">Ukuran usaha juga ngaruh. Satu cabang rugi dari 12 cabang beda dengan satu dari 2.</p>
   </div>
 
   <div class="card">
-    <h2>Filter sistem: masalah berulang</h2>
-    <div class="flowrow"><span class="node k">Masalah muncul lagi?</span></div>
-    <div class="flowrow" style="padding-left:14px">
-      <span>↳</span><span class="node">Penyebab internal dan terstruktur</span><span>→</span>
-      <span class="node" style="border-color:var(--man)">Buat sistemnya sekali, lalu turunkan</span>
-    </div>
-    <div class="flowrow" style="padding-left:14px">
-      <span>↳</span><span class="node">Penyebab eksternal di pasar</span><span>→</span>
-      <span class="node" style="border-color:var(--str)">Sinyal strategis, sistem internal tidak cukup</span>
-    </div>
-    <p class="small muted" style="margin:8px 0 0">Jembatan ke E-Myth: entrepreneur membangun sistem, manager memeliharanya, technician menjalankannya.</p>
-  </div>
-
-  <div class="card">
-    <h2>Lalu apa yang harus dilakukan?</h2>
-    <p class="muted small">Bandingkan level masalah dengan level orang yang sedang memegangnya.</p>
+    <h2>Terus, harus diapakan?</h2>
+    <p class="muted" style="margin-top:0">Bandingkan level masalahnya dengan posisimu.</p>
     <div class="verdicts">
-      <div class="vbox" style="background:var(--op-soft)"><b>Delegasikan</b><span class="small">Level masalah di bawah levelmu. Serahkan, atau buatkan sistemnya. Tanyakan: kenapa aku yang memegang ini?</span></div>
-      <div class="vbox" style="background:var(--brand-soft)"><b>Pegang</b><span class="small">Level masalah sesuai levelmu. Lindungi waktumu untuk ini.</span></div>
-      <div class="vbox" style="background:var(--str-soft)"><b>Eskalasikan</b><span class="small">Level masalah di atas levelmu. Naikkan ke atas, sambil tetap mengeksekusi bagianmu.</span></div>
+      <div class="vbox" style="background:var(--op-soft)"><b>Serahkan</b><span class="small">Di bawah levelmu. Kenapa masih kamu yang pegang?</span></div>
+      <div class="vbox" style="background:var(--brand-soft)"><b>Pegang</b><span class="small">Pas dengan levelmu. Kasih waktu terbaikmu.</span></div>
+      <div class="vbox" style="background:var(--str-soft)"><b>Naikkan</b><span class="small">Di atas levelmu. Lapor ke atas, bagianmu tetap dikerjakan.</span></div>
     </div>
   </div>
 
   <div class="card">
-    <h2>Seberapa lepas delegasinya: task-relevant maturity</h2>
-    <p class="muted small">Level masalah menentukan siapa yang memegang. Kematangan orang itu pada tugas spesifik menentukan seberapa lepas kamu menyerahkannya (Grove).</p>
+    <h2>Masalahnya muncul terus?</h2>
+    <div class="flowrow"><span class="node">Sebabnya dari dalam</span><span>→</span><span class="node" style="border-color:var(--man)">Bikin aturannya sekali, lalu serahkan</span></div>
+    <div class="flowrow"><span class="node">Sebabnya dari pasar</span><span>→</span><span class="node" style="border-color:var(--str)">Tanda arah usaha perlu dicek</span></div>
+  </div>
+
+  <div class="card">
+    <h2>Seberapa lepas nyerahinnya?</h2>
+    <p class="muted" style="margin-top:0">Tergantung seberapa siap orangnya untuk tugas itu.</p>
     <table>
-      <tr><th>Kematangan</th><th>Gaya</th><th>"Your call"?</th></tr>
-      <tr><td>Rendah</td><td>Arahan jelas, checkpoint rapat</td><td>Belum. Putuskan bersama</td></tr>
-      <tr><td>Sedang</td><td>Dia mengusulkan, kamu menguji</td><td>Ya, untuk keputusan yang reversibel</td></tr>
-      <tr><td>Tinggi</td><td>Lepas, pantau lewat hasil</td><td>Ya, kecuali yang tidak reversibel atau menciptakan preseden</td></tr>
+      <tr><td><b>Belum siap</b></td><td>Kasih arahan jelas, cek sering, putuskan bareng.</td></tr>
+      <tr><td><b>Lumayan siap</b></td><td>Dia usul, kamu cek. Boleh putus sendiri kalau gampang dibalikin.</td></tr>
+      <tr><td><b>Sudah siap</b></td><td>Lepas, lihat hasilnya. Kecuali keputusan yang susah dibalikin.</td></tr>
     </table>
   </div>
 
-  <div class="card">
-    <h3>Rujukan</h3>
-    <p class="small muted" style="margin:0">Elliott Jaques, <i>Requisite Organization</i> · H. Igor Ansoff, <i>Corporate Strategy</i> · Herbert A. Simon, <i>The New Science of Management Decision</i> · Andrew S. Grove, <i>High Output Management</i> · Ram Charan dkk., <i>The Leadership Pipeline</i> · Michael E. Gerber, <i>The E-Myth Revisited</i> · Richard Rumelt, <i>Good Strategy Bad Strategy</i>. Ambang horizon adalah heuristik, bukan hukum.</p>
-    <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" data-go="latihan">Mulai latihan →</button><button class="btn" data-go="audit">Audit masalahku sendiri</button></div>
-  </div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><button class="btn primary" data-go="latihan">Mulai latihan →</button><button class="btn" data-go="audit">Cek masalahku sendiri</button></div>
+  <details class="small muted"><summary>Dasar teori</summary><p>Diolah dari Elliott Jaques (<i>Requisite Organization</i>), Igor Ansoff (<i>Corporate Strategy</i>), Herbert Simon, dan Andy Grove (<i>High Output Management</i>). Batas waktu dampak adalah patokan kasar, bukan hukum pasti.</p></details>
 </section>
 
 <!-- LATIHAN -->
@@ -279,15 +251,15 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div class="chips" id="chips"></div>
     <div class="scenario" id="scen"></div>
 
-    <div class="qrow"><div class="lab"><b>Horizon</b><span>Berapa lama dampaknya terasa penuh?</span></div>
-      <div class="seg" data-k="h"><button data-v="0">Operasional</button><button data-v="1">Manajerial</button><button data-v="2">Strategis</button></div></div>
-    <div class="qrow"><div class="lab"><b>Batas</b><span>Batas apa yang dilintasi?</span></div>
-      <div class="seg" data-k="b"><button data-v="0">Operasional</button><button data-v="1">Manajerial</button><button data-v="2">Strategis</button></div></div>
-    <div class="qrow"><div class="lab"><b>Reversibilitas</b><span>Seberapa mahal kalau salah?</span></div>
-      <div class="seg" data-k="r"><button data-v="0">Operasional</button><button data-v="1">Manajerial</button><button data-v="2">Strategis</button></div></div>
-    <div class="qrow"><div class="lab"><b>Tindakan</b><span id="askLab">Untuk penanya</span></div>
-      <div class="seg" data-k="v"><button data-v="Delegasikan" class="vb0">Delegasikan</button><button data-v="Pegang">Pegang</button><button data-v="Eskalasikan">Eskalasikan</button></div></div>
-    <div class="derived" id="derived">Level menurutmu: <b>–</b></div>
+    <div class="qrow"><div class="lab"><b>Berapa lama dampaknya?</b></div>
+      <div class="seg" data-k="h"><button data-v="0">Hari–minggu</button><button data-v="1">Beberapa bulan</button><button data-v="2">Bertahun-tahun</button></div></div>
+    <div class="qrow"><div class="lab"><b>Siapa yang kena?</b></div>
+      <div class="seg" data-k="b"><button data-v="0">Satu tim</button><button data-v="1">Beberapa bagian</button><button data-v="2">Pasar, mitra, investor, nasib usaha</button></div></div>
+    <div class="qrow"><div class="lab"><b>Kalau salah, bisa dibalikin?</b></div>
+      <div class="seg" data-k="r"><button data-v="0">Gampang</button><button data-v="1">Lumayan repot</button><button data-v="2">Susah dibalikin</button></div></div>
+    <div class="qrow"><div class="lab"><b>Harus diapakan?</b><span id="askLab"></span></div>
+      <div class="seg" data-k="v"><button data-v="Delegasikan">Serahkan</button><button data-v="Pegang">Pegang</button><button data-v="Eskalasikan">Naikkan</button></div></div>
+    <div class="derived" id="derived"></div>
 
     <div class="reveal" id="reveal">
       <div class="res" id="res"></div>
@@ -304,51 +276,45 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
       </div>
     </div>
   </div>
-  <p class="small muted">Pintasan: <kbd>1</kbd>–<kbd>3</kbd> isi parameter berikutnya, <kbd>Enter</kbd> cek atau lanjut.</p>
+  <p class="small muted">Pintasan: tombol <kbd>1</kbd>–<kbd>3</kbd> untuk menjawab, <kbd>Enter</kbd> untuk cek atau lanjut.</p>
 </section>
 
 <!-- AUDIT DIRI -->
 <section id="audit">
   <div class="card">
-    <h2>Audit diri: kamu bekerja di level yang mana?</h2>
-    <p class="muted small" style="margin:0 0 10px">Masukkan 5–10 masalah yang paling menyita waktumu minggu ini. Nilai setiap masalah dengan tiga parameter, lalu lihat berapa banyak waktumu yang dipakai di bawah, sesuai, atau di atas levelmu.</p>
-    <ol class="steps muted">
-      <li>Tentukan levelmu sendiri.</li>
-      <li>Tulis masalahnya dan perkiraan jam per minggu.</li>
-      <li>Skor Horizon, Batas, Reversibilitas. Level = skor tertinggi.</li>
-      <li>Pilih maksimal tiga tindakan untuk minggu depan.</li>
-    </ol>
+    <h2>Waktumu habis di level mana?</h2>
+    <p class="muted" style="margin:0">Tulis 5–10 hal yang paling makan waktumu minggu ini, lalu nilai satu per satu.</p>
   </div>
 
   <div class="card">
     <div class="form-grid">
-      <div><b>Levelku</b></div>
+      <div><b>Posisiku</b></div>
       <div class="seg sm" id="aMyLvl"><button data-v="0">Operasional</button><button data-v="1">Manajerial</button><button data-v="2">Strategis</button></div>
       <div></div>
-      <div class="hint" style="margin-top:-4px">Operasional: menjalankan pekerjaan atau memimpin satu tim kecil. Manajerial: mengelola lintas tim atau satu fungsi. Strategis: pemilik, direksi, atau pimpinan unit bisnis.</div>
+      <div class="hint" style="margin-top:-4px">Operasional: staf atau ketua tim kecil. Manajerial: pegang beberapa tim atau satu bagian. Strategis: owner, direksi, pimpinan.</div>
     </div>
   </div>
 
   <div class="card" id="auditForm">
     <h3 id="aFormTitle">Tambah masalah</h3>
     <div class="form-grid">
-      <div><b>Masalah</b></div>
-      <div><textarea id="aText" maxlength="400" placeholder="Contoh: Saya memeriksa laporan kas tiap toko setiap Senin."></textarea></div>
+      <div><b>Masalahnya</b></div>
+      <div><textarea id="aText" maxlength="400" placeholder="Contoh: Tiap Senin aku cek laporan kas semua toko."></textarea></div>
       <div><b>Jam per minggu</b></div>
       <div><input type="number" id="aHours" min="0" max="80" step="0.5" placeholder="mis. 3" style="max-width:140px"></div>
     </div>
-    <div class="qrow"><div class="lab"><b>Horizon</b><span>Berapa lama dampaknya terasa penuh?</span></div>
-      <div><div class="seg" data-a="h"><button data-v="0">Hari–minggu</button><button data-v="1">Bulan–±1 tahun</button><button data-v="2">Bertahun-tahun</button></div></div></div>
-    <div class="qrow"><div class="lab"><b>Batas</b><span>Batas apa yang dilintasi?</span></div>
-      <div><div class="seg" data-a="b"><button data-v="0">Satu tim</button><button data-v="1">Lintas fungsi</button><button data-v="2">Pasar, mitra kunci, pemodal, keberlangsungan</button></div></div></div>
-    <div class="qrow"><div class="lab"><b>Reversibilitas</b><span>Seberapa mahal kalau salah?</span></div>
-      <div><div class="seg" data-a="r"><button data-v="0">Murah, mudah diulang</button><button data-v="1">Sedang, preseden kecil</button><button data-v="2">Mahal, sulit ditarik</button></div></div></div>
-    <div class="qrow"><div class="lab"><b>Berulang?</b><span>Muncul lagi dan lagi?</span></div>
-      <div><div class="seg sm" data-a="rep"><button data-v="0">Tidak</button><button data-v="1">Ya, penyebab internal</button><button data-v="2">Ya, penyebab eksternal (pasar)</button></div></div></div>
-    <div class="qrow" id="aTrmRow" style="display:none"><div class="lab"><b>Calon penerima</b><span>Kematangan dia pada tugas ini</span></div>
-      <div><div class="seg sm" data-a="trm"><button data-v="0">Rendah</button><button data-v="1">Sedang</button><button data-v="2">Tinggi</button><button data-v="-1">Belum ada orangnya</button></div></div></div>
+    <div class="qrow"><div class="lab"><b>Berapa lama dampaknya?</b></div>
+      <div><div class="seg" data-a="h"><button data-v="0">Hari–minggu</button><button data-v="1">Beberapa bulan</button><button data-v="2">Bertahun-tahun</button></div></div></div>
+    <div class="qrow"><div class="lab"><b>Siapa yang kena?</b></div>
+      <div><div class="seg" data-a="b"><button data-v="0">Satu tim</button><button data-v="1">Beberapa bagian</button><button data-v="2">Pasar, mitra, investor, nasib usaha</button></div></div></div>
+    <div class="qrow"><div class="lab"><b>Kalau salah, bisa dibalikin?</b></div>
+      <div><div class="seg" data-a="r"><button data-v="0">Gampang</button><button data-v="1">Lumayan repot</button><button data-v="2">Susah dibalikin</button></div></div></div>
+    <div class="qrow"><div class="lab"><b>Muncul terus?</b></div>
+      <div><div class="seg sm" data-a="rep"><button data-v="0">Tidak</button><button data-v="1">Ya, sebabnya dari dalam</button><button data-v="2">Ya, sebabnya dari pasar</button></div></div></div>
+    <div class="qrow" id="aTrmRow" style="display:none"><div class="lab"><b>Orang yang mau kamu serahi, seberapa siap?</b></div>
+      <div><div class="seg sm" data-a="trm"><button data-v="0">Belum siap</button><button data-v="1">Lumayan</button><button data-v="2">Sudah siap</button><button data-v="-1">Belum ada orangnya</button></div></div></div>
 
-    <div class="livebox" id="aLive">Isi levelmu dan tiga parameter untuk melihat hasilnya.</div>
+    <div class="livebox" id="aLive"></div>
     <div class="actions">
       <button class="btn" id="aCancel" style="display:none">Batal</button>
       <span></span>
@@ -358,20 +324,20 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 
   <div class="card">
     <div class="top" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
-      <h3 style="margin:0">Ringkasan waktu</h3>
+      <h3 style="margin:0">Ringkasan</h3>
       <div class="noprint" style="display:flex;gap:6px;flex-wrap:wrap">
-        <button class="btn" id="aCopy">Salin ringkasan</button>
+        <button class="btn" id="aCopy">Salin</button>
         <button class="btn" id="aPrint">Cetak / PDF</button>
       </div>
     </div>
     <p class="msg" id="aSumMsg" style="display:none" role="status"></p>
     <textarea id="aCopyBox" readonly style="display:none;margin-top:10px;min-height:140px;font-size:13px"></textarea>
-    <div id="aSummary"><p class="muted small">Belum ada masalah yang dinilai.</p></div>
+    <div id="aSummary"></div>
   </div>
 
   <div class="card">
-    <h3>Tindakan minggu depan <span class="muted small" id="aPickCount"></span></h3>
-    <div id="aPicks"><p class="muted small">Tandai maksimal tiga masalah dengan tombol <b>Jadikan tindakan</b>.</p></div>
+    <h3>3 hal untuk minggu depan <span class="muted small" id="aPickCount"></span></h3>
+    <div id="aPicks"></div>
   </div>
 
   <div class="card">
@@ -379,23 +345,23 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <p class="msg" id="aListMsg" style="display:none" role="status"></p>
     <div class="items" id="aList"></div>
   </div>
-  <button class="btn noprint" id="aReset">Hapus semua data audit</button>
-  <p class="small muted noprint">Data audit hanya tersimpan di browser ini.</p>
+  <button class="btn noprint" id="aReset">Hapus semua</button>
+  <p class="small muted noprint">Data ini hanya tersimpan di browser ini.</p>
 </section>
 
 <!-- REKAP -->
 <section id="rekap">
   <div class="stats" id="stats"></div>
   <div class="card">
-    <h3>Akurasi per parameter</h3>
+    <h3>Pertanyaan mana yang paling sering benar?</h3>
     <div id="perParam"></div>
   </div>
   <div class="card">
-    <h3>Kecenderunganmu</h3>
+    <h3>Kebiasaanmu</h3>
     <div id="bias"></div>
   </div>
   <div class="card">
-    <h3>Akurasi per level masalah</h3>
+    <h3>Benar per level</h3>
     <div id="perLevel"></div>
   </div>
   <button class="btn" id="reset">Hapus riwayat latihan</button>
@@ -408,7 +374,9 @@ const CASES = /*__DATA__*/[];
 const L = ['Operasional','Manajerial','Strategis'];
 const LC = ['var(--op)','var(--man)','var(--str)'];
 const LCI = ['var(--op-ink)','var(--man-ink)','var(--str-ink)'];
-const PN = {h:'Horizon',b:'Batas',r:'Reversibilitas'};
+const PN = {h:'Lama dampak',b:'Yang kena',r:'Bisa dibalikin'};
+const OPT = {h:['Hari–minggu','Beberapa bulan','Bertahun-tahun'], b:['Satu tim','Beberapa bagian','Pasar, mitra, investor, nasib usaha'], r:['Gampang','Lumayan repot','Susah dibalikin']};
+const VL = {Delegasikan:'Serahkan', Pegang:'Pegang', Eskalasikan:'Naikkan'};
 const KEY = 'plm-history-v1';
 
 let hist = {};
@@ -463,9 +431,9 @@ function nextCase(){
   card.querySelectorAll('.qrow,.actions').forEach(e=>e.style.display='');
   document.getElementById('derived').style.display='';
   document.getElementById('chips').innerHTML =
-    `<span class="chip">#${cur.id}</span><span class="chip">${cur.ind}</span><span class="chip">${cur.size}</span><span class="chip ask">Penanya: ${cur.asker} (level ${L[cur.al].toLowerCase()})</span>`;
+    `<span class="chip">#${cur.id}</span><span class="chip">${cur.ind}</span><span class="chip">${cur.size}</span><span class="chip ask">Yang bertanya: ${cur.asker} (${L[cur.al].toLowerCase()})</span>`;
   document.getElementById('scen').textContent = cur.q;
-  document.getElementById('askLab').textContent = `Untuk ${cur.asker}`;
+  document.getElementById('askLab').textContent = `Kalau kamu ${cur.asker}`;
   updateDerived();
 }
 
@@ -481,8 +449,8 @@ document.querySelectorAll('#caseCard .seg').forEach(seg=>{
 function updateDerived(){
   const have = ['h','b','r'].filter(k=>k in ans);
   const d=document.getElementById('derived');
-  if(have.length===3){ const m=Math.max(ans.h,ans.b,ans.r); d.innerHTML=`Level menurutmu (skor tertinggi): <b style="color:${LCI[m]}">${L[m]}</b>`; }
-  else d.innerHTML='Level menurutmu: <b>–</b> <span class="small">(isi tiga parameter)</span>';
+  if(have.length===3){ const m=Math.max(ans.h,ans.b,ans.r); d.innerHTML=`Menurutmu levelnya: <b style="color:${LCI[m]}">${L[m]}</b>`; }
+  else d.innerHTML='Jawab tiga pertanyaan dulu.';
   document.getElementById('check').disabled = !(have.length===3 && ans.v);
 }
 
@@ -507,12 +475,12 @@ function check(){
   save();
   const pill=(ok,t)=>`<span class="pill ${ok?'ok':'no'}">${ok?'✓':'✗'} ${t}</span>`;
   document.getElementById('res').innerHTML =
-    `<span class="pill" style="background:var(--chip)">Jawaban: <b style="color:${LCI[cur.lvl]}">${L[cur.lvl]}</b> → ${cur.verdict}</span>` +
+    `<span class="pill" style="background:var(--chip)">Jawaban: <b style="color:${LCI[cur.lvl]}">${L[cur.lvl]}</b> → ${VL[cur.verdict]}</span>` +
     pill(res.lvl,'Level') + pill(res.v,'Tindakan') +
-    ['h','b','r'].map(k=>pill(res[k], `${PN[k]}: ${L[cur[k]]}`)).join('');
+    ['h','b','r'].map(k=>pill(res[k], `${PN[k]}: ${OPT[k][cur[k]]}`)).join('');
   document.getElementById('trap').textContent=cur.trap;
   document.getElementById('why').textContent=cur.why;
-  document.getElementById('repNote').textContent = cur.rep ? 'Masalah ini berulang: pertimbangkan filter sistem.' : '';
+  document.getElementById('repNote').textContent = cur.rep ? 'Masalah ini muncul terus. Pikirkan juga: aturan apa yang bisa dibikin supaya tidak terulang?' : '';
   document.getElementById('reveal').classList.add('on');
   document.getElementById('check').style.display='none'; document.getElementById('next').style.display='';
 }
@@ -552,7 +520,7 @@ function renderStats(){
   const pct=(a,b)=>b?Math.round(a/b*100):0;
   const lvlOk=cnt(id=>hist[id].lvl===by(id).lvl), vOk=cnt(id=>hist[id].v===by(id).verdict);
   document.getElementById('stats').innerHTML=[
-    [n,'kasus dikerjakan'],[pct(lvlOk,n)+'%','level tepat'],[pct(vOk,n)+'%','tindakan tepat'],[pct(cnt(id=>hist[id].allOk),n)+'%','sempurna (level + tindakan)']
+    [n,'kasus dikerjakan'],[pct(lvlOk,n)+'%','level tepat'],[pct(vOk,n)+'%','tindakan tepat'],[pct(cnt(id=>hist[id].allOk),n)+'%','level dan tindakan tepat']
   ].map(([a,b])=>`<div class="stat"><div class="n">${a}</div><div class="t">${b}</div></div>`).join('');
   const bar=(lab,p)=>`<div class="hbar"><div>${lab}</div><div class="track"><div class="fill" style="width:${p}%"></div></div><div>${p}%</div></div>`;
   document.getElementById('perParam').innerHTML = n ? ['h','b','r'].map(k=>bar(PN[k],pct(cnt(id=>hist[id][k]===by(id)[k]),n))).join('') : '<p class="muted small">Belum ada data.</p>';
@@ -560,11 +528,11 @@ function renderStats(){
   const lines=['h','b','r'].map(k=>{
     const over=cnt(id=>hist[id][k]>by(id)[k]), under=cnt(id=>hist[id][k]<by(id)[k]);
     if(over===under) return `<p class="bias"><b>${PN[k]}</b>: seimbang.</p>`;
-    return over>under ? `<p class="bias"><b>${PN[k]}</b>: kamu cenderung <b>melebih-lebihkan</b> (${over} kali terlalu tinggi, ${under} kali terlalu rendah).</p>`
-                      : `<p class="bias"><b>${PN[k]}</b>: kamu cenderung <b>meremehkan</b> (${under} kali terlalu rendah, ${over} kali terlalu tinggi).</p>`;
+    return over>under ? `<p class="bias"><b>${PN[k]}</b>: kamu sering menilai <b>terlalu tinggi</b> (${over} kali, terlalu rendah ${under} kali).</p>`
+                      : `<p class="bias"><b>${PN[k]}</b>: kamu sering menilai <b>terlalu rendah</b> (${under} kali, terlalu tinggi ${over} kali).</p>`;
   });
   const lo=cnt(id=>hist[id].lvl<by(id).lvl), hi=cnt(id=>hist[id].lvl>by(id).lvl);
-  lines.push(`<p class="bias"><b>Level keseluruhan</b>: ${hi} kali menaikkan masalah yang seharusnya didelegasikan, ${lo} kali menurunkan masalah yang seharusnya naik.</p>`);
+  lines.push(`<p class="bias"><b>Secara umum</b>: ${hi} kali kamu menaikkan masalah yang harusnya diserahkan, ${lo} kali kamu menahan masalah yang harusnya naik.</p>`);
   document.getElementById('bias').innerHTML=lines.join('');
   document.getElementById('perLevel').innerHTML=[0,1,2].map(l=>{
     const s=ids.filter(id=>by(id).lvl===l); return bar(L[l]+` (${s.length})`, pct(s.filter(id=>hist[id].lvl===l).length, s.length));
@@ -588,22 +556,22 @@ function assess(it,my){
   const verdict = my==null ? null : (lvl===my?'Pegang':(lvl<my?'Delegasikan':'Eskalasikan'));
   const adv=[];
   if(verdict==='Delegasikan'){
-    if(it.rep===1) adv.push('Berulang dengan penyebab internal: buat sistemnya sekali (SOP, template, batas wewenang), lalu serahkan. Jangan sekadar menyerahkan kasus per kasus.');
-    else adv.push(`Serahkan ke orang di level ${L[lvl].toLowerCase()}. Tanyakan: kenapa aku yang memegang ini?`);
-    if(it.trm===0) adv.push('Kematangan penerima rendah: beri arahan jelas dan checkpoint rapat. Putuskan bersama dulu, tapi dia yang mengerjakan.');
-    else if(it.trm===1) adv.push(it.r>=1 ? 'Kematangan sedang: dia mengusulkan, kamu menguji. Karena keputusannya tidak sepenuhnya reversibel, setujui dulu sebelum jalan.' : 'Kematangan sedang: dia mengusulkan, kamu menguji. Keputusannya reversibel, jadi boleh "your call".');
-    else if(it.trm===2) adv.push(it.r>=1 ? 'Kematangan tinggi: lepas dan pantau lewat hasil. Minta dikabari hanya untuk bagian yang menciptakan preseden.' : 'Kematangan tinggi: lepas sepenuhnya, pantau lewat hasil.');
-    else if(it.trm===-1) adv.push('Belum ada orangnya: itulah masalah yang sebenarnya. Menyiapkan orang itu adalah pekerjaan di levelmu.');
+    if(it.rep===1) adv.push('Bikin aturannya sekali (SOP, template, batas wewenang), lalu serahkan.');
+    else adv.push(`Serahkan ke orang di level ${L[lvl].toLowerCase()}. Kenapa masih kamu yang pegang?`);
+    if(it.trm===0) adv.push('Dia belum siap: kasih arahan jelas, cek sering, putuskan bareng dulu.');
+    else if(it.trm===1) adv.push(it.r>=1 ? 'Dia lumayan siap: biar dia usul, kamu cek sebelum jalan.' : 'Dia lumayan siap: biar dia usul dan putuskan sendiri. Toh gampang dibalikin.');
+    else if(it.trm===2) adv.push(it.r>=1 ? 'Dia sudah siap: lepas, lihat hasilnya. Minta dikabari kalau ada keputusan yang susah dibalikin.' : 'Dia sudah siap: lepas saja, lihat hasilnya.');
+    else if(it.trm===-1) adv.push('Belum ada orangnya? Itu masalah yang sebenarnya. Menyiapkan orang itu adalah tugasmu.');
   } else if(verdict==='Pegang'){
-    adv.push('Sesuai levelmu. Lindungi waktumu untuk ini dan jangan biarkan tergeser urusan level bawah.');
-    if(it.rep===1) adv.push('Karena berulang, tetap buat sistemnya supaya kali berikutnya tidak menyita waktumu lagi.');
+    adv.push('Ini memang tugasmu. Kasih waktu terbaikmu.');
+    if(it.rep===1) adv.push('Karena muncul terus, tetap bikin aturannya supaya tidak makan waktu lagi.');
   } else if(verdict==='Eskalasikan'){
-    adv.push(`Naikkan ke level ${L[lvl].toLowerCase()} dengan data: skor ${drivers.join(' dan ')} yang membuatnya naik. Tetap eksekusi bagianmu.`);
-    adv.push('Bisa juga jadi bahan pengembanganmu: minta ikut dalam pengambilan keputusannya.');
+    adv.push(`Lapor ke atasan (level ${L[lvl].toLowerCase()}). Bagianmu tetap dikerjakan.`);
+    adv.push('Minta ikut waktu keputusannya diambil. Bagus buat belajar.');
   }
   if(it.rep===2){
-    if(lvl<2) adv.push('Berulang dengan penyebab eksternal di pasar adalah sinyal strategis. Cek lagi: apakah Batas seharusnya 2? Sistem internal saja tidak cukup.');
-    else adv.push('Berulang dengan penyebab eksternal: perlakukan sebagai pola pasar, bukan insiden. Sistem internal tidak cukup.');
+    if(lvl<2) adv.push('Muncul terus karena pasar biasanya tanda arah usaha perlu dicek. Yakin yang kena cuma orang dalam?');
+    else adv.push('Muncul terus karena pasar: anggap ini pola, bukan kejadian sekali.');
   }
   return {lvl,drivers,verdict,adv};
 }
@@ -633,11 +601,11 @@ function aLive(){
   if(!showTrm) delete aForm.trm;
   const ready = ok3 && audit.my!=null && document.getElementById('aText').value.trim();
   document.getElementById('aAdd').disabled=!ready;
-  if(audit.my==null){ box.innerHTML='Pilih <b>levelku</b> dulu di atas.'; return; }
-  if(!ok3){ box.innerHTML='Isi tiga parameter untuk melihat level dan tindakannya.'; return; }
+  if(audit.my==null){ box.innerHTML='Pilih <b>posisimu</b> dulu di atas.'; return; }
+  if(!ok3){ box.innerHTML='Jawab tiga pertanyaan untuk melihat hasilnya.'; return; }
   const a=assess({h:aForm.h,b:aForm.b,r:aForm.r,rep:aForm.rep||0,trm:aForm.trm},audit.my);
   box.style.background=VC[a.verdict];
-  box.innerHTML=`Level: <b class="lv" style="color:${LCI[a.lvl]}">${L[a.lvl]}</b> ${a.lvl?`<span class="muted small">(naik karena ${a.drivers.join(', ')})</span>`:''} → <b>${a.verdict}</b><ul class="adv" style="padding-left:18px;margin:6px 0 0">${a.adv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+  box.innerHTML=`Level: <b class="lv" style="color:${LCI[a.lvl]}">${L[a.lvl]}</b> → <b>${VL[a.verdict]}</b><ul class="adv" style="padding-left:18px;margin:6px 0 0">${a.adv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
 }
 
 function aResetForm(){
@@ -665,10 +633,10 @@ function aRender(){
   if(!items.length){ list.innerHTML='<p class="muted small">Belum ada masalah.</p>'; }
   else list.innerHTML=items.map((it,i)=>{
     const a=assess(it,my);
-    const trmTxt = it.trm==null?'':` · penerima: ${it.trm===-1?'belum ada':['kematangan rendah','kematangan sedang','kematangan tinggi'][it.trm]}`;
+    const trmTxt = it.trm==null?'':` · penerima: ${it.trm===-1?'belum ada orangnya':['belum siap','lumayan siap','sudah siap'][it.trm]}`;
     return `<div class="item L${a.lvl}"><div class="top"><div class="txt">${esc(it.text)}</div>
-      <div class="ops noprint"><button class="btn ${it.pick?'on':''}" data-pick="${i}">${it.pick?'✓ Tindakan':'Jadikan tindakan'}</button><button class="btn" data-edit="${i}">Ubah</button><button class="btn" data-del="${i}">Hapus</button></div></div>
-      <div class="meta"><span class="chip">${fmtH(it.hours)} jam/minggu</span><span class="chip">H${it.h} · B${it.b} · R${it.r}</span><span class="pill" style="background:var(--chip);color:${LCI[a.lvl]}">${L[a.lvl]}</span>${a.verdict?`<span class="pill" style="background:${VC[a.verdict]}">${a.verdict}</span>`:''}${it.rep?`<span class="chip">berulang (${it.rep===1?'internal':'eksternal'})</span>`:''}</div>
+      <div class="ops noprint"><button class="btn ${it.pick?'on':''}" data-pick="${i}">${it.pick?'✓ Dipilih':'Pilih'}</button><button class="btn" data-edit="${i}">Ubah</button><button class="btn" data-del="${i}">Hapus</button></div></div>
+      <div class="meta"><span class="chip">${fmtH(it.hours)} jam/minggu</span><span class="pill" style="background:var(--chip);color:${LCI[a.lvl]}">${L[a.lvl]}</span>${a.verdict?`<span class="pill" style="background:${VC[a.verdict]}">${VL[a.verdict]}</span>`:''}${it.rep?`<span class="chip">muncul terus (${it.rep===1?'dari dalam':'dari pasar'})</span>`:''}</div>
       ${a.verdict?`<ul class="adv">${a.adv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<div class="small muted">${trmTxt.replace(/^ · /,'')}</div></div>`;
   }).join('');
   list.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>confirm2(b,()=>{ audit.items.splice(+b.dataset.del,1); aSave(); if(aEdit!=null) aResetForm(); aRender(); },'Yakin?'));
@@ -688,7 +656,7 @@ function aRender(){
 
   // ringkasan
   const sum=document.getElementById('aSummary');
-  if(!items.length){ sum.innerHTML='<p class="muted small">Belum ada masalah yang dinilai.</p>'; }
+  if(!items.length){ sum.innerHTML='<p class="muted small">Belum ada isinya.</p>'; }
   else{
     const tot=items.reduce((s,x)=>s+(x.hours||0),0);
     const byL=[0,1,2].map(l=>items.filter(x=>Math.max(x.h,x.b,x.r)===l));
@@ -698,20 +666,20 @@ function aRender(){
     const seg=l=>{ const p=share(l); return p>0?`<div style="width:${p}%;background:${LC[l]};color:${l?'#fff':'var(--str-ink)'}">${Math.round(p)}%</div>`:''; };
     let html=`<div class="stack">${seg(0)}${seg(1)}${seg(2)}</div>
       <div class="legend">${[0,1,2].map(l=>`<span><i style="background:${LC[l]}"></i>${L[l]}: ${byL[l].length} masalah${useHours?`, ${fmtH(hrs[l])} jam`:''}</span>`).join('')}</div>`;
-    if(!useHours) html+='<p class="small muted">Isi jam per minggu supaya proporsi dihitung dari waktu, bukan jumlah masalah.</p>';
+    if(!useHours) html+='<p class="small muted">Isi jam per minggu supaya hitungannya pakai waktu.</p>';
     if(my!=null){
       const below=items.filter(x=>Math.max(x.h,x.b,x.r)<my), at=items.filter(x=>Math.max(x.h,x.b,x.r)===my), above=items.filter(x=>Math.max(x.h,x.b,x.r)>my);
       const hs=g=>g.reduce((s,x)=>s+(x.hours||0),0);
       const pct=g=>useHours? Math.round(hs(g)/tot*100) : Math.round(g.length/items.length*100);
       const unit=g=>useHours?`${fmtH(hs(g))} jam (${pct(g)}%)`:`${g.length} masalah (${pct(g)}%)`;
       let msg;
-      if(pct(below)>=50) msg=`<b>Lebih dari separuh waktumu ada di bawah levelmu.</b> Ini pola yang paling umum: pemimpin sibuk mengurus masalah level bawah, sehingga pekerjaan di levelnya sendiri tertunda. Mulai dari yang jamnya terbesar dan berulang.`;
-      else if(pct(below)>=25) msg=`Seperempat atau lebih waktumu ada di bawah levelmu. Ada ruang yang bisa dibebaskan untuk pekerjaan di levelmu.`;
-      else if(pct(at)>=50) msg=`Sebagian besar waktumu sudah di levelmu. Lindungi pola ini.`;
-      else msg=`Cek apakah masalah di atas levelmu sudah dinaikkan, dan apakah daftarmu sudah mencakup pekerjaan di levelmu sendiri.`;
-      html+=`<div class="callout">Di bawah levelmu (delegasikan): <b>${unit(below)}</b><br>Sesuai levelmu (pegang): <b>${unit(at)}</b><br>Di atas levelmu (eskalasikan): <b>${unit(above)}</b><p style="margin:8px 0 0">${msg}</p></div>`;
-      if(!at.length && L[my]) html+=`<p class="small muted">Tidak ada satu pun masalah di level ${L[my].toLowerCase()} dalam daftarmu. Apa pekerjaan di levelmu yang tertunda karena hal-hal di atas?</p>`;
-    } else html+='<p class="small muted">Pilih levelmu untuk melihat proporsi di bawah, sesuai, dan di atas level.</p>';
+      if(pct(below)>=50) msg=`<b>Lebih dari separuh waktumu habis untuk urusan di bawah levelmu.</b> Mulai dari yang paling makan jam dan muncul terus.`;
+      else if(pct(below)>=25) msg=`Seperempat waktumu atau lebih bisa dibebaskan.`;
+      else if(pct(at)>=50) msg=`Sebagian besar waktumu sudah di tempat yang pas. Pertahankan.`;
+      else msg=`Yang di atas levelmu sudah dilaporkan? Tugas di levelmu sendiri sudah masuk daftar?`;
+      html+=`<div class="callout">Harusnya diserahkan: <b>${unit(below)}</b><br>Memang tugasmu: <b>${unit(at)}</b><br>Harusnya dinaikkan: <b>${unit(above)}</b><p style="margin:8px 0 0">${msg}</p></div>`;
+      if(!at.length && L[my]) html+=`<p class="small muted">Belum ada satu pun tugas di levelmu. Apa yang jadi tertunda?</p>`;
+    } else html+='<p class="small muted">Pilih posisimu dulu di atas.</p>';
     sum.innerHTML=html;
   }
 
@@ -719,21 +687,21 @@ function aRender(){
   const picks=items.map((x,i)=>({x,i})).filter(o=>o.x.pick);
   document.getElementById('aPickCount').textContent = `(${picks.length}/3)`;
   const pEl=document.getElementById('aPicks');
-  if(picks.length) pEl.innerHTML='<ol class="steps">'+picks.map(({x})=>{ const a=assess(x,my); return `<li><b>${a.verdict||L[a.lvl]}:</b> ${esc(x.text)}<div class="small muted">${esc(a.adv[0]||'')}</div></li>`; }).join('')+'</ol>';
+  if(picks.length) pEl.innerHTML='<ol class="steps">'+picks.map(({x})=>{ const a=assess(x,my); return `<li><b>${VL[a.verdict]||L[a.lvl]}:</b> ${esc(x.text)}<div class="small muted">${esc(a.adv[0]||'')}</div></li>`; }).join('')+'</ol>';
   else{
     const sug = my==null?[]: items.filter(x=>Math.max(x.h,x.b,x.r)!==my).sort((a,b)=>(b.hours||0)-(a.hours||0)+(b.rep?0.5:0)-(a.rep?0.5:0)).slice(0,3);
-    pEl.innerHTML='<p class="muted small">Tandai maksimal tiga masalah dengan tombol <b>Jadikan tindakan</b>.'+(sug.length?` Saran: mulai dari yang paling banyak menyita jam dan tidak sesuai levelmu, misalnya "${esc(sug[0].text.slice(0,80))}${sug[0].text.length>80?'…':''}".`:'')+'</p>';
+    pEl.innerHTML='<p class="muted small">Klik <b>Pilih</b> di daftar bawah, maksimal tiga.'+(sug.length?` Saran: mulai dari "${esc(sug[0].text.slice(0,80))}${sug[0].text.length>80?'…':''}".`:'')+'</p>';
   }
 }
 
 function aText(){
   const my=audit.my, items=audit.items;
-  const lines=[`Audit Diri · Peta Level Masalah`, `Levelku: ${my==null?'-':L[my]}`, ''];
-  items.forEach((it,i)=>{ const a=assess(it,my); lines.push(`${i+1}. ${it.text}`, `   ${fmtH(it.hours)} jam/minggu · H${it.h} B${it.b} R${it.r} → ${L[a.lvl]}${a.verdict?' → '+a.verdict:''}${it.rep?` · berulang (${it.rep===1?'internal':'eksternal'})`:''}`); });
+  const lines=[`Cek Diri · Peta Level Masalah`, `Posisiku: ${my==null?'-':L[my]}`, ''];
+  items.forEach((it,i)=>{ const a=assess(it,my); lines.push(`${i+1}. ${it.text}`, `   ${fmtH(it.hours)} jam/minggu → ${L[a.lvl]}${a.verdict?' → '+VL[a.verdict]:''}${it.rep?` · muncul terus (${it.rep===1?'dari dalam':'dari pasar'})`:''}`); });
   const tot=items.reduce((s,x)=>s+(x.hours||0),0);
   if(tot>0){ lines.push(''); [0,1,2].forEach(l=>{ const h=items.filter(x=>Math.max(x.h,x.b,x.r)===l).reduce((s,x)=>s+(x.hours||0),0); lines.push(`${L[l]}: ${fmtH(h)} jam (${Math.round(h/tot*100)}%)`); }); }
   const picks=items.filter(x=>x.pick);
-  if(picks.length){ lines.push('','Tindakan minggu depan:'); picks.forEach((x,i)=>{ const a=assess(x,my); lines.push(`${i+1}. ${a.verdict||L[a.lvl]}: ${x.text}`); }); }
+  if(picks.length){ lines.push('','3 hal untuk minggu depan:'); picks.forEach((x,i)=>{ const a=assess(x,my); lines.push(`${i+1}. ${VL[a.verdict]||L[a.lvl]}: ${x.text}`); }); }
   return lines.join('\n');
 }
 document.getElementById('aCopy').onclick=async()=>{
@@ -744,7 +712,7 @@ document.getElementById('aCopy').onclick=async()=>{
 };
 document.getElementById('aPrint').onclick=()=>window.print();
 if(window.self!==window.top) document.getElementById('aPrint').style.display='none';
-document.getElementById('aReset').onclick=e=>confirm2(e.currentTarget,()=>{ audit={my:null,items:[]}; aSave(); aResetForm(); aRender(); },'Yakin hapus semua data audit? Klik lagi');
+document.getElementById('aReset').onclick=e=>confirm2(e.currentTarget,()=>{ audit={my:null,items:[]}; aSave(); aResetForm(); aRender(); },'Yakin hapus semua? Klik lagi');
 aSegs(); aLive(); aRender();
 
 buildQueue();

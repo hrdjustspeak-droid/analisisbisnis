@@ -56,6 +56,7 @@ Kasus yang baik bersifat **ambigu**: topiknya menyesatkan ke level lain. Aturan:
 - Sertakan angka (persentase pendapatan, margin, durasi kontrak) supaya skor bisa dipertanggungjawabkan.
 - Konsisten dengan definisi Batas level 2: hanya kalau posisi perusahaan terhadap pasar/mitra kunci/pemodal atau keberlangsungan berubah. Sekadar "menyentuh pesaing" belum tentu 2.
 - Jangan isi `lvl`/`verdict` manual; dihitung oleh `scripts/build.py`.
+- Tulis `q`, `trap`, dan `why` dengan bahasa sehari-hari: kalimat pendek, tanpa istilah teori (horizon, reversibilitas, preseden, keberlangsungan, lintas fungsi) dan tanpa jargon bisnis yang tidak umum (ARR, churn, MOQ, LTV/CAC). `trap` satu kalimat; `why` satu sampai tiga kalimat yang menyebut angka kuncinya dan siapa yang harus memegang.
 
 ## Rujukan
 

@@ -15,7 +15,7 @@ Lihat `.claude/skills/problem-level-mapping/SKILL.md`. Ringkasnya: tiga paramete
 ## Struktur
 
 - `data/cases.json`: 242 kasus. Field: `ind` industri, `size` (UMKM/Menengah/Korporasi), `asker`, `al` level penanya (0/1/2), `q` skenario, `h`/`b`/`r` skor 0-2, `rep` berulang (0/1), `trap`, `why`. `id`, `lvl`, `verdict` dihitung otomatis.
-- `src/template.html`: halaman (tab Kerangka, Latihan, Audit Diri, Rekap). Data disisipkan di placeholder `/*__DATA__*/[]`.
+- `src/template.html`: halaman (tab Kerangka, Latihan, Cek Diri, Rekap). Data disisipkan di placeholder `/*__DATA__*/[]`.
 - `scripts/build.py`: hitung ulang id/lvl/verdict, lalu tulis `dist/index.html`.
 - `dist/index.html`: hasil build, satu file mandiri, siap deploy.
 - `REVIEW.md`: catatan tinjauan kunci jawaban dan daftar kasus yang masih zona abu-abu.
@@ -28,8 +28,9 @@ Jalankan `python3 scripts/build.py` setiap kali data atau template berubah. Kasu
 - Distribusi saat ini: 108 strategis, 84 manajerial, 50 operasional; tindakan 89 Delegasikan, 86 Eskalasikan, 67 Pegang. Ukuran: 174 Menengah, 36 UMKM, 32 Korporasi.
 - Tampilan mengikuti bisa-academy.site.je (dibaca Desember 2026): font Montserrat (Google Fonts), navy `#1b3a70`, header gradien gelap `--glow`, logo wordmark BISA, latar `#f4f6fa`, tombol radius 12px. Warna level memakai skala navy (makin gelap makin tinggi) seperti "Jalur naik level" di situs; benar/salah memakai `--ok`/`--no` (hijau/merah) supaya tidak tertukar dengan level. Semua token ada di blok `:root` paling atas template. Situs Bisa Academy sendiri tidak diubah.
 - Riwayat latihan (`plm-history-v1`) dan data audit diri (`plm-audit-v1`) disimpan di localStorage browser peserta; belum ada akun atau leaderboard.
-- Audit Diri: peserta memilih levelnya, memasukkan masalah + jam per minggu, menilai h/b/r, menandai berulang (internal/eksternal) dan kematangan penerima delegasi. Halaman menghitung level, tindakan, saran (filter sistem + TRM), proporsi waktu di bawah/sesuai/di atas level, dan maksimal tiga tindakan. Bisa disalin sebagai teks atau dicetak.
-- Bahasa konten: Indonesia.
+- Cek Diri (dulu: Audit Diri): peserta memilih posisinya, memasukkan masalah + jam per minggu, menilai h/b/r, menandai berulang (internal/eksternal) dan kematangan penerima delegasi. Halaman menghitung level, tindakan, saran (filter sistem + TRM), proporsi waktu di bawah/sesuai/di atas level, dan maksimal tiga tindakan. Bisa disalin sebagai teks atau dicetak.
+- Bahasa konten: Indonesia sehari-hari, gaya situs Bisa Academy ("kamu", kalimat pendek). Di halaman, ketiga parameter ditulis sebagai pertanyaan: "Berapa lama dampaknya?" (h), "Siapa yang kena?" (b), "Kalau salah, bisa dibalikin?" (r). Tindakan tampil sebagai Serahkan / Pegang / Naikkan; nilai di data tetap Delegasikan / Pegang / Eskalasikan supaya riwayat lama tetap cocok.
+- Hindari istilah teori dan jargon di teks yang dibaca peserta (horizon, reversibilitas, preseden, keberlangsungan, lintas fungsi, ARR, churn, MOQ, dst.). Istilah teori cukup ada di SKILL.md.
 
 ## Ide lanjutan
 
