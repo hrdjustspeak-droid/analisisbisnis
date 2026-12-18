@@ -432,18 +432,18 @@
     1
    ],
    "name": "Prosedur tidak jelas atau tidak dijalankan",
-   "tool": "Process: Komit → Kenali → Tulis → Kemas → Dijalankan semua",
+   "tool": "Process: Komit → Kenali → Tulis & sederhanakan → Kemas → Dijalankan semua (FBA)",
    "when": "Pekerjaan yang sama dikerjakan beda-beda tiap orang, hasilnya naik-turun, dan orang baru lama sekali bisa jalan sendiri.",
    "steps": [
     "Komit: pimpinan sepakat cara kerja inti harus seragam, dan memberi waktu untuk membereskannya.",
     "Kenali: pilih 5–7 proses inti, misalnya rekrut, jualan, layanan pelanggan, pengiriman, dan keuangan. Tiap proses punya satu pemilik.",
-    "Tulis: cukup langkah utamanya, sekitar 7–15 langkah dalam 1–2 halaman. Tulis 20% yang menentukan 80% hasil, bukan manual tebal.",
+    "Tulis dan sederhanakan: cukup langkah utamanya, sekitar 7–15 langkah dalam 1–2 halaman. Buang langkah yang tidak perlu sebelum ditulis.",
     "Kemas: kumpulkan di satu tempat yang gampang dicari, beri nama yang mudah diingat, dan siapkan untuk dilatihkan.",
-    "Dijalankan semua: latih semua orang yang terlibat, cek acak tiap bulan, ukur di scorecard, dan tinjau tiap kuartal. Kalau ada langkah yang terus dilanggar, tegakkan atau ubah langkahnya."
+    "Dijalankan semua (FBA), empat putaran yang terus berulang: Latih semua orang yang terlibat. Ukur apakah benar dijalankan (cek acak, angka di scorecard). Kelola: atasan menegur dan membantu yang belum menjalankan. Perbarui prosesnya tiap kuartal, lalu ulangi."
    ],
    "case": 104,
    "example": "Direktur menandatangani 40 surat pesanan kecil tiap hari: tulis proses pembelian (batas nilai, siapa yang menyetujui, dokumen apa saja), latih ke semua admin, lalu cek acak sebulan sekali.",
-   "trap": "Menulis manual tebal yang tidak dibaca, atau menulis tapi tidak pernah dilatih dan dicek. Prosedur yang tidak dijalankan semua orang sama saja dengan tidak ada.",
+   "trap": "Menulis manual tebal yang tidak dibaca, atau menulis tapi berhenti di situ. Tanpa putaran latih, ukur, kelola, dan perbarui, prosedur yang sudah ditulis tetap tidak dijalankan.",
    "fit": "Cara kerja inti biasanya melintasi beberapa bagian dan berlaku berbulan-bulan, jadi ini kerja manajer. Untuk satu tugas di satu tim cukup Checklist (Technical). Yang butuh pimpinan hanya langkah pertama: komitmen.",
    "diagram": "process"
   },

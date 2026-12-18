@@ -912,7 +912,7 @@ function fwSvg(kind){
   const P=d=>`<path d="${d}" class="fl" marker-end="url(#fa${u})"/>`;
   const T=(x,y,t,cls='ft',an='middle')=>{ const ls=String(t).split('|'); return `<text x="${x}" y="${y-(ls.length-1)*7}" class="${cls}" text-anchor="${an}">${ls.map((l,i)=>`<tspan x="${x}" dy="${i?14:0}">${escH(l)}</tspan>`).join('')}</text>`; };
   const B=(x,y,w,h,t,acc)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" class="${acc?'bxa':'bx'}"/>`+T(x+w/2,y+h/2+4,t,acc?'ft fb':'ft');
-  let g='';
+  let g='', H=170;
   switch(kind){
     case 'whys': {
       const lab=['Masalah','Kenapa?','Kenapa?','Kenapa?','Akar sebab'];
@@ -956,9 +956,15 @@ function fwSvg(kind){
       [['Delegasikan,|your call',1],['Pindah kursi|atau latih',0],['Bicarakan|nilainya',0],['Jangan|diserahi',0]].forEach(([t,a],i)=>{ g+=B(72+(i%2)*120,28+Math.floor(i/2)*62,114,56,t,a); });
       break; }
     case 'process': {
-      const ws=[50,50,50,50,68]; let x=4;
-      [['Komit',0],['Kenali',0],['Tulis',0],['Kemas',0],['Semua|jalankan',1]].forEach(([t,a],i)=>{ g+=B(x,50,ws[i],42,t,a); if(i<4) g+=A(x+ws[i],71,x+ws[i]+8,71); x+=ws[i]+10; });
-      g+=P('M278 92V122H29V96')+T(156,138,'tinjau tiap kuartal','fts')+T(29,40,'pimpinan','fts')+T(156,40,'1–2 halaman, 7–15 langkah','fts');
+      H=192;
+      g+=T(178,12,'dokumentasi 3 langkah','fts');
+      g+=`<circle cx="28" cy="40" r="22" class="bx"/>`+T(28,44,'Komit','ft')+A(50,40,62,40);
+      g+=B(64,20,70,40,'1. Kenali')+A(134,40,142,40)+B(144,20,90,40,'2. Tulis &|sederhanakan')+A(234,40,242,40)+B(244,20,68,40,'3. Kemas');
+      g+=P('M278 60V92H204');
+      const r=30, cx=160, cy=136, pt=a=>[cx+r*Math.cos(a*Math.PI/180), cy+r*Math.sin(a*Math.PI/180)];
+      g+=`<circle cx="${cx}" cy="${cy}" r="${r}" class="ring"/>`+`<circle cx="${cx}" cy="${cy}" r="19" class="bxa"/>`+T(cx,cy+4,'FBA','ft fb');
+      [[-70,-20],[20,70],[110,160],[200,250]].forEach(([a,b])=>{ const p1=pt(a),p2=pt(b); g+=P(`M${p1[0].toFixed(1)} ${p1[1].toFixed(1)}A${r} ${r} 0 0 1 ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`); });
+      g+=T(cx,96,'1. Latih','ft')+T(cx+38,140,'2. Ukur','ft','start')+T(cx,184,'3. Kelola','ft')+T(cx-38,140,'4. Perbarui','ft','end');
       break; }
     case 'measurables': {
       g+=T(160,20,'angka pendahulu: bisa diubah minggu ini','fts');
@@ -1029,7 +1035,7 @@ function fwSvg(kind){
       g+=B(24,22,116,40,'1. Alternatif')+A(140,42,176,42)+B(180,22,116,40,'2. Keunggulan')+P('M238 62V102')+B(180,106,116,40,'3. Manfaat')+A(180,126,144,126)+B(24,106,116,40,'4. Pelanggan|terbaik',1);
       break; }
   }
-  return `<svg class="fwd" viewBox="0 0 320 170" aria-hidden="true">${mk}${g}</svg>`;
+  return `<svg class="fwd" viewBox="0 0 320 ${H}" aria-hidden="true">${mk}${g}</svg>`;
 }
 function fwFor(lvl,key){ return FW.cards.find(c=>c.lvl===lvl&&c.q===key&&!c.deleg); }
 function fwDeleg(lvl){ return FW.cards.find(c=>c.lvl===lvl&&c.deleg) || fwFor(lvl,'peran'); }
