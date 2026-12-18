@@ -223,7 +223,7 @@ nav button{transition:transform 100ms ease-out}
 .fwd{display:block;width:100%;max-width:26rem;height:auto;margin:4px auto 8px;font-family:var(--font)}
 .fwd .bx{fill:var(--card);stroke:var(--ctl-line);stroke-width:1.5}
 .fwd .bxa{fill:var(--brand-soft);stroke:var(--brand-ink);stroke-width:1.5}
-.fwd .ft{font-size:12px;fill:var(--ink)} .fwd .fb{font-weight:700} .fwd .fts{font-size:11px;fill:var(--muted)}
+.fwd .ft{font-size:12px;fill:var(--ink)} .fwd .ftm{font-size:11px;fill:var(--ink)} .fwd .fb{font-weight:700} .fwd .fts{font-size:11px;fill:var(--muted)}
 .fwd .fl{stroke:var(--muted);stroke-width:1.5;fill:none}
 .fwd .ring{stroke:var(--track);stroke-width:3;fill:none}
 .fwd .okc{fill:var(--ok-soft)} .fwd .noc{fill:var(--no-soft)}
@@ -1030,10 +1030,18 @@ function fwSvg(kind){
       g+=B(10,14,206,46,'Sepertinya kenaikan ini|memberatkan Anda.',0)+`<path d="M40 60L34 76L58 60" class="bx"/>`;
       g+=B(104,96,206,46,'Bagaimana kita bisa|sama-sama tidak rugi?',1)+`<path d="M280 142L288 158L262 142" class="bxa"/>`;
       break; }
-    case 'price': {
-      g+=`<rect x="20" y="56" width="110" height="34" class="z0"/><rect x="130" y="56" width="90" height="34" class="z1"/><rect x="220" y="56" width="80" height="34" class="z2"/>`;
-      g+=T(75,77,'Wajar','ft')+T(175,77,'Mahal','ft')+T(260,77,'Terlalu mahal','ft');
-      g+=`<path d="M150 98L143 110H157Z" class="bxa"/>`+T(150,128,'harga paket|untuk kelompok ini','fts')+T(20,42,'kata pelanggan:','fts','start');
+    case 'profitfirst': {
+      g+=T(160,16,'Pendapatan − Laba = Biaya','ft fb')+B(110,26,100,30,'Uang masuk',0);
+      g+=`<path d="M160 56V70M41 70H279M41 70V82M120 70V82M200 70V82M279 70V82" class="fl"/>`;
+      [['Laba','5%',1],['Gaji owner','50%',0],['Pajak','15%',0],['Operasional','30%',0]].forEach(([t,pc,a],i)=>{ const x=4+i*79; g+=`<rect x="${x}" y="84" width="74" height="64" rx="10" class="${a?'bxa':'bx'}"/>`+T(x+37,108,t,a?'ftm fb':'ftm')+T(x+37,132,pc,'ft fb'); });
+      g+=T(160,166,'diambil duluan: laba','fts');
+      break; }
+    case 'gpm': {
+      g+=T(160,18,'margin kotor = (harga − biaya langsung) ÷ harga','fts');
+      g+=`<rect x="20" y="40" width="84" height="34" class="z2"/><rect x="104" y="40" width="56" height="34" class="z1"/><rect x="160" y="40" width="140" height="34" class="okc"/>`;
+      g+=T(62,61,'bahaya','ft')+T(132,61,'waspada','ft')+T(230,61,'aman','ft fb');
+      [[20,'0%'],[104,'30%'],[160,'50%'],[300,'100%']].forEach(([x,t])=>g+=`<line x1="${x}" y1="74" x2="${x}" y2="80" class="fl"/>`+T(x,94,t,'fts'));
+      g+=`<path d="M160 100L153 112H167Z" class="bxa"/>`+T(160,130,'patokan: 50% ke atas','ft fb')+T(160,148,'harga jual = 2× modal → margin 50%','fts');
       break; }
     case 'position': {
       g+=B(24,22,116,40,'1. Alternatif')+A(140,42,176,42)+B(180,22,116,40,'2. Keunggulan')+P('M238 62V102')+B(180,106,116,40,'3. Manfaat')+A(180,126,144,126)+B(24,106,116,40,'4. Pelanggan|terbaik',1);

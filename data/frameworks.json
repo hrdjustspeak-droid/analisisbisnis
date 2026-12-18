@@ -385,25 +385,46 @@
    "fit": "Nego dengan klien atau pemasok penting menyangkut kontrak dan hubungan jangka panjang, jadi bukan urusan harian. Kalau pihaknya membawa lebih dari 20% pendapatan, itu urusan Strategist."
   },
   {
+   "id": "profitfirst",
+   "lvls": [
+    2
+   ],
+   "name": "Laba tipis atau kas selalu habis",
+   "tool": "Profit First + angka sederhana",
+   "when": "Omzet naik tapi laba tidak pernah terasa, kas selalu habis di akhir bulan, dan owner baru digaji kalau ada sisa.",
+   "steps": [
+    "Hitung pendapatan riil: omzet dikurangi bahan dan subkon. Semua persentase dihitung dari angka ini.",
+    "Balik rumusnya: Pendapatan − Laba = Biaya. Sisihkan laba dulu, baru sisanya untuk biaya.",
+    "Pisahkan rekening: Laba, Gaji owner, Pajak, dan Operasional. Bagi uang yang masuk dua kali sebulan, misalnya tanggal 10 dan 25.",
+    "Mulai kecil, misalnya 1–5% untuk laba, lalu naikkan tiap kuartal. Patokan awal usaha kecil: laba 5%, gaji owner 50%, pajak 15%, operasional 30% dari pendapatan riil. Sesuaikan dengan industrimu.",
+    "Cek kesehatan dengan dua angka: laba sebelum pajak minimal 10% setelah owner digaji sesuai harga pasar, dan tiap Rp1 biaya tenaga kerja menghasilkan sekitar Rp2 laba kotor."
+   ],
+   "case": 245,
+   "example": "Omzet naik 30% tapi laba tinggal 2%: pindahkan 2% dari tiap uang masuk ke rekening laba mulai sekarang, naikkan 1% tiap kuartal. Biaya yang tidak muat di rekening operasional harus dipotong, termasuk diskon dan iklan yang tidak menghasilkan.",
+   "trap": "Menunggu ada sisa di akhir bulan baru menyisihkan laba. Sisanya hampir tidak pernah ada.",
+   "fit": "Cara uang usaha dibagi menentukan apakah usaha bertahan bertahun-tahun, dan menyangkut gaji pemilik dan pajak. Itu keputusan pemilik, bukan urusan bagian keuangan sehari-hari.",
+   "diagram": "profitfirst"
+  },
+  {
    "id": "price",
    "lvls": [
     2
    ],
-   "name": "Laba tipis atau harga salah",
-   "tool": "Harga dari kesediaan membayar",
-   "when": "Omzet naik tapi laba tipis, atau harga cuma dihitung dari biaya plus sedikit.",
+   "name": "Menentukan harga",
+   "tool": "Patokan margin kotor 50% + kesediaan membayar",
+   "when": "Harga cuma dihitung dari modal ditambah sedikit, atau biaya naik dan kamu ragu harus menaikkan harga atau tidak.",
    "steps": [
-    "Bicarakan harga dengan pelanggan sebelum menentukan produk atau paket.",
-    "Tanya rentangnya: berapa yang terasa wajar, mahal, dan terlalu mahal.",
-    "Kelompokkan pelanggan berdasarkan kesediaan membayar.",
-    "Susun paket untuk tiap kelompok, bukan satu harga untuk semua.",
-    "Kurangi diskon besar-besaran. Diskon mengajari pelanggan untuk menunggu."
+    "Hitung margin kotor: (harga jual − biaya langsung) ÷ harga jual. Biaya langsung adalah bahan, barang, dan subkon untuk satu unit.",
+    "Patokan cepat: margin kotor 50% ke atas masih aman. Di bawah itu makin bahaya, karena sisa uang untuk gaji, sewa, dan laba makin tipis.",
+    "Awas tertukar: menaikkan 50% dari modal (markup) cuma memberi margin 33%. Untuk margin 50%, harga jual harus 2 kali modal.",
+    "Kalau margin di bawah patokan, tanya pelanggan dulu sebelum menurunkan harga: berapa yang terasa wajar, mahal, dan terlalu mahal. Susun paket untuk kelompok yang mau membayar lebih.",
+    "Hati-hati dengan diskon: pada margin 50%, diskon 10% memotong 20% laba kotor."
    ],
-   "case": 245,
-   "example": "Omzet naik 30% tapi laba tinggal 2%: cari kelompok pelanggan yang mau membayar lebih untuk kecepatan atau kualitas, lalu kurangi diskon untuk semua.",
-   "trap": "Menurunkan harga demi omzet tanpa tahu kesediaan membayar.",
-   "diagram": "price",
-   "fit": "Harga menentukan posisi di pasar dan laba bertahun-tahun, dan susah diubah tanpa merusak kepercayaan pelanggan."
+   "case": 23,
+   "example": "Sebelum harga ayam naik, HPP 45% omzet, jadi margin kotornya 55%. Setelah ayam naik 25%, margin tinggal sekitar 50%, pas di batas. Ini tanda harga jual atau menu harus diubah sekarang, bukan nanti.",
+   "trap": "Menghitung margin dari modal, bukan dari harga jual, sehingga merasa untung padahal tipis. Satu lagi: usaha dagang volume besar seperti distributor atau minimarket wajar bermargin jauh di bawah 50%. Patokan ini paling pas untuk jasa, produk sendiri, dan F&B; untuk usaha dagang, bandingkan dengan rata-rata industrinya.",
+   "fit": "Harga menentukan posisi di pasar dan laba bertahun-tahun, dan susah diubah tanpa merusak kepercayaan pelanggan.",
+   "diagram": "gpm"
   },
   {
    "id": "position",
