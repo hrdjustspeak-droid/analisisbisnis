@@ -191,7 +191,7 @@ nav button{transition:transform 100ms ease-out}
   .seg.stack-sm{flex-direction:column}
   .seg.stack-sm button{flex:none;text-align:left;padding:10px 14px}
 }
-/* peta level (SVG): 2 sumbu, zona berbentuk L */
+/* matriks level (SVG): 2 sumbu, zona berbentuk L */
 .mapwrap{margin:14px auto 10px;max-width:30rem}
 .lvmap{display:block;width:100%;height:auto;font-family:var(--font);overflow:visible}
 .lvmap .mz{font-size:13px;font-weight:700}
@@ -258,7 +258,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
   </div>
 
   <div class="card">
-    <h2>Petanya: ambil jawaban yang paling tinggi</h2>
+    <h2>Matriksnya: ambil jawaban yang paling tinggi</h2>
     <p class="muted" style="margin-top:0">Jangan dirata-rata. Geser ke kanan <b>atau</b> ke atas, levelnya ikut naik.</p>
     <div class="mapwrap" id="mapKerangka"></div>
     <p style="margin:0"><span class="dot num" style="width:1.4rem;height:1.4rem">A</span>Barang retur biasa: satu tim, cepat beres. Technical.</p>
@@ -619,7 +619,7 @@ new MutationObserver(ms=>ms.forEach(m=>{ if(m.target.matches?.('.seg button')) m
 syncPressed(document);
 
 const escH=s=>String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
-// ===== peta level (2 sumbu) =====
+// ===== matriks level (2 sumbu) =====
 // sumbu X = siapa yang kena (b); sumbu Y = seberapa berat = yang lebih tinggi dari lama dampak (h) dan bisa dibalikin (r)
 // Gambar SVG: titik asal di kiri bawah, zona berbentuk L bertingkat.
 const MX0=70, MW=86, MY0=232, MH=64;              // asal sumbu, lebar & tinggi tiap tingkat
@@ -665,7 +665,7 @@ function mapSVG(my, pts, flow){
     g+=`<g><title>${escH(p.title)}</title><circle cx="${cx}" cy="${cy}" r="${p.r}" fill="var(--brand-ink)" stroke="var(--card)" stroke-width="2"/><text x="${cx}" y="${cy+4}" class="md" text-anchor="middle">${escH(p.label)}</text></g>`;
   }));
   const desc = pts.length ? pts.map(p=>`${p.title}: ${L[Math.max(p.b,p.w)]}`).join('. ') : 'Zona Technical di pojok kiri bawah, Managerial mengelilinginya, Strategist paling luar.';
-  return `<svg class="lvmap" viewBox="0 0 350 290" role="img" aria-label="Peta level. ${escH(desc)}">
+  return `<svg class="lvmap" viewBox="0 0 350 290" role="img" aria-label="Matriks level masalah. ${escH(desc)}">
     <defs><marker id="ah${uid}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker>
     <marker id="fh${uid}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--brand-ink)"/></marker></defs>${g}</svg>`;
 }
