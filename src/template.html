@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Peta Level Masalah · Bisa Academy</title>
-<meta name="claude:search" content="Alat belajar Bisa Academy untuk menentukan siapa yang harus memegang sebuah masalah bisnis: urusan harian, antarbagian, atau arah usaha. Peserta menjawab tiga pertanyaan sederhana (berapa lama dampaknya, siapa yang kena, bisa dibalikin atau tidak) pada 242 kasus, lalu mengecek masalahnya sendiri untuk tahu apa yang perlu diserahkan, dipegang, atau dinaikkan. Tampilan navy dengan header gelap dan tab.">
+<meta name="claude:search" content="Alat belajar Bisa Academy untuk menentukan siapa yang harus memegang sebuah masalah bisnis: level Technical, Managerial, atau Strategist. Peserta menjawab tiga pertanyaan sederhana (berapa lama dampaknya, siapa yang kena, bisa dibalikin atau tidak) pada 242 kasus, lalu mengecek masalahnya sendiri untuk tahu apa yang perlu diserahkan, dipegang, atau dinaikkan. Tampilan navy dengan header gelap dan tab.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -191,7 +191,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
         <div class="scale"><div class="l0">Gampang dan murah</div><div class="l1">Lumayan repot</div><div class="l2">Susah, mahal, atau jadi patokan ke depan</div></div>
       </div>
     </div>
-    <div class="legend" style="margin-top:12px"><span><i style="background:var(--op)"></i>Operasional: urusan harian</span><span><i style="background:var(--man)"></i>Manajerial: urusan antarbagian</span><span><i style="background:var(--str)"></i>Strategis: urusan arah usaha</span></div>
+    <div class="legend" style="margin-top:12px"><span><i style="background:var(--op)"></i>Technical: urusan harian</span><span><i style="background:var(--man)"></i>Managerial: urusan antarbagian</span><span><i style="background:var(--str)"></i>Strategist: urusan arah usaha</span></div>
   </div>
 
   <div class="card">
@@ -201,9 +201,9 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
       <div>Lama dampak</div><div class="bar"><i style="width:33%;background:var(--op)"></i></div>
       <div>Yang kena</div><div class="bar"><i style="width:100%;background:var(--str)"></i></div>
       <div>Bisa dibalikin</div><div class="bar"><i style="width:66%;background:var(--man)"></i></div>
-      <div class="arrow">Hasilnya</div><div><span class="pill" style="background:var(--str);color:var(--on-brand)">Strategis</span></div>
+      <div class="arrow">Hasilnya</div><div><span class="pill" style="background:var(--str);color:var(--on-brand)">Strategist</span></div>
     </div>
-    <p style="margin:0">Barang retur biasanya urusan harian. Tapi kalau produknya cacat dan mulai viral, yang kena sudah pasar. Jadinya urusan strategis.</p>
+    <p style="margin:0">Barang retur biasanya urusan harian. Tapi kalau produknya cacat dan mulai viral, yang kena sudah pasar. Jadinya urusan level Strategist.</p>
     <p class="muted" style="margin:8px 0 0">Ukuran usaha juga ngaruh. Satu cabang rugi dari 12 cabang beda dengan satu dari 2.</p>
   </div>
 
@@ -289,9 +289,9 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
   <div class="card">
     <div class="form-grid">
       <div><b>Posisiku</b></div>
-      <div class="seg sm" id="aMyLvl"><button data-v="0">Operasional</button><button data-v="1">Manajerial</button><button data-v="2">Strategis</button></div>
+      <div class="seg sm" id="aMyLvl"><button data-v="0">Technical</button><button data-v="1">Managerial</button><button data-v="2">Strategist</button></div>
       <div></div>
-      <div class="hint" style="margin-top:-4px">Operasional: staf atau ketua tim kecil. Manajerial: pegang beberapa tim atau satu bagian. Strategis: owner, direksi, pimpinan.</div>
+      <div class="hint" style="margin-top:-4px">Technical: staf atau ketua tim kecil. Managerial: pegang beberapa tim atau satu bagian. Strategist: owner, direksi, pimpinan.</div>
     </div>
   </div>
 
@@ -371,7 +371,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 
 <script>
 const CASES = /*__DATA__*/[];
-const L = ['Operasional','Manajerial','Strategis'];
+const L = ['Technical','Managerial','Strategist'];
 const LC = ['var(--op)','var(--man)','var(--str)'];
 const LCI = ['var(--op-ink)','var(--man-ink)','var(--str-ink)'];
 const PN = {h:'Lama dampak',b:'Yang kena',r:'Bisa dibalikin'};
