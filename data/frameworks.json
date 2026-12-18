@@ -228,11 +228,11 @@
    "tag": "5–15 angka, tiap minggu",
    "when": "Kamu baru tahu ada masalah dari laporan bulanan, saat sudah terlambat.",
    "steps": [
-    "Pilih 5–15 angka yang paling cepat memberi tanda bahaya.",
-    "Utamakan angka kegiatan (kunjungan, pesanan diproses), bukan cuma hasil akhir.",
-    "Tiap angka punya pemilik dan target.",
+    "Cari angkanya dengan menelusuri mundur dari hasil: apa yang menghasilkan hasil ini, lalu apa yang menghasilkan itu (lihat kartu \"Ukuran kerja atau capaian tidak jelas\").",
+    "Pilih 5–15 angka dari rantai itu yang paling cepat memberi tanda bahaya. Utamakan angka kegiatan, bukan cuma hasil akhir.",
+    "Tiap angka punya satu pemilik dan target.",
     "Isi tiap minggu, tandai sesuai target atau tidak.",
-    "Angka yang meleset masuk daftar masalah untuk dibahas."
+    "Angka yang meleset masuk daftar masalah untuk dibahas. Kalau angkanya bagus tapi hasilnya tetap jelek, angkanya salah pilih: telusuri lagi."
    ],
    "case": 8,
    "example": "Selisih kas kecil di 6 toko: satu baris scorecard \"selisih kas per toko\", target nol, dicek tiap Senin oleh manajer operasional. GM cukup melihat tandanya.",
@@ -453,18 +453,18 @@
     1
    ],
    "name": "Ukuran kerja atau capaian tidak jelas",
-   "tool": "Angka pendahulu: semua orang punya angka",
-   "when": "Orang sibuk tapi tidak ada yang tahu siapa berhasil, dan masalah baru ketahuan setelah omzet atau laba turun.",
+   "tool": "Angka pendahulu: telusuri mundur dari hasil",
+   "when": "Orang sibuk tapi tidak ada yang tahu siapa berhasil, angka yang dipantau cuma hasil akhir, dan masalah baru ketahuan setelah omzet atau laba turun.",
    "steps": [
-    "Untuk tiap peran, tulis 3–5 tanggung jawab utamanya.",
-    "Ubah jadi 1–3 angka mingguan yang bisa dihitung. Susun bersama orangnya, jangan ditentukan sepihak.",
-    "Utamakan angka pendahulu: kegiatan yang mendorong hasil (kunjungan, penawaran dikirim, pesanan diproses), bukan cuma hasil akhir (omzet, laba).",
-    "Tiap angka punya satu pemilik dan satu target.",
-    "Masukkan ke scorecard tim dan bahas tiap minggu. Angka yang meleset dicari sebabnya, bukan langsung dihukum."
+    "Mulai dari hasil yang kamu mau, misalnya omzet, pesanan tepat waktu, atau pelanggan yang kembali.",
+    "Tanya: kegiatan apa yang menghasilkan ini? Lalu: apa yang menghasilkan kegiatan itu? Terus mundur sampai ketemu kegiatan paling dasar yang bisa dikerjakan tiap hari.",
+    "Gambar seluruh rantainya, termasuk yang melewati bagian lain. Misalnya pemasaran perlu tahu sumber prospek mana yang paling sering jadi pembeli di bagian penjualan.",
+    "Pilih 1–3 langkah paling menentukan di rantai itu. Itulah angka scorecard-nya. Tiap angka punya satu pemilik dan target mingguan, disusun bersama orangnya.",
+    "Cek hubungannya: kalau angka itu naik, apakah hasil akhirnya ikut naik? Kalau tidak, telusuri lagi dan ganti angkanya."
    ],
    "case": 164,
-   "example": "30% komplain berasal dari satu hub yang kurang tenaga sortir: jangan cuma pantau jumlah komplain (hasil akhir). Pantau paket tersortir per jam dan jumlah orang per shift tiap minggu, supaya kekurangan ketahuan sebelum pelanggan kecewa.",
-   "trap": "Cuma mengukur hasil akhir seperti omzet. Saat angkanya jelek, sudah terlambat untuk diperbaiki.",
+   "example": "Hub yang menyumbang 30% komplain. Hasilnya: paket sampai tepat waktu. Itu dihasilkan oleh paket tersortir sebelum jam 10, yang dihasilkan oleh kecepatan sortir per jam, yang dihasilkan oleh jumlah penyortir per shift. Dua angka terakhir masuk scorecard mingguan, jadi kekurangan orang ketahuan sebelum pelanggan kecewa.",
+   "trap": "Memilih angka yang gampang dihitung, bukan yang benar-benar mendorong hasil. Atau cuma mengukur hasil akhir: saat angkanya jelek, sudah terlambat untuk diperbaiki.",
    "fit": "Menetapkan angka untuk tiap orang dan tim adalah kerja manajer, karena menyatukan beberapa orang ke target yang sama. Di level Strategist yang diukur adalah posisi usaha (pelanggan dan ketergantungan), bukan angka per orang.",
    "diagram": "measurables"
   },

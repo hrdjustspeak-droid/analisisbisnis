@@ -967,9 +967,13 @@ function fwSvg(kind){
       g+=T(cx,96,'1. Latih','ft')+T(cx+38,140,'2. Ukur','ft','start')+T(cx,184,'3. Kelola','ft')+T(cx-38,140,'4. Perbarui','ft','end');
       break; }
     case 'measurables': {
-      g+=T(160,20,'angka pendahulu: bisa diubah minggu ini','fts');
-      [['Kunjungan',0],['Penawaran',0],['Pesanan',0]].forEach(([t,a],i)=>{ g+=B(10+i*104,32,92,38,t,a); if(i<2) g+=A(102+i*104,51,114+i*104,51); });
-      g+=A(264,70,264,100)+B(218,102,92,38,'Omzet',1)+T(206,126,'hasil akhir: baru|kelihatan belakangan','fts','end');
+      H=176;
+      const lab=[['Penyortir|per shift',0],['Sortir|per jam',0],['Tersortir|jam 10',0],['Tepat|waktu',1]], xs=[6,86,166,246];
+      lab.forEach(([t,a],i)=>{ g+=B(xs[i],64,68,44,t,a); });
+      [3,2,1].forEach(i=>{ const x1=xs[i]+20, x2=xs[i-1]+48; g+=P(`M${x1} 64C${x1-6} 40 ${x2+6} 40 ${x2} 62`); });
+      g+=T(160,22,'apa yang menghasilkan ini?','fts')+T(160,36,'tanya terus, mundur ke kiri','fts');
+      g+=`<path d="M8 118V126H150V118" class="fl"/>`+T(79,142,'masuk scorecard','ft fb')+T(79,156,'(angka pendahulu)','fts')+T(280,134,'hasil','fts');
+      g+=`<rect x="4" y="62" width="152" height="48" rx="10" fill="none" stroke="var(--brand-ink)" stroke-width="1.5" stroke-dasharray="4 3"/>`;
       break; }
     case 'culture': {
       g+=`<path d="M160 52L92 124M160 52L228 124M120 136H200" class="fl"/>`;
