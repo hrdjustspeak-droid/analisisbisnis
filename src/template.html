@@ -232,6 +232,8 @@ nav button{transition:transform 100ms ease-out}
 .fwd .dotm{fill:var(--track)}
 .fwd .z0{fill:var(--op-soft)} .fwd .z1{fill:var(--man-soft)} .fwd .z2{fill:var(--no-soft)}
 .fwtable{width:100%;min-width:34rem}
+.fwgroup h4{margin:16px 0 8px;font-size:.9375rem;color:var(--brand-ink)}
+.fwempty{margin:0 0 6px;padding:10px 14px;border:1.5px dashed var(--ctl-line);border-radius:12px;color:var(--muted);font-size:.875rem}
 .fwtable td,.fwtable th{vertical-align:top}
 .fwtable .linkbtn{text-align:left}
 @media (max-width:400px){nav button{padding:11px 5px;font-size:.8125rem}}
@@ -448,7 +450,8 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <p class="callout" id="fwIntro" style="margin:12px 0 0" aria-live="polite"></p>
   </div>
   <div id="fwList"></div>
-  <h3 style="margin:22px 0 10px">Masalah khusus</h3>
+  <h3 style="margin:26px 0 2px">Masalah khusus per kaki meja</h3>
+  <p class="small muted" style="margin:0 0 6px">Dikelompokkan ke empat kaki meja usaha: Operasional, SDM, Keuangan, Marketing.</p>
   <div id="fwTopics"></div>
   <details class="card" style="margin-top:16px"><summary><b>Lihat semua dalam satu tabel</b></summary><div class="scroll" id="fwTable"></div></details>
 </section>
@@ -1062,16 +1065,21 @@ let fwLvl=null; try{ const v=localStorage.getItem('plm-fw-lvl'); if(v!==null) fw
 if(![0,1,2].includes(fwLvl)) fwLvl = [0,1,2].includes(audit.my) ? audit.my : 1;
 function fwRender(){
   document.querySelectorAll('#fwLvl button').forEach(b=>{ const on=+b.dataset.v===fwLvl; b.classList.toggle('sel', on); b.classList.toggle('vb', on); });
+  document.getElementById('fwTopics').innerHTML = FW.categories.map(cat=>{
+    const ts=FW.topics.filter(t=>t.cat===cat.key && t.lvls.includes(fwLvl));
+    if(!ts.length && cat.key==='semua') return '';
+    return `<div class="fwgroup"><h4>${esc(cat.label)}</h4>${ts.length ? ts.map(t=>{ const other=t.lvls.filter(l=>l!==fwLvl).map(l=>L[l]); return `<details class="fwcard" id="fw-${t.id}"><summary><div><div class="fq">${other.length?`Juga di level ${other.join(', ')}`:'Masalah khusus'}</div><div class="fn">${esc(t.name)}</div><div class="fg">Alat: ${esc(t.tool)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(t)}</details>`; }).join('') : `<p class="fwempty">Belum ada kartu untuk ${esc(cat.label)} di level ${L[fwLvl]}.</p>`}</div>`;
+  }).join('');
   document.getElementById('fwIntro').innerHTML = `<b>${L[fwLvl]}:</b> ${esc(FW.levels[fwLvl])}`;
   document.getElementById('fwList').innerHTML = FW.questions.flatMap(q=>FW.cards.filter(c=>c.lvl===fwLvl&&c.q===q.key).map(c=>({q,c}))).map(({q,c})=>{ return `<details class="fwcard" id="fw-${c.id}"><summary><div><div class="fq">${esc(q.label)}${c.deleg?' · untuk delegasi':''}</div><div class="fn">${esc(c.name)}</div><div class="fg">${esc(c.tag)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(c)}</details>`; }).join('');
 }
-document.getElementById('fwTopics').innerHTML = FW.topics.map(t=>`<details class="fwcard" id="fw-${t.id}"><summary><div><div class="fq">${t.lvls.map(l=>L[l]).join(' / ')}</div><div class="fn">${esc(t.name)}</div><div class="fg">Alat: ${esc(t.tool)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(t)}</details>`).join('');
-document.getElementById('fwTable').innerHTML = `<table class="fwtable"><tr><th></th>${L.map(l=>`<th>${l}</th>`).join('')}</tr>${FW.questions.map(q=>`<tr><td><b>${esc(q.label)}</b></td>${[0,1,2].map(l=>`<td>${FW.cards.filter(c=>c.lvl===l&&c.q===q.key).map(c=>`<button class="linkbtn" data-fw="${c.id}">${esc(c.name)}</button>`).join('<br>')}</td>`).join('')}</tr>`).join('')}</table>`;
+document.getElementById('fwTable').innerHTML = `<p class="small"><b>Lima pertanyaan umum</b></p><table class="fwtable"><tr><th></th>${L.map(l=>`<th>${l}</th>`).join('')}</tr>${FW.questions.map(q=>`<tr><td><b>${esc(q.label)}</b></td>${[0,1,2].map(l=>`<td>${FW.cards.filter(c=>c.lvl===l&&c.q===q.key).map(c=>`<button class="linkbtn" data-fw="${c.id}">${esc(c.name)}</button>`).join('<br>')}</td>`).join('')}</tr>`).join('')}</table>`+`<p class="small" style="margin-top:14px"><b>Masalah khusus per kaki meja</b></p><table class="fwtable"><tr><th></th>${L.map(l=>`<th>${l}</th>`).join('')}</tr>${FW.categories.map(cat=>`<tr><td><b>${esc(cat.label)}</b></td>${[0,1,2].map(l=>{ const ts=FW.topics.filter(t=>t.cat===cat.key&&t.lvls.includes(l)); return `<td>${ts.length?ts.map(t=>`<button class="linkbtn" data-fw="${t.id}" data-lvl="${l}">${esc(t.name)}</button>`).join('<br>'):'<span class="muted">–</span>'}</td>`; }).join('')}</tr>`).join('')}</table>`;
 document.querySelectorAll('#fwLvl button').forEach(b=>b.onclick=()=>{ fwLvl=+b.dataset.v; try{ localStorage.setItem('plm-fw-lvl', fwLvl); }catch(e){} fwRender(); });
 fwRender();
 function openFw(id){
-  const c=FW.cards.find(x=>x.id===id);
+  const c=FW.cards.find(x=>x.id===id), t=FW.topics.find(x=>x.id===id);
   if(c && c.lvl!==fwLvl){ fwLvl=c.lvl; fwRender(); }
+  if(t && !t.lvls.includes(fwLvl)){ fwLvl=t.lvls[0]; fwRender(); }
   show('framework');
   const d=document.getElementById('fw-'+id); if(!d) return;
   d.open=true;
@@ -1087,7 +1095,7 @@ function openCase(id){
 }
 document.addEventListener('click',e=>{
   const fc=e.target.closest('[data-case]'); if(fc){ openCase(+fc.dataset.case); return; }
-  const fo=e.target.closest('[data-fw]'); if(fo){ openFw(fo.dataset.fw); }
+  const fo=e.target.closest('[data-fw]'); if(fo){ if(fo.dataset.lvl!=null && +fo.dataset.lvl!==fwLvl){ fwLvl=+fo.dataset.lvl; fwRender(); } openFw(fo.dataset.fw); }
 });
 // saran alat untuk sebuah masalah: diselesaikan sendiri -> alat di level masalahnya; didelegasikan -> alat bagi peran di levelmu
 function fwSuggest(lvl, verdict, rep, my){

@@ -360,7 +360,8 @@
    "example": "Skor kepuasan karyawan turun merata: sebelum menambah bonus, cek apakah orang punya ruang mengambil keputusan dan tahu kenapa pekerjaannya penting.",
    "trap": "Menjawab semua masalah semangat dengan bonus.",
    "diagram": "amp",
-   "fit": "Semangat banyak orang selama berbulan-bulan adalah urusan manajer. Kalau semangat turun di seluruh perusahaan karena arah usaha, itu sudah urusan Strategist."
+   "fit": "Semangat banyak orang selama berbulan-bulan adalah urusan manajer. Kalau semangat turun di seluruh perusahaan karena arah usaha, itu sudah urusan Strategist.",
+   "cat": "sdm"
   },
   {
    "id": "nego",
@@ -382,7 +383,8 @@
    "example": "Solar naik 15% padahal tarif terkunci setahun: buka dengan mengakui kontraknya, lalu tanya \"Bagaimana kami bisa tetap melayani dengan kualitas yang sama kalau biaya naik setinggi ini?\"",
    "trap": "Langsung menyodorkan angka baru tanpa memahami posisi mereka.",
    "diagram": "nego",
-   "fit": "Nego dengan klien atau pemasok penting menyangkut kontrak dan hubungan jangka panjang, jadi bukan urusan harian. Kalau pihaknya membawa lebih dari 20% pendapatan, itu urusan Strategist."
+   "fit": "Nego dengan klien atau pemasok penting menyangkut kontrak dan hubungan jangka panjang, jadi bukan urusan harian. Kalau pihaknya membawa lebih dari 20% pendapatan, itu urusan Strategist.",
+   "cat": "keuangan"
   },
   {
    "id": "profitfirst",
@@ -403,7 +405,8 @@
    "example": "Omzet naik 30% tapi laba tinggal 2%: pindahkan 2% dari tiap uang masuk ke rekening laba mulai sekarang, naikkan 1% tiap kuartal. Biaya yang tidak muat di rekening operasional harus dipotong, termasuk diskon dan iklan yang tidak menghasilkan.",
    "trap": "Menunggu ada sisa di akhir bulan baru menyisihkan laba. Sisanya hampir tidak pernah ada.",
    "fit": "Cara uang usaha dibagi menentukan apakah usaha bertahan bertahun-tahun, dan menyangkut gaji pemilik dan pajak. Itu keputusan pemilik, bukan urusan bagian keuangan sehari-hari.",
-   "diagram": "profitfirst"
+   "diagram": "profitfirst",
+   "cat": "keuangan"
   },
   {
    "id": "price",
@@ -424,7 +427,8 @@
    "example": "Sebelum harga ayam naik, HPP 45% omzet, jadi margin kotornya 55%. Setelah ayam naik 25%, margin tinggal sekitar 50%, pas di batas. Ini tanda harga jual atau menu harus diubah sekarang, bukan nanti.",
    "trap": "Menghitung margin dari modal, bukan dari harga jual, sehingga merasa untung padahal tipis. Satu lagi: usaha dagang volume besar seperti distributor atau minimarket wajar bermargin jauh di bawah 50%. Patokan ini paling pas untuk jasa, produk sendiri, dan F&B; untuk usaha dagang, bandingkan dengan rata-rata industrinya.",
    "fit": "Harga menentukan posisi di pasar dan laba bertahun-tahun, dan susah diubah tanpa merusak kepercayaan pelanggan.",
-   "diagram": "gpm"
+   "diagram": "gpm",
+   "cat": "keuangan"
   },
   {
    "id": "position",
@@ -445,7 +449,8 @@
    "example": "Kemasan produk andalan ditiru dan dijual lebih murah: tonjolkan yang tidak bisa ditiru (bahan, uji klinis, layanan), dan fokus ke pelanggan yang peduli hal itu.",
    "trap": "Menyebut keunggulan yang ternyata juga dimiliki pesaing.",
    "diagram": "position",
-   "fit": "Positioning menentukan cara usaha dikenal di pasar, dan berlaku bertahun-tahun."
+   "fit": "Positioning menentukan cara usaha dikenal di pasar, dan berlaku bertahun-tahun.",
+   "cat": "marketing"
   },
   {
    "id": "process",
@@ -466,7 +471,8 @@
    "example": "Direktur menandatangani 40 surat pesanan kecil tiap hari: tulis proses pembelian (batas nilai, siapa yang menyetujui, dokumen apa saja), latih ke semua admin, lalu cek acak sebulan sekali.",
    "trap": "Menulis manual tebal yang tidak dibaca, atau menulis tapi berhenti di situ. Tanpa putaran latih, ukur, kelola, dan perbarui, prosedur yang sudah ditulis tetap tidak dijalankan.",
    "fit": "Cara kerja inti biasanya melintasi beberapa bagian dan berlaku berbulan-bulan, jadi ini kerja manajer. Untuk satu tugas di satu tim cukup Checklist (Technical). Yang butuh pimpinan hanya langkah pertama: komitmen.",
-   "diagram": "process"
+   "diagram": "process",
+   "cat": "operasional"
   },
   {
    "id": "measurables",
@@ -487,7 +493,8 @@
    "example": "Hub yang menyumbang 30% komplain. Hasilnya: paket sampai tepat waktu. Itu dihasilkan oleh paket tersortir sebelum jam 10, yang dihasilkan oleh kecepatan sortir per jam, yang dihasilkan oleh jumlah penyortir per shift. Dua angka terakhir masuk scorecard mingguan, jadi kekurangan orang ketahuan sebelum pelanggan kecewa.",
    "trap": "Memilih angka yang gampang dihitung, bukan yang benar-benar mendorong hasil. Atau cuma mengukur hasil akhir: saat angkanya jelek, sudah terlambat untuk diperbaiki.",
    "fit": "Menetapkan angka untuk tiap orang dan tim adalah kerja manajer, karena menyatukan beberapa orang ke target yang sama. Di level Strategist yang diukur adalah posisi usaha (pelanggan dan ketergantungan), bukan angka per orang.",
-   "diagram": "measurables"
+   "diagram": "measurables",
+   "cat": "sdm"
   },
   {
    "id": "culture",
@@ -508,7 +515,8 @@
    "example": "Setelah ketahuan mark-up 2 tahun oleh kepala area: maknanya \"jujur walau rugi\", ritualnya laporan pengadaan terbuka tiap bulan, aturannya pelanggaran integritas berarti keluar, siapa pun orangnya.",
    "trap": "Berhenti di poster dan slogan. Tanpa ritual dan aturan yang ditegakkan, nilai cuma hiasan dinding. Lakukan secara terbuka: tujuannya membentuk kebiasaan bersama, bukan menggiring orang diam-diam.",
    "fit": "Kultur terbentuk bertahun-tahun dan menyangkut seluruh usaha, jadi dipegang pemilik dan pimpinan. Manajer menjalankan ritualnya di timnya, tapi makna dan aturannya diputuskan di atas.",
-   "diagram": "culture"
+   "diagram": "culture",
+   "cat": "sdm"
   },
   {
    "id": "vto",
@@ -529,12 +537,35 @@
    "example": "Sebelum mengubah konsep hotel bisnis jadi hotel keluarga, isi dulu fokus inti dan target 10 tahunnya. Kalau jawabannya \"tempat keluarga berlibur dekat kota\", keputusan renovasi, harga, dan pemasarannya jadi punya arah.",
    "trap": "Menulis visi indah yang tidak mengubah keputusan apa pun. Kalau tidak bisa diturunkan ke prioritas 90 hari, visinya belum dipakai.",
    "fit": "Visi menentukan arah usaha bertahun-tahun dan jadi dasar semua prioritas di bawahnya. Manajer memakai hasilnya (rencana 1 tahun dan Rocks), tapi tidak merumuskannya.",
-   "diagram": "vto"
+   "diagram": "vto",
+   "cat": "semua"
   }
  ],
  "levels": [
   "Masalahnya di satu tim, dampaknya hari sampai minggu, dan gampang dibalikin. Jadi alatnya harus cepat, konkret, dan bisa dipakai sendiri tanpa rapat.",
   "Masalahnya melibatkan beberapa bagian, dan dampaknya berbulan-bulan. Alatnya untuk menyamakan orang: siapa pegang apa, mana yang didahulukan, dan bagaimana ritme ceknya.",
   "Dampaknya bertahun-tahun, menyangkut pasar, mitra, atau nasib usaha, dan susah dibalikin. Alatnya untuk memilih arah dan menghindari kesalahan yang tidak bisa diulang."
+ ],
+ "categories": [
+  {
+   "key": "operasional",
+   "label": "Operasional"
+  },
+  {
+   "key": "sdm",
+   "label": "SDM"
+  },
+  {
+   "key": "keuangan",
+   "label": "Keuangan"
+  },
+  {
+   "key": "marketing",
+   "label": "Marketing"
+  },
+  {
+   "key": "semua",
+   "label": "Menyangkut keempatnya"
+  }
  ]
 }
