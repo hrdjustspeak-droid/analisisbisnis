@@ -1,4 +1,4 @@
-# Proportional Problem Solving · Bisa Academy
+# Right-Level Problem Solving · Bisa Academy
 
 (Dulu bernama "Peta Level Masalah"; folder proyek masih memakai nama lama.)
 
