@@ -4,34 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Peta Level Masalah · Bisa Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  /* === BRAND: semua warna diatur di blok ini === */
-  --brand:#1f3a5f; --brand-soft:#e8edf4; --on-brand:#ffffff;
-  --bg:#f6f5f1; --card:#ffffff; --ink:#1c1c1c; --muted:#6b6b6b; --line:#e4e1d8;
-  --chip:#f0eee7; --note:#fbf7ea; --track:#eeeeee;
-  --op:#2f8f6b; --op-soft:#e3f2ec; --op-ink:#1d5e46;
-  --man:#c98a1b; --man-soft:#f8eed9; --man-ink:#7a5410;
-  --str:#b3423a; --str-soft:#f6e1df; --str-ink:#7d2a24;
-  --radius:14px;
-  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  /* === BRAND: semua warna diatur di blok ini (mengikuti bisa-academy.site.je) === */
+  --brand:#1b3a70; --brand-h:#234a8c; --brand-soft:#e7ecf4; --on-brand:#ffffff;
+  --glow:radial-gradient(55% 70% at 85% 15%,rgba(64,110,196,.38),transparent 70%),radial-gradient(45% 60% at 5% 95%,rgba(42,84,168,.3),transparent 70%),linear-gradient(160deg,#0d1f42,#081429);
+  --on-dark:#eef3fb; --on-dark-soft:#a9b6cf; --acc:#a9c1ec; --logo-arrow:#5b86d6;
+  --bg:#f4f6fa; --card:#ffffff; --ink:#0c1a36; --muted:#56627c; --line:rgba(12,26,54,.1);
+  --chip:#e7ecf4; --note:#eef3fb; --track:#e3e8f1;
+  /* level: makin gelap makin tinggi, seperti "Jalur naik level" di situs */
+  --op:#7fa3e3; --op-soft:#eef3fb; --op-ink:#2f5aa6;
+  --man:#3f6fc6; --man-soft:#dfe8f7; --man-ink:#1f427f;
+  --str:#1b3a70; --str-soft:#cfdaee; --str-ink:#0c1a36;
+  /* umpan balik benar/salah, sengaja beda dari warna level */
+  --ok:#1a7a48; --ok-soft:#e2f1e8; --no:#b3423a; --no-soft:#f7e3e1;
+  --sh-1:0 1px 2px rgba(10,23,49,.05),0 4px 14px rgba(10,23,49,.07);
+  --radius:16px;
+  --font:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--font)}
-header{background:var(--brand);color:var(--on-brand);padding:22px 20px 0}
+header{background:var(--glow);color:var(--on-dark);padding:18px 20px 0}
+.logo{display:flex;align-items:flex-end;gap:8px;color:var(--on-dark);text-decoration:none;font-weight:500;font-size:14px;margin-bottom:14px}
+.logo svg{width:62px;height:30px;display:block}
+.wm-arrow{fill:var(--acc)}
+.logo small{line-height:1;padding-bottom:3px;color:var(--on-dark-soft)}
 .wrap{max-width:880px;margin:0 auto}
-header h1{margin:0;font-size:22px;letter-spacing:-.01em}
-header p{margin:4px 0 16px;opacity:.8;font-size:14px}
+header h1{margin:0;font-size:26px;font-weight:600;letter-spacing:-.02em}
+header p{margin:4px 0 18px;color:var(--on-dark-soft);font-size:15px}
 nav{display:flex;gap:4px}
 nav{flex-wrap:wrap}
-nav button{background:transparent;border:0;color:var(--on-brand);opacity:.7;font:600 15px var(--font);padding:10px 14px;border-radius:10px 10px 0 0;cursor:pointer}
+nav button{background:transparent;border:0;color:var(--on-dark);opacity:.75;font:600 15px var(--font);padding:11px 16px;border-radius:12px 12px 0 0;cursor:pointer}
+nav button:hover{opacity:1}
 nav button.on{background:var(--bg);color:var(--brand);opacity:1}
 main{padding:22px 16px 60px}
 section{display:none} section.on{display:block}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-bottom:16px}
-h2{font-size:19px;margin:0 0 6px} h3{font-size:16px;margin:0 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:16px;box-shadow:var(--sh-1)}
+h2{font-size:20px;font-weight:600;letter-spacing:-.01em;margin:0 0 6px} h3{font-size:16px;font-weight:600;margin:0 0 8px}
 .muted{color:var(--muted)} .small{font-size:14px}
-.principle{font-size:20px;line-height:1.4;font-weight:650;letter-spacing:-.01em}
+.principle{font-size:21px;line-height:1.45;font-weight:600;letter-spacing:-.01em}
 .principle em{font-style:normal;color:var(--brand);background:var(--brand-soft);padding:0 4px;border-radius:4px}
 /* parameter grid */
 .params{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
@@ -63,9 +77,10 @@ th{font-size:13px;color:var(--muted);font-weight:600}
 .vbox b{display:block;margin-bottom:2px}
 /* practice */
 .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
-select,.btn{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 12px}
+select,.btn{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:9px 14px}
 .btn{cursor:pointer;font-weight:600}
 .btn.primary{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+.btn.primary:hover{background:var(--brand-h)}
 .btn:disabled{opacity:.4;cursor:not-allowed}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .chip{font-size:12px;background:var(--chip);border-radius:999px;padding:3px 10px;color:var(--ink)}
@@ -76,20 +91,20 @@ select,.btn{font:inherit;font-size:14px;border:1px solid var(--line);background:
 .qrow .lab b{display:block}
 .qrow .lab span{font-size:13px;color:var(--muted)}
 .seg{display:flex;gap:6px;flex-wrap:wrap}
-.seg button{flex:1;min-width:92px;font:600 14px var(--font);padding:9px 8px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);cursor:pointer}
+.seg button{flex:1;min-width:92px;font:600 14px var(--font);color:var(--ink);padding:9px 8px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);cursor:pointer}
 .seg button.sel.v0,.seg button.sel[data-v="0"]{background:var(--op-soft);border-color:var(--op)}
 .seg button.sel[data-v="1"]{background:var(--man-soft);border-color:var(--man)}
 .seg button.sel[data-v="2"]{background:var(--str-soft);border-color:var(--str)}
 .seg button.sel.vb{background:var(--brand-soft);border-color:var(--brand)}
-.seg button.right{box-shadow:0 0 0 3px var(--op) inset}
-.seg button.wrong{box-shadow:0 0 0 3px var(--str) inset}
+.seg button.right{box-shadow:0 0 0 3px var(--ok) inset}
+.seg button.wrong{box-shadow:0 0 0 3px var(--no) inset}
 .derived{font-size:14px;margin:10px 0 0;color:var(--muted)}
 .derived b{color:var(--ink)}
 .reveal{display:none;margin-top:16px;border-top:2px dashed var(--line);padding-top:14px}
 .reveal.on{display:block}
 .res{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
 .pill{border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
-.ok{background:var(--op-soft);color:var(--op-ink)} .no{background:var(--str-soft);color:var(--str-ink)}
+.ok{background:var(--ok-soft);color:var(--ok)} .no{background:var(--no-soft);color:var(--no)}
 .trap{background:var(--note);border-radius:10px;padding:10px 12px;margin:8px 0;font-size:15px}
 .why{font-size:15px}
 .actions{display:flex;gap:8px;justify-content:space-between;margin-top:16px;flex-wrap:wrap}
@@ -97,8 +112,8 @@ select,.btn{font:inherit;font-size:14px;border:1px solid var(--line);background:
 /* stats */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 @media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
-.stat .n{font-size:26px;font-weight:700;letter-spacing:-.02em}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:var(--sh-1)}
+.stat .n{font-size:28px;font-weight:600;color:var(--brand);letter-spacing:-.02em}
 .stat .t{font-size:13px;color:var(--muted)}
 .hbar{display:grid;grid-template-columns:130px 1fr 54px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
 .hbar .track{height:12px;background:var(--track);border-radius:6px;overflow:hidden}
@@ -136,7 +151,9 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wm" viewBox="36 26 392 190"><path fill="currentColor" d="M102.0 213.6Q79.8 213.6 68.2 199.6V212.0H38.4V63.5H69.6V115.8Q75.6 109.1 83.8 106.0Q92.0 102.8 102.0 102.8Q117.0 102.8 129.2 109.6Q141.4 116.3 148.5 128.7Q155.6 141.2 155.6 158.2Q155.6 175.0 148.5 187.5Q141.4 200.0 129.2 206.8Q117.0 213.6 102.0 213.6ZM96.6 188.0Q108.2 188.0 116.1 180.0Q124.0 172.0 124.0 158.2Q124.0 144.2 116.1 136.2Q108.2 128.3 96.6 128.3Q84.8 128.3 77.0 136.2Q69.2 144.2 69.2 158.2Q69.2 172.0 77.0 180.0Q84.8 188.0 96.6 188.0Z M172.40 212.00V104.40H203.60V212.00Z M264.8 213.6Q251.0 213.6 238.3 210.3Q225.6 207.0 218.2 202.0L228.6 179.6Q235.7 184.4 246.0 187.2Q256.2 190.0 266.0 190.0Q276.8 190.0 281.3 187.4Q285.8 184.8 285.8 180.2Q285.8 175.0 279.4 173.2Q273.0 171.4 264.0 170.0Q256.8 169.0 249.3 167.4Q241.7 165.8 235.2 162.6Q228.7 159.4 224.7 153.3Q220.7 147.3 220.7 137.6Q220.7 122.3 233.8 112.6Q247.0 102.8 270.6 102.8Q281.6 102.8 292.9 105.3Q304.2 107.8 312.0 112.1L301.6 134.3Q293.6 129.8 285.8 128.1Q278.0 126.3 270.6 126.3Q260.0 126.3 255.3 129.2Q250.6 132.2 250.6 136.3Q250.6 141.0 255.3 143.1Q260.0 145.2 267.4 146.2Q274.8 147.3 283.1 148.8Q291.4 150.4 298.7 153.5Q306.2 156.6 310.9 162.7Q315.6 168.8 315.6 179.4Q315.6 194.4 302.3 204.0Q289.0 213.6 264.8 213.6Z M396.7 212.0V198.8Q387.7 213.6 364.0 213.6Q345.0 213.6 334.4 204.3Q323.7 195.0 323.7 181.0Q323.7 166.8 334.5 157.8Q345.4 148.8 370.0 148.8H394.7Q394.7 138.8 388.6 133.2Q382.5 127.6 370.0 127.6Q361.4 127.6 353.0 130.3Q344.7 133.0 339.0 137.6L327.7 115.8Q336.5 109.6 349.0 106.1Q361.4 102.8 374.2 102.8Q398.7 102.8 412.4 114.5Q426.0 126.1 426.0 150.6V212.0ZM394.7 178.0V167.0H373.4Q362.4 167.0 358.2 170.6Q354.2 174.2 354.2 179.6Q354.2 185.6 358.9 189.1Q363.5 192.6 371.7 192.6Q379.5 192.6 385.7 188.8Q392.0 185.2 394.7 178.0Z"></path><path class="wm-arrow" d="M170.60 63.60H203.60V96.60H187.10V80.10H170.60Z"></path></symbol></svg>
 <header><div class="wrap">
+  <a class="logo" href="https://bisa-academy.site.je/" aria-label="BISA Academy"><svg viewBox="0 0 392 190" aria-hidden="true"><use href="#wm"></use></svg><small>academy</small></a>
   <h1>Peta Level Masalah</h1>
   <p>Masalah ini milik siapa: operasional, manajerial, atau strategis?</p>
   <nav>
@@ -197,7 +214,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
       <div>Horizon</div><div class="bar"><i style="width:33%;background:var(--op)"></i></div>
       <div>Batas</div><div class="bar"><i style="width:100%;background:var(--str)"></i></div>
       <div>Reversibilitas</div><div class="bar"><i style="width:66%;background:var(--man)"></i></div>
-      <div class="arrow">Level</div><div><span class="pill" style="background:var(--str-soft);color:var(--str-ink)">Strategis</span></div>
+      <div class="arrow">Level</div><div><span class="pill" style="background:var(--str);color:var(--on-brand)">Strategis</span></div>
     </div>
     <p class="small" style="margin:0">Contoh: retur tinggi biasanya operasional. Tapi kalau penyebabnya kualitas produk yang mulai viral dan mengancam merek, sumbu <b>Batas</b> naik ke level pasar, dan masalahnya menjadi strategis.</p>
     <p class="small muted" style="margin:8px 0 0">Ambang bersifat relatif terhadap ukuran perusahaan. Satu outlet rugi di jaringan 12 outlet berbeda dengan satu outlet rugi dari 2 outlet.</p>
@@ -384,6 +401,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 const CASES = /*__DATA__*/[];
 const L = ['Operasional','Manajerial','Strategis'];
 const LC = ['var(--op)','var(--man)','var(--str)'];
+const LCI = ['var(--op-ink)','var(--man-ink)','var(--str-ink)'];
 const PN = {h:'Horizon',b:'Batas',r:'Reversibilitas'};
 const KEY = 'plm-history-v1';
 
@@ -457,7 +475,7 @@ document.querySelectorAll('#caseCard .seg').forEach(seg=>{
 function updateDerived(){
   const have = ['h','b','r'].filter(k=>k in ans);
   const d=document.getElementById('derived');
-  if(have.length===3){ const m=Math.max(ans.h,ans.b,ans.r); d.innerHTML=`Level menurutmu (skor tertinggi): <b style="color:${LC[m]}">${L[m]}</b>`; }
+  if(have.length===3){ const m=Math.max(ans.h,ans.b,ans.r); d.innerHTML=`Level menurutmu (skor tertinggi): <b style="color:${LCI[m]}">${L[m]}</b>`; }
   else d.innerHTML='Level menurutmu: <b>–</b> <span class="small">(isi tiga parameter)</span>';
   document.getElementById('check').disabled = !(have.length===3 && ans.v);
 }
@@ -483,7 +501,7 @@ function check(){
   save();
   const pill=(ok,t)=>`<span class="pill ${ok?'ok':'no'}">${ok?'✓':'✗'} ${t}</span>`;
   document.getElementById('res').innerHTML =
-    `<span class="pill" style="background:var(--chip)">Jawaban: <b style="color:${LC[cur.lvl]}">${L[cur.lvl]}</b> → ${cur.verdict}</span>` +
+    `<span class="pill" style="background:var(--chip)">Jawaban: <b style="color:${LCI[cur.lvl]}">${L[cur.lvl]}</b> → ${cur.verdict}</span>` +
     pill(res.lvl,'Level') + pill(res.v,'Tindakan') +
     ['h','b','r'].map(k=>pill(res[k], `${PN[k]}: ${L[cur[k]]}`)).join('');
   document.getElementById('trap').textContent=cur.trap;
@@ -601,7 +619,7 @@ function aLive(){
   if(!ok3){ box.innerHTML='Isi tiga parameter untuk melihat level dan tindakannya.'; return; }
   const a=assess({h:aForm.h,b:aForm.b,r:aForm.r,rep:aForm.rep||0,trm:aForm.trm},audit.my);
   box.style.background=VC[a.verdict];
-  box.innerHTML=`Level: <b class="lv" style="color:${LC[a.lvl]}">${L[a.lvl]}</b> ${a.lvl?`<span class="muted small">(naik karena ${a.drivers.join(', ')})</span>`:''} → <b>${a.verdict}</b><ul class="adv" style="padding-left:18px;margin:6px 0 0">${a.adv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+  box.innerHTML=`Level: <b class="lv" style="color:${LCI[a.lvl]}">${L[a.lvl]}</b> ${a.lvl?`<span class="muted small">(naik karena ${a.drivers.join(', ')})</span>`:''} → <b>${a.verdict}</b><ul class="adv" style="padding-left:18px;margin:6px 0 0">${a.adv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
 }
 
 function aResetForm(){
@@ -632,7 +650,7 @@ function aRender(){
     const trmTxt = it.trm==null?'':` · penerima: ${it.trm===-1?'belum ada':['kematangan rendah','kematangan sedang','kematangan tinggi'][it.trm]}`;
     return `<div class="item L${a.lvl}"><div class="top"><div class="txt">${esc(it.text)}</div>
       <div class="ops noprint"><button class="btn ${it.pick?'on':''}" data-pick="${i}">${it.pick?'✓ Tindakan':'Jadikan tindakan'}</button><button class="btn" data-edit="${i}">Ubah</button><button class="btn" data-del="${i}">Hapus</button></div></div>
-      <div class="meta"><span class="chip">${fmtH(it.hours)} jam/minggu</span><span class="chip">H${it.h} · B${it.b} · R${it.r}</span><span class="pill" style="background:var(--chip);color:${LC[a.lvl]}">${L[a.lvl]}</span>${a.verdict?`<span class="pill" style="background:${VC[a.verdict]}">${a.verdict}</span>`:''}${it.rep?`<span class="chip">berulang (${it.rep===1?'internal':'eksternal'})</span>`:''}</div>
+      <div class="meta"><span class="chip">${fmtH(it.hours)} jam/minggu</span><span class="chip">H${it.h} · B${it.b} · R${it.r}</span><span class="pill" style="background:var(--chip);color:${LCI[a.lvl]}">${L[a.lvl]}</span>${a.verdict?`<span class="pill" style="background:${VC[a.verdict]}">${a.verdict}</span>`:''}${it.rep?`<span class="chip">berulang (${it.rep===1?'internal':'eksternal'})</span>`:''}</div>
       ${a.verdict?`<ul class="adv">${a.adv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<div class="small muted">${trmTxt.replace(/^ · /,'')}</div></div>`;
   }).join('');
   list.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{ if(confirm('Hapus masalah ini?')){ audit.items.splice(+b.dataset.del,1); aSave(); if(aEdit!=null) aResetForm(); aRender(); }});
@@ -659,7 +677,7 @@ function aRender(){
     const hrs=byL.map(g=>g.reduce((s,x)=>s+(x.hours||0),0));
     const useHours = tot>0;
     const share=l=>useHours? (hrs[l]/tot*100) : (byL[l].length/items.length*100);
-    const seg=l=>{ const p=share(l); return p>0?`<div style="width:${p}%;background:${LC[l]}">${Math.round(p)}%</div>`:''; };
+    const seg=l=>{ const p=share(l); return p>0?`<div style="width:${p}%;background:${LC[l]};color:${l?'#fff':'var(--str-ink)'}">${Math.round(p)}%</div>`:''; };
     let html=`<div class="stack">${seg(0)}${seg(1)}${seg(2)}</div>
       <div class="legend">${[0,1,2].map(l=>`<span><i style="background:${LC[l]}"></i>${L[l]}: ${byL[l].length} masalah${useHours?`, ${fmtH(hrs[l])} jam`:''}</span>`).join('')}</div>`;
     if(!useHours) html+='<p class="small muted">Isi jam per minggu supaya proporsi dihitung dari waktu, bukan jumlah masalah.</p>';

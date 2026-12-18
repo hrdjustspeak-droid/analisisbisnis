@@ -26,13 +26,13 @@ Jalankan `python3 scripts/build.py` setiap kali data atau template berubah. Kasu
 
 - Kunci jawaban ditulis oleh Claude dan sudah ditinjau ulang sekali (lihat `REVIEW.md`); kasus zona abu-abu yang tersisa (#75, #96, #122, #140) perlu keputusan pemilik.
 - Distribusi saat ini: 108 strategis, 84 manajerial, 50 operasional; tindakan 89 Delegasikan, 86 Eskalasikan, 67 Pegang. Ukuran: 174 Menengah, 36 UMKM, 32 Korporasi.
-- Semua warna ada di blok `:root` paling atas template (`--brand`, `--brand-soft`, `--on-brand`, `--op`, `--man`, `--str`, dan varian `-soft`/`-ink`). Tidak ada warna hard-coded di luar blok itu, kecuali teks putih di dalam batang ringkasan audit.
+- Tampilan mengikuti bisa-academy.site.je (dibaca Desember 2026): font Montserrat (Google Fonts), navy `#1b3a70`, header gradien gelap `--glow`, logo wordmark BISA, latar `#f4f6fa`, tombol radius 12px. Warna level memakai skala navy (makin gelap makin tinggi) seperti "Jalur naik level" di situs; benar/salah memakai `--ok`/`--no` (hijau/merah) supaya tidak tertukar dengan level. Semua token ada di blok `:root` paling atas template. Situs Bisa Academy sendiri tidak diubah.
 - Riwayat latihan (`plm-history-v1`) dan data audit diri (`plm-audit-v1`) disimpan di localStorage browser peserta; belum ada akun atau leaderboard.
 - Audit Diri: peserta memilih levelnya, memasukkan masalah + jam per minggu, menilai h/b/r, menandai berulang (internal/eksternal) dan kematangan penerima delegasi. Halaman menghitung level, tindakan, saran (filter sistem + TRM), proporsi waktu di bawah/sesuai/di atas level, dan maksimal tiga tindakan. Bisa disalin sebagai teks atau dicetak.
 - Bahasa konten: Indonesia.
 
 ## Ide lanjutan
 
-- Isi warna brand Bisa Academy yang sebenarnya di blok `:root`.
+- Mode gelap (situs memakai `light-dark()`); halaman ini baru mode terang.
 - Putuskan kasus zona abu-abu di `REVIEW.md`; tambah kasus dari pengalaman nyata.
 - Simpan progres per akun jika Bisa Academy punya backend.
