@@ -1,4 +1,6 @@
-# Peta Level Masalah · Bisa Academy
+# Proportional Problem Solving · Bisa Academy
+
+(Dulu bernama "Peta Level Masalah"; folder proyek masih memakai nama lama.)
 
 Alat belajar interaktif untuk membedakan masalah operasional, manajerial, dan strategis. Akan di-deploy sebagai bagian dari Bisa Academy (bisa-academy.site.je).
 
