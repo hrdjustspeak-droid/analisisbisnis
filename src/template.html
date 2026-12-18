@@ -6,23 +6,25 @@
 <title>Peta Level Masalah · Bisa Academy</title>
 <style>
 :root{
-  /* Ganti warna brand di sini */
-  --brand:#1f3a5f;
+  /* === BRAND: semua warna diatur di blok ini === */
+  --brand:#1f3a5f; --brand-soft:#e8edf4; --on-brand:#ffffff;
   --bg:#f6f5f1; --card:#ffffff; --ink:#1c1c1c; --muted:#6b6b6b; --line:#e4e1d8;
-  --op:#2f8f6b; --op-soft:#e3f2ec;
-  --man:#c98a1b; --man-soft:#f8eed9;
-  --str:#b3423a; --str-soft:#f6e1df;
+  --chip:#f0eee7; --note:#fbf7ea; --track:#eeeeee;
+  --op:#2f8f6b; --op-soft:#e3f2ec; --op-ink:#1d5e46;
+  --man:#c98a1b; --man-soft:#f8eed9; --man-ink:#7a5410;
+  --str:#b3423a; --str-soft:#f6e1df; --str-ink:#7d2a24;
   --radius:14px;
   --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--font)}
-header{background:var(--brand);color:#fff;padding:22px 20px 0}
+header{background:var(--brand);color:var(--on-brand);padding:22px 20px 0}
 .wrap{max-width:880px;margin:0 auto}
 header h1{margin:0;font-size:22px;letter-spacing:-.01em}
 header p{margin:4px 0 16px;opacity:.8;font-size:14px}
 nav{display:flex;gap:4px}
-nav button{background:transparent;border:0;color:#fff;opacity:.7;font:600 15px var(--font);padding:10px 14px;border-radius:10px 10px 0 0;cursor:pointer}
+nav{flex-wrap:wrap}
+nav button{background:transparent;border:0;color:var(--on-brand);opacity:.7;font:600 15px var(--font);padding:10px 14px;border-radius:10px 10px 0 0;cursor:pointer}
 nav button.on{background:var(--bg);color:var(--brand);opacity:1}
 main{padding:22px 16px 60px}
 section{display:none} section.on{display:block}
@@ -30,11 +32,11 @@ section{display:none} section.on{display:block}
 h2{font-size:19px;margin:0 0 6px} h3{font-size:16px;margin:0 0 8px}
 .muted{color:var(--muted)} .small{font-size:14px}
 .principle{font-size:20px;line-height:1.4;font-weight:650;letter-spacing:-.01em}
-.principle em{font-style:normal;color:var(--brand);background:#e8edf4;padding:0 4px;border-radius:4px}
+.principle em{font-style:normal;color:var(--brand);background:var(--brand-soft);padding:0 4px;border-radius:4px}
 /* parameter grid */
 .params{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 @media(max-width:700px){.params{grid-template-columns:1fr}}
-.param{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}
+.param{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--card)}
 .param .q{font-weight:600;margin-bottom:10px}
 .scale{display:flex;flex-direction:column;gap:6px}
 .scale div{border-radius:8px;padding:6px 10px;font-size:14px}
@@ -44,13 +46,13 @@ h2{font-size:19px;margin:0 0 6px} h3{font-size:16px;margin:0 0 8px}
 .src{font-size:12px;color:var(--muted);margin-top:8px}
 /* max rule visual */
 .maxrule{display:grid;grid-template-columns:110px 1fr;gap:8px 12px;align-items:center;margin:12px 0}
-.bar{height:22px;border-radius:6px;background:#eee;position:relative;overflow:hidden}
+.bar{height:22px;border-radius:6px;background:var(--track);position:relative;overflow:hidden}
 .bar i{position:absolute;inset:0 auto 0 0;border-radius:6px}
 .arrow{font-weight:700}
 /* flow */
 .flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.node{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:#fff;font-size:14px}
-.node.k{background:var(--brand);color:#fff;border-color:var(--brand)}
+.node{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--card);font-size:14px}
+.node.k{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
 .flowrow{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -61,24 +63,24 @@ th{font-size:13px;color:var(--muted);font-weight:600}
 .vbox b{display:block;margin-bottom:2px}
 /* practice */
 .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
-select,.btn{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px}
+select,.btn{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 12px}
 .btn{cursor:pointer;font-weight:600}
-.btn.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
+.btn.primary{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
 .btn:disabled{opacity:.4;cursor:not-allowed}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
-.chip{font-size:12px;background:#f0eee7;border-radius:999px;padding:3px 10px;color:#444}
-.chip.ask{background:#e8edf4;color:var(--brand);font-weight:600}
+.chip{font-size:12px;background:var(--chip);border-radius:999px;padding:3px 10px;color:var(--ink)}
+.chip.ask{background:var(--brand-soft);color:var(--brand);font-weight:600}
 .scenario{font-size:17px;line-height:1.55;margin:4px 0 16px}
 .qrow{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
 @media(max-width:600px){.qrow{grid-template-columns:1fr}}
 .qrow .lab b{display:block}
 .qrow .lab span{font-size:13px;color:var(--muted)}
 .seg{display:flex;gap:6px;flex-wrap:wrap}
-.seg button{flex:1;min-width:92px;font:600 14px var(--font);padding:9px 8px;border-radius:10px;border:1.5px solid var(--line);background:#fff;cursor:pointer}
+.seg button{flex:1;min-width:92px;font:600 14px var(--font);padding:9px 8px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);cursor:pointer}
 .seg button.sel.v0,.seg button.sel[data-v="0"]{background:var(--op-soft);border-color:var(--op)}
 .seg button.sel[data-v="1"]{background:var(--man-soft);border-color:var(--man)}
 .seg button.sel[data-v="2"]{background:var(--str-soft);border-color:var(--str)}
-.seg button.sel.vb{background:#e8edf4;border-color:var(--brand)}
+.seg button.sel.vb{background:var(--brand-soft);border-color:var(--brand)}
 .seg button.right{box-shadow:0 0 0 3px var(--op) inset}
 .seg button.wrong{box-shadow:0 0 0 3px var(--str) inset}
 .derived{font-size:14px;margin:10px 0 0;color:var(--muted)}
@@ -87,23 +89,50 @@ select,.btn{font:inherit;font-size:14px;border:1px solid var(--line);background:
 .reveal.on{display:block}
 .res{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
 .pill{border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
-.ok{background:var(--op-soft);color:#1d5e46} .no{background:var(--str-soft);color:#7d2a24}
-.trap{background:#fbf7ea;border-radius:10px;padding:10px 12px;margin:8px 0;font-size:15px}
+.ok{background:var(--op-soft);color:var(--op-ink)} .no{background:var(--str-soft);color:var(--str-ink)}
+.trap{background:var(--note);border-radius:10px;padding:10px 12px;margin:8px 0;font-size:15px}
 .why{font-size:15px}
 .actions{display:flex;gap:8px;justify-content:space-between;margin-top:16px;flex-wrap:wrap}
 .progress{font-size:13px;color:var(--muted)}
 /* stats */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 @media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
-.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
 .stat .n{font-size:26px;font-weight:700;letter-spacing:-.02em}
 .stat .t{font-size:13px;color:var(--muted)}
 .hbar{display:grid;grid-template-columns:130px 1fr 54px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
-.hbar .track{height:12px;background:#eee;border-radius:6px;overflow:hidden}
+.hbar .track{height:12px;background:var(--track);border-radius:6px;overflow:hidden}
 .hbar .fill{height:100%;background:var(--brand)}
 .bias{font-size:14px;margin:4px 0}
+/* audit diri */
+.form-grid{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center}
+@media(max-width:600px){.form-grid{grid-template-columns:1fr}}
+textarea,input[type=number],input[type=text]{font:inherit;font-size:15px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;width:100%;background:var(--card);color:var(--ink)}
+textarea{min-height:64px;resize:vertical}
+.seg.sm button{min-width:70px;padding:7px 6px;font-size:13px}
+.hint{font-size:13px;color:var(--muted);margin-top:4px}
+.livebox{border-radius:12px;padding:12px 14px;margin-top:14px;border:1px solid var(--line);background:var(--chip);font-size:15px}
+.livebox b.lv{font-size:16px}
+.items{display:flex;flex-direction:column;gap:10px}
+.item{border:1px solid var(--line);border-left:5px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card)}
+.item.L0{border-left-color:var(--op)} .item.L1{border-left-color:var(--man)} .item.L2{border-left-color:var(--str)}
+.item .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.item .txt{font-weight:600}
+.item .meta{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.item .adv{font-size:14px;margin:4px 0 0;padding-left:18px}
+.item .adv li{margin:2px 0}
+.item .ops{display:flex;gap:6px;flex-shrink:0}
+.item .ops button{font-size:12px;padding:4px 8px}
+.btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+.stack{display:flex;height:26px;border-radius:8px;overflow:hidden;background:var(--track);margin:8px 0}
+.stack div{height:100%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;white-space:nowrap;overflow:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.callout{border-radius:12px;padding:12px 14px;background:var(--brand-soft);font-size:15px;margin-top:10px}
+.steps{margin:6px 0 0;padding-left:20px;font-size:14px} .steps li{margin:3px 0}
+@media print{header nav,.toolbar,#auditForm,.item .ops,footer,.noprint{display:none!important} body{background:#fff} .card{border-color:#ccc}}
 footer{text-align:center;font-size:12px;color:var(--muted);padding:20px}
-kbd{font:12px ui-monospace,monospace;background:#eee;border-radius:4px;padding:1px 5px}
+kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;padding:1px 5px}
 </style>
 </head>
 <body>
@@ -113,6 +142,7 @@ kbd{font:12px ui-monospace,monospace;background:#eee;border-radius:4px;padding:1
   <nav>
     <button data-tab="kerangka" class="on">Kerangka</button>
     <button data-tab="latihan">Latihan</button>
+    <button data-tab="audit">Audit Diri</button>
     <button data-tab="rekap">Rekap</button>
   </nav>
 </div></header>
@@ -167,7 +197,7 @@ kbd{font:12px ui-monospace,monospace;background:#eee;border-radius:4px;padding:1
       <div>Horizon</div><div class="bar"><i style="width:33%;background:var(--op)"></i></div>
       <div>Batas</div><div class="bar"><i style="width:100%;background:var(--str)"></i></div>
       <div>Reversibilitas</div><div class="bar"><i style="width:66%;background:var(--man)"></i></div>
-      <div class="arrow">Level</div><div><span class="pill" style="background:var(--str-soft);color:#7d2a24">Strategis</span></div>
+      <div class="arrow">Level</div><div><span class="pill" style="background:var(--str-soft);color:var(--str-ink)">Strategis</span></div>
     </div>
     <p class="small" style="margin:0">Contoh: retur tinggi biasanya operasional. Tapi kalau penyebabnya kualitas produk yang mulai viral dan mengancam merek, sumbu <b>Batas</b> naik ke level pasar, dan masalahnya menjadi strategis.</p>
     <p class="small muted" style="margin:8px 0 0">Ambang bersifat relatif terhadap ukuran perusahaan. Satu outlet rugi di jaringan 12 outlet berbeda dengan satu outlet rugi dari 2 outlet.</p>
@@ -192,7 +222,7 @@ kbd{font:12px ui-monospace,monospace;background:#eee;border-radius:4px;padding:1
     <p class="muted small">Bandingkan level masalah dengan level orang yang sedang memegangnya.</p>
     <div class="verdicts">
       <div class="vbox" style="background:var(--op-soft)"><b>Delegasikan</b><span class="small">Level masalah di bawah levelmu. Serahkan, atau buatkan sistemnya. Tanyakan: kenapa aku yang memegang ini?</span></div>
-      <div class="vbox" style="background:#e8edf4"><b>Pegang</b><span class="small">Level masalah sesuai levelmu. Lindungi waktumu untuk ini.</span></div>
+      <div class="vbox" style="background:var(--brand-soft)"><b>Pegang</b><span class="small">Level masalah sesuai levelmu. Lindungi waktumu untuk ini.</span></div>
       <div class="vbox" style="background:var(--str-soft)"><b>Eskalasikan</b><span class="small">Level masalah di atas levelmu. Naikkan ke atas, sambil tetap mengeksekusi bagianmu.</span></div>
     </div>
   </div>
@@ -211,7 +241,7 @@ kbd{font:12px ui-monospace,monospace;background:#eee;border-radius:4px;padding:1
   <div class="card">
     <h3>Rujukan</h3>
     <p class="small muted" style="margin:0">Elliott Jaques, <i>Requisite Organization</i> · H. Igor Ansoff, <i>Corporate Strategy</i> · Herbert A. Simon, <i>The New Science of Management Decision</i> · Andrew S. Grove, <i>High Output Management</i> · Ram Charan dkk., <i>The Leadership Pipeline</i> · Michael E. Gerber, <i>The E-Myth Revisited</i> · Richard Rumelt, <i>Good Strategy Bad Strategy</i>. Ambang horizon adalah heuristik, bukan hukum.</p>
-    <div style="margin-top:14px"><button class="btn primary" data-go="latihan">Mulai latihan →</button></div>
+    <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" data-go="latihan">Mulai latihan →</button><button class="btn" data-go="audit">Audit masalahku sendiri</button></div>
   </div>
 </section>
 
@@ -255,6 +285,79 @@ kbd{font:12px ui-monospace,monospace;background:#eee;border-radius:4px;padding:1
     </div>
   </div>
   <p class="small muted">Pintasan: <kbd>1</kbd>–<kbd>3</kbd> isi parameter berikutnya, <kbd>Enter</kbd> cek atau lanjut.</p>
+</section>
+
+<!-- AUDIT DIRI -->
+<section id="audit">
+  <div class="card">
+    <h2>Audit diri: kamu bekerja di level yang mana?</h2>
+    <p class="muted small" style="margin:0 0 10px">Masukkan 5–10 masalah yang paling menyita waktumu minggu ini. Nilai setiap masalah dengan tiga parameter, lalu lihat berapa banyak waktumu yang dipakai di bawah, sesuai, atau di atas levelmu.</p>
+    <ol class="steps muted">
+      <li>Tentukan levelmu sendiri.</li>
+      <li>Tulis masalahnya dan perkiraan jam per minggu.</li>
+      <li>Skor Horizon, Batas, Reversibilitas. Level = skor tertinggi.</li>
+      <li>Pilih maksimal tiga tindakan untuk minggu depan.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <div class="form-grid">
+      <div><b>Levelku</b></div>
+      <div class="seg sm" id="aMyLvl"><button data-v="0">Operasional</button><button data-v="1">Manajerial</button><button data-v="2">Strategis</button></div>
+      <div></div>
+      <div class="hint" style="margin-top:-4px">Operasional: menjalankan pekerjaan atau memimpin satu tim kecil. Manajerial: mengelola lintas tim atau satu fungsi. Strategis: pemilik, direksi, atau pimpinan unit bisnis.</div>
+    </div>
+  </div>
+
+  <div class="card" id="auditForm">
+    <h3 id="aFormTitle">Tambah masalah</h3>
+    <div class="form-grid">
+      <div><b>Masalah</b></div>
+      <div><textarea id="aText" maxlength="400" placeholder="Contoh: Saya memeriksa laporan kas tiap toko setiap Senin."></textarea></div>
+      <div><b>Jam per minggu</b></div>
+      <div><input type="number" id="aHours" min="0" max="80" step="0.5" placeholder="mis. 3" style="max-width:140px"></div>
+    </div>
+    <div class="qrow"><div class="lab"><b>Horizon</b><span>Berapa lama dampaknya terasa penuh?</span></div>
+      <div><div class="seg" data-a="h"><button data-v="0">Hari–minggu</button><button data-v="1">Bulan–±1 tahun</button><button data-v="2">Bertahun-tahun</button></div></div></div>
+    <div class="qrow"><div class="lab"><b>Batas</b><span>Batas apa yang dilintasi?</span></div>
+      <div><div class="seg" data-a="b"><button data-v="0">Satu tim</button><button data-v="1">Lintas fungsi</button><button data-v="2">Pasar, mitra kunci, pemodal, keberlangsungan</button></div></div></div>
+    <div class="qrow"><div class="lab"><b>Reversibilitas</b><span>Seberapa mahal kalau salah?</span></div>
+      <div><div class="seg" data-a="r"><button data-v="0">Murah, mudah diulang</button><button data-v="1">Sedang, preseden kecil</button><button data-v="2">Mahal, sulit ditarik</button></div></div></div>
+    <div class="qrow"><div class="lab"><b>Berulang?</b><span>Muncul lagi dan lagi?</span></div>
+      <div><div class="seg sm" data-a="rep"><button data-v="0">Tidak</button><button data-v="1">Ya, penyebab internal</button><button data-v="2">Ya, penyebab eksternal (pasar)</button></div></div></div>
+    <div class="qrow" id="aTrmRow" style="display:none"><div class="lab"><b>Calon penerima</b><span>Kematangan dia pada tugas ini</span></div>
+      <div><div class="seg sm" data-a="trm"><button data-v="0">Rendah</button><button data-v="1">Sedang</button><button data-v="2">Tinggi</button><button data-v="-1">Belum ada orangnya</button></div></div></div>
+
+    <div class="livebox" id="aLive">Isi levelmu dan tiga parameter untuk melihat hasilnya.</div>
+    <div class="actions">
+      <button class="btn" id="aCancel" style="display:none">Batal</button>
+      <span></span>
+      <button class="btn primary" id="aAdd" disabled>Tambahkan</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="top" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <h3 style="margin:0">Ringkasan waktu</h3>
+      <div class="noprint" style="display:flex;gap:6px;flex-wrap:wrap">
+        <button class="btn" id="aCopy">Salin ringkasan</button>
+        <button class="btn" id="aPrint">Cetak / PDF</button>
+      </div>
+    </div>
+    <div id="aSummary"><p class="muted small">Belum ada masalah yang dinilai.</p></div>
+  </div>
+
+  <div class="card">
+    <h3>Tindakan minggu depan <span class="muted small" id="aPickCount"></span></h3>
+    <div id="aPicks"><p class="muted small">Tandai maksimal tiga masalah dengan tombol <b>Jadikan tindakan</b>.</p></div>
+  </div>
+
+  <div class="card">
+    <h3>Daftar masalah</h3>
+    <div class="items" id="aList"></div>
+  </div>
+  <button class="btn noprint" id="aReset">Hapus semua data audit</button>
+  <p class="small muted noprint">Data audit hanya tersimpan di browser ini.</p>
 </section>
 
 <!-- REKAP -->
@@ -319,7 +422,7 @@ document.getElementById('shuffle').onclick=buildQueue;
 
 function nextCase(){
   checked=false; ans={};
-  document.querySelectorAll('.seg button').forEach(b=>b.classList.remove('sel','right','wrong'));
+  document.querySelectorAll('#caseCard .seg button').forEach(b=>b.classList.remove('sel','right','wrong'));
   document.getElementById('reveal').classList.remove('on');
   document.getElementById('check').style.display=''; document.getElementById('next').style.display='none';
   document.getElementById('check').disabled=true;
@@ -342,7 +445,7 @@ function nextCase(){
   updateDerived();
 }
 
-document.querySelectorAll('.seg').forEach(seg=>{
+document.querySelectorAll('#caseCard .seg').forEach(seg=>{
   seg.querySelectorAll('button').forEach(btn=>btn.onclick=()=>{
     if(checked) return;
     seg.querySelectorAll('button').forEach(b=>b.classList.remove('sel'));
@@ -364,7 +467,7 @@ function check(){
   const res={}; let allOk=true;
   ['h','b','r'].forEach(k=>{
     res[k]=ans[k]===cur[k];
-    const seg=document.querySelector(`.seg[data-k="${k}"]`);
+    const seg=document.querySelector(`#caseCard .seg[data-k="${k}"]`);
     seg.querySelectorAll('button').forEach(b=>{
       if(+b.dataset.v===cur[k]) b.classList.add('right');
       else if(b.classList.contains('sel')) b.classList.add('wrong');
@@ -372,7 +475,7 @@ function check(){
   });
   const myLvl=Math.max(ans.h,ans.b,ans.r);
   res.lvl = myLvl===cur.lvl; res.v = ans.v===cur.verdict;
-  document.querySelectorAll('.seg[data-k="v"] button').forEach(b=>{
+  document.querySelectorAll('#caseCard .seg[data-k="v"] button').forEach(b=>{
     if(b.dataset.v===cur.verdict) b.classList.add('right'); else if(b.classList.contains('sel')) b.classList.add('wrong');
   });
   allOk = res.lvl && res.v;
@@ -380,7 +483,7 @@ function check(){
   save();
   const pill=(ok,t)=>`<span class="pill ${ok?'ok':'no'}">${ok?'✓':'✗'} ${t}</span>`;
   document.getElementById('res').innerHTML =
-    `<span class="pill" style="background:#f0eee7">Jawaban: <b style="color:${LC[cur.lvl]}">${L[cur.lvl]}</b> → ${cur.verdict}</span>` +
+    `<span class="pill" style="background:var(--chip)">Jawaban: <b style="color:${LC[cur.lvl]}">${L[cur.lvl]}</b> → ${cur.verdict}</span>` +
     pill(res.lvl,'Level') + pill(res.v,'Tindakan') +
     ['h','b','r'].map(k=>pill(res[k], `${PN[k]}: ${L[cur[k]]}`)).join('');
   document.getElementById('trap').textContent=cur.trap;
@@ -399,7 +502,7 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Enter'){ e.preventDefault(); checked ? nextCase() : (!document.getElementById('check').disabled && check()); return; }
   if(['1','2','3'].includes(e.key) && !checked){
     const k=['h','b','r','v'].find(k=>!(k in ans)); if(!k) return;
-    const seg=document.querySelector(`.seg[data-k="${k}"]`);
+    const seg=document.querySelector(`#caseCard .seg[data-k="${k}"]`);
     seg.querySelectorAll('button')[+e.key-1].click();
   }
 });
@@ -432,6 +535,179 @@ function renderStats(){
   }).join('');
 }
 document.getElementById('reset').onclick=()=>{ if(confirm('Hapus semua riwayat latihan di perangkat ini?')){ hist={}; save(); renderStats(); buildQueue(); } };
+
+// ===== audit diri =====
+const AKEY='plm-audit-v1';
+let audit={my:null,items:[]};
+try{ const a=JSON.parse(localStorage.getItem(AKEY)||'null'); if(a&&Array.isArray(a.items)) audit=a; }catch(e){}
+function aSave(){ try{ localStorage.setItem(AKEY, JSON.stringify(audit)); }catch(e){} }
+const esc=s=>String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const VC={Delegasikan:'var(--op-soft)',Pegang:'var(--brand-soft)',Eskalasikan:'var(--str-soft)'};
+const fmtH=n=>(Math.round(n*10)/10).toString().replace('.',',');
+let aForm={}, aEdit=null;
+
+function assess(it,my){
+  const lvl=Math.max(it.h,it.b,it.r);
+  const drivers=['h','b','r'].filter(k=>it[k]===lvl).map(k=>PN[k]);
+  const verdict = my==null ? null : (lvl===my?'Pegang':(lvl<my?'Delegasikan':'Eskalasikan'));
+  const adv=[];
+  if(verdict==='Delegasikan'){
+    if(it.rep===1) adv.push('Berulang dengan penyebab internal: buat sistemnya sekali (SOP, template, batas wewenang), lalu serahkan. Jangan sekadar menyerahkan kasus per kasus.');
+    else adv.push(`Serahkan ke orang di level ${L[lvl].toLowerCase()}. Tanyakan: kenapa aku yang memegang ini?`);
+    if(it.trm===0) adv.push('Kematangan penerima rendah: beri arahan jelas dan checkpoint rapat. Putuskan bersama dulu, tapi dia yang mengerjakan.');
+    else if(it.trm===1) adv.push(it.r>=1 ? 'Kematangan sedang: dia mengusulkan, kamu menguji. Karena keputusannya tidak sepenuhnya reversibel, setujui dulu sebelum jalan.' : 'Kematangan sedang: dia mengusulkan, kamu menguji. Keputusannya reversibel, jadi boleh "your call".');
+    else if(it.trm===2) adv.push(it.r>=1 ? 'Kematangan tinggi: lepas dan pantau lewat hasil. Minta dikabari hanya untuk bagian yang menciptakan preseden.' : 'Kematangan tinggi: lepas sepenuhnya, pantau lewat hasil.');
+    else if(it.trm===-1) adv.push('Belum ada orangnya: itulah masalah yang sebenarnya. Menyiapkan orang itu adalah pekerjaan di levelmu.');
+  } else if(verdict==='Pegang'){
+    adv.push('Sesuai levelmu. Lindungi waktumu untuk ini dan jangan biarkan tergeser urusan level bawah.');
+    if(it.rep===1) adv.push('Karena berulang, tetap buat sistemnya supaya kali berikutnya tidak menyita waktumu lagi.');
+  } else if(verdict==='Eskalasikan'){
+    adv.push(`Naikkan ke level ${L[lvl].toLowerCase()} dengan data: skor ${drivers.join(' dan ')} yang membuatnya naik. Tetap eksekusi bagianmu.`);
+    adv.push('Bisa juga jadi bahan pengembanganmu: minta ikut dalam pengambilan keputusannya.');
+  }
+  if(it.rep===2){
+    if(lvl<2) adv.push('Berulang dengan penyebab eksternal di pasar adalah sinyal strategis. Cek lagi: apakah Batas seharusnya 2? Sistem internal saja tidak cukup.');
+    else adv.push('Berulang dengan penyebab eksternal: perlakukan sebagai pola pasar, bukan insiden. Sistem internal tidak cukup.');
+  }
+  return {lvl,drivers,verdict,adv};
+}
+
+function aSegs(){
+  document.querySelectorAll('#auditForm .seg').forEach(seg=>{
+    const k=seg.dataset.a;
+    seg.querySelectorAll('button').forEach(b=>{
+      const on = (k in aForm) && aForm[k]===+b.dataset.v;
+      b.classList.toggle('sel',on); b.classList.toggle('vb', on && (k==='rep'||k==='trm'));
+    });
+  });
+  document.querySelectorAll('#aMyLvl button').forEach(b=>b.classList.toggle('sel', audit.my===+b.dataset.v));
+}
+document.querySelectorAll('#auditForm .seg').forEach(seg=>{
+  seg.querySelectorAll('button').forEach(btn=>btn.onclick=()=>{ aForm[seg.dataset.a]=+btn.dataset.v; aSegs(); aLive(); });
+});
+document.querySelectorAll('#aMyLvl button').forEach(btn=>btn.onclick=()=>{ audit.my=+btn.dataset.v; aSave(); aSegs(); aLive(); aRender(); });
+['aText','aHours'].forEach(id=>document.getElementById(id).oninput=aLive);
+
+function aLive(){
+  const ok3=['h','b','r'].every(k=>k in aForm);
+  const box=document.getElementById('aLive');
+  const lvlNow = ok3 ? Math.max(aForm.h,aForm.b,aForm.r) : null;
+  const showTrm = ok3 && audit.my!=null && lvlNow<audit.my;
+  document.getElementById('aTrmRow').style.display = showTrm ? '' : 'none';
+  if(!showTrm) delete aForm.trm;
+  const ready = ok3 && audit.my!=null && document.getElementById('aText').value.trim();
+  document.getElementById('aAdd').disabled=!ready;
+  if(audit.my==null){ box.innerHTML='Pilih <b>levelku</b> dulu di atas.'; return; }
+  if(!ok3){ box.innerHTML='Isi tiga parameter untuk melihat level dan tindakannya.'; return; }
+  const a=assess({h:aForm.h,b:aForm.b,r:aForm.r,rep:aForm.rep||0,trm:aForm.trm},audit.my);
+  box.style.background=VC[a.verdict];
+  box.innerHTML=`Level: <b class="lv" style="color:${LC[a.lvl]}">${L[a.lvl]}</b> ${a.lvl?`<span class="muted small">(naik karena ${a.drivers.join(', ')})</span>`:''} → <b>${a.verdict}</b><ul class="adv" style="padding-left:18px;margin:6px 0 0">${a.adv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+}
+
+function aResetForm(){
+  aForm={}; aEdit=null;
+  document.getElementById('aText').value=''; document.getElementById('aHours').value='';
+  document.getElementById('aFormTitle').textContent='Tambah masalah';
+  document.getElementById('aAdd').textContent='Tambahkan';
+  document.getElementById('aCancel').style.display='none';
+  document.getElementById('aLive').style.background='';
+  aSegs(); aLive();
+}
+document.getElementById('aCancel').onclick=aResetForm;
+document.getElementById('aAdd').onclick=()=>{
+  const text=document.getElementById('aText').value.trim(); if(!text) return;
+  let hours=parseFloat(String(document.getElementById('aHours').value).replace(',','.')); if(!(hours>=0)) hours=0; hours=Math.min(hours,80);
+  const it={text,hours,h:aForm.h,b:aForm.b,r:aForm.r,rep:aForm.rep||0};
+  if('trm' in aForm) it.trm=aForm.trm;
+  if(aEdit!=null){ it.pick=audit.items[aEdit].pick||false; audit.items[aEdit]=it; } else audit.items.push(it);
+  aSave(); aResetForm(); aRender();
+};
+
+function aRender(){
+  const my=audit.my, items=audit.items;
+  const list=document.getElementById('aList');
+  if(!items.length){ list.innerHTML='<p class="muted small">Belum ada masalah.</p>'; }
+  else list.innerHTML=items.map((it,i)=>{
+    const a=assess(it,my);
+    const trmTxt = it.trm==null?'':` · penerima: ${it.trm===-1?'belum ada':['kematangan rendah','kematangan sedang','kematangan tinggi'][it.trm]}`;
+    return `<div class="item L${a.lvl}"><div class="top"><div class="txt">${esc(it.text)}</div>
+      <div class="ops noprint"><button class="btn ${it.pick?'on':''}" data-pick="${i}">${it.pick?'✓ Tindakan':'Jadikan tindakan'}</button><button class="btn" data-edit="${i}">Ubah</button><button class="btn" data-del="${i}">Hapus</button></div></div>
+      <div class="meta"><span class="chip">${fmtH(it.hours)} jam/minggu</span><span class="chip">H${it.h} · B${it.b} · R${it.r}</span><span class="pill" style="background:var(--chip);color:${LC[a.lvl]}">${L[a.lvl]}</span>${a.verdict?`<span class="pill" style="background:${VC[a.verdict]}">${a.verdict}</span>`:''}${it.rep?`<span class="chip">berulang (${it.rep===1?'internal':'eksternal'})</span>`:''}</div>
+      ${a.verdict?`<ul class="adv">${a.adv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<div class="small muted">${trmTxt.replace(/^ · /,'')}</div></div>`;
+  }).join('');
+  list.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{ if(confirm('Hapus masalah ini?')){ audit.items.splice(+b.dataset.del,1); aSave(); if(aEdit!=null) aResetForm(); aRender(); }});
+  list.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>{
+    const i=+b.dataset.edit, it=audit.items[i]; aEdit=i;
+    aForm={h:it.h,b:it.b,r:it.r,rep:it.rep}; if(it.trm!=null) aForm.trm=it.trm;
+    document.getElementById('aText').value=it.text; document.getElementById('aHours').value=it.hours||'';
+    document.getElementById('aFormTitle').textContent='Ubah masalah'; document.getElementById('aAdd').textContent='Simpan perubahan';
+    document.getElementById('aCancel').style.display='';
+    aSegs(); aLive(); document.getElementById('auditForm').scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  list.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{
+    const it=audit.items[+b.dataset.pick];
+    if(!it.pick && items.filter(x=>x.pick).length>=3){ alert('Maksimal tiga tindakan. Lepaskan salah satu dulu.'); return; }
+    it.pick=!it.pick; aSave(); aRender();
+  });
+
+  // ringkasan
+  const sum=document.getElementById('aSummary');
+  if(!items.length){ sum.innerHTML='<p class="muted small">Belum ada masalah yang dinilai.</p>'; }
+  else{
+    const tot=items.reduce((s,x)=>s+(x.hours||0),0);
+    const byL=[0,1,2].map(l=>items.filter(x=>Math.max(x.h,x.b,x.r)===l));
+    const hrs=byL.map(g=>g.reduce((s,x)=>s+(x.hours||0),0));
+    const useHours = tot>0;
+    const share=l=>useHours? (hrs[l]/tot*100) : (byL[l].length/items.length*100);
+    const seg=l=>{ const p=share(l); return p>0?`<div style="width:${p}%;background:${LC[l]}">${Math.round(p)}%</div>`:''; };
+    let html=`<div class="stack">${seg(0)}${seg(1)}${seg(2)}</div>
+      <div class="legend">${[0,1,2].map(l=>`<span><i style="background:${LC[l]}"></i>${L[l]}: ${byL[l].length} masalah${useHours?`, ${fmtH(hrs[l])} jam`:''}</span>`).join('')}</div>`;
+    if(!useHours) html+='<p class="small muted">Isi jam per minggu supaya proporsi dihitung dari waktu, bukan jumlah masalah.</p>';
+    if(my!=null){
+      const below=items.filter(x=>Math.max(x.h,x.b,x.r)<my), at=items.filter(x=>Math.max(x.h,x.b,x.r)===my), above=items.filter(x=>Math.max(x.h,x.b,x.r)>my);
+      const hs=g=>g.reduce((s,x)=>s+(x.hours||0),0);
+      const pct=g=>useHours? Math.round(hs(g)/tot*100) : Math.round(g.length/items.length*100);
+      const unit=g=>useHours?`${fmtH(hs(g))} jam (${pct(g)}%)`:`${g.length} masalah (${pct(g)}%)`;
+      let msg;
+      if(pct(below)>=50) msg=`<b>Lebih dari separuh waktumu ada di bawah levelmu.</b> Ini pola yang paling umum: pemimpin sibuk mengurus masalah level bawah, sehingga pekerjaan di levelnya sendiri tertunda. Mulai dari yang jamnya terbesar dan berulang.`;
+      else if(pct(below)>=25) msg=`Seperempat atau lebih waktumu ada di bawah levelmu. Ada ruang yang bisa dibebaskan untuk pekerjaan di levelmu.`;
+      else if(pct(at)>=50) msg=`Sebagian besar waktumu sudah di levelmu. Lindungi pola ini.`;
+      else msg=`Cek apakah masalah di atas levelmu sudah dinaikkan, dan apakah daftarmu sudah mencakup pekerjaan di levelmu sendiri.`;
+      html+=`<div class="callout">Di bawah levelmu (delegasikan): <b>${unit(below)}</b><br>Sesuai levelmu (pegang): <b>${unit(at)}</b><br>Di atas levelmu (eskalasikan): <b>${unit(above)}</b><p style="margin:8px 0 0">${msg}</p></div>`;
+      if(!at.length && L[my]) html+=`<p class="small muted">Tidak ada satu pun masalah di level ${L[my].toLowerCase()} dalam daftarmu. Apa pekerjaan di levelmu yang tertunda karena hal-hal di atas?</p>`;
+    } else html+='<p class="small muted">Pilih levelmu untuk melihat proporsi di bawah, sesuai, dan di atas level.</p>';
+    sum.innerHTML=html;
+  }
+
+  // tindakan
+  const picks=items.map((x,i)=>({x,i})).filter(o=>o.x.pick);
+  document.getElementById('aPickCount').textContent = `(${picks.length}/3)`;
+  const pEl=document.getElementById('aPicks');
+  if(picks.length) pEl.innerHTML='<ol class="steps">'+picks.map(({x})=>{ const a=assess(x,my); return `<li><b>${a.verdict||L[a.lvl]}:</b> ${esc(x.text)}<div class="small muted">${esc(a.adv[0]||'')}</div></li>`; }).join('')+'</ol>';
+  else{
+    const sug = my==null?[]: items.filter(x=>Math.max(x.h,x.b,x.r)!==my).sort((a,b)=>(b.hours||0)-(a.hours||0)+(b.rep?0.5:0)-(a.rep?0.5:0)).slice(0,3);
+    pEl.innerHTML='<p class="muted small">Tandai maksimal tiga masalah dengan tombol <b>Jadikan tindakan</b>.'+(sug.length?` Saran: mulai dari yang paling banyak menyita jam dan tidak sesuai levelmu, misalnya "${esc(sug[0].text.slice(0,80))}${sug[0].text.length>80?'…':''}".`:'')+'</p>';
+  }
+}
+
+function aText(){
+  const my=audit.my, items=audit.items;
+  const lines=[`Audit Diri · Peta Level Masalah`, `Levelku: ${my==null?'-':L[my]}`, ''];
+  items.forEach((it,i)=>{ const a=assess(it,my); lines.push(`${i+1}. ${it.text}`, `   ${fmtH(it.hours)} jam/minggu · H${it.h} B${it.b} R${it.r} → ${L[a.lvl]}${a.verdict?' → '+a.verdict:''}${it.rep?` · berulang (${it.rep===1?'internal':'eksternal'})`:''}`); });
+  const tot=items.reduce((s,x)=>s+(x.hours||0),0);
+  if(tot>0){ lines.push(''); [0,1,2].forEach(l=>{ const h=items.filter(x=>Math.max(x.h,x.b,x.r)===l).reduce((s,x)=>s+(x.hours||0),0); lines.push(`${L[l]}: ${fmtH(h)} jam (${Math.round(h/tot*100)}%)`); }); }
+  const picks=items.filter(x=>x.pick);
+  if(picks.length){ lines.push('','Tindakan minggu depan:'); picks.forEach((x,i)=>{ const a=assess(x,my); lines.push(`${i+1}. ${a.verdict||L[a.lvl]}: ${x.text}`); }); }
+  return lines.join('\n');
+}
+document.getElementById('aCopy').onclick=async()=>{
+  const t=aText();
+  try{ await navigator.clipboard.writeText(t); alert('Ringkasan disalin.'); }
+  catch(e){ const ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy'); alert('Ringkasan disalin.');}catch(_){ prompt('Salin teks ini:', t); } ta.remove(); }
+};
+document.getElementById('aPrint').onclick=()=>window.print();
+document.getElementById('aReset').onclick=()=>{ if(confirm('Hapus semua data audit di perangkat ini?')){ audit={my:null,items:[]}; aSave(); aResetForm(); aRender(); } };
+aSegs(); aLive(); aRender();
 
 buildQueue();
 </script>

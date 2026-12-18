@@ -14,24 +14,26 @@ Lihat `.claude/skills/problem-level-mapping/SKILL.md`. Ringkasnya: tiga paramete
 
 ## Struktur
 
-- `data/cases.json`: 200 kasus. Field: `ind` industri, `size` (UMKM/Menengah/Korporasi), `asker`, `al` level penanya (0/1/2), `q` skenario, `h`/`b`/`r` skor 0-2, `rep` berulang (0/1), `trap`, `why`. `id`, `lvl`, `verdict` dihitung otomatis.
-- `src/template.html`: halaman (tab Kerangka, Latihan, Rekap). Data disisipkan di placeholder `/*__DATA__*/[]`.
+- `data/cases.json`: 242 kasus. Field: `ind` industri, `size` (UMKM/Menengah/Korporasi), `asker`, `al` level penanya (0/1/2), `q` skenario, `h`/`b`/`r` skor 0-2, `rep` berulang (0/1), `trap`, `why`. `id`, `lvl`, `verdict` dihitung otomatis.
+- `src/template.html`: halaman (tab Kerangka, Latihan, Audit Diri, Rekap). Data disisipkan di placeholder `/*__DATA__*/[]`.
 - `scripts/build.py`: hitung ulang id/lvl/verdict, lalu tulis `dist/index.html`.
 - `dist/index.html`: hasil build, satu file mandiri, siap deploy.
 
-Jalankan `python3 scripts/build.py` setiap kali data atau template berubah.
+- `REVIEW.md`: catatan tinjauan kunci jawaban dan daftar kasus yang masih zona abu-abu.
+
+Jalankan `python3 scripts/build.py` setiap kali data atau template berubah. Kasus baru ditambahkan di akhir daftar supaya ID lama (dan riwayat latihan peserta) tidak bergeser.
 
 ## Catatan
 
-- Kunci jawaban ditulis oleh Claude; beberapa kasus di zona abu-abu (misalnya #146 wedding organizer 15%, #122 transparansi gaji) perlu ditinjau pemilik.
-- Distribusi saat ini: 91 strategis, 68 manajerial, 41 operasional; tindakan 81 Delegasikan, 77 Eskalasikan, 42 Pegang.
-- Warna belum mengikuti brand Bisa Academy; atur di variabel CSS `--brand`, `--op`, `--man`, `--str` di atas template.
-- Riwayat latihan disimpan di localStorage browser peserta; belum ada akun atau leaderboard.
+- Kunci jawaban ditulis oleh Claude dan sudah ditinjau ulang sekali (lihat `REVIEW.md`); kasus zona abu-abu yang tersisa (#75, #96, #122, #140) perlu keputusan pemilik.
+- Distribusi saat ini: 108 strategis, 84 manajerial, 50 operasional; tindakan 89 Delegasikan, 86 Eskalasikan, 67 Pegang. Ukuran: 174 Menengah, 36 UMKM, 32 Korporasi.
+- Semua warna ada di blok `:root` paling atas template (`--brand`, `--brand-soft`, `--on-brand`, `--op`, `--man`, `--str`, dan varian `-soft`/`-ink`). Tidak ada warna hard-coded di luar blok itu, kecuali teks putih di dalam batang ringkasan audit.
+- Riwayat latihan (`plm-history-v1`) dan data audit diri (`plm-audit-v1`) disimpan di localStorage browser peserta; belum ada akun atau leaderboard.
+- Audit Diri: peserta memilih levelnya, memasukkan masalah + jam per minggu, menilai h/b/r, menandai berulang (internal/eksternal) dan kematangan penerima delegasi. Halaman menghitung level, tindakan, saran (filter sistem + TRM), proporsi waktu di bawah/sesuai/di atas level, dan maksimal tiga tindakan. Bisa disalin sebagai teks atau dicetak.
 - Bahasa konten: Indonesia.
 
 ## Ide lanjutan
 
-- Sesuaikan tampilan dengan brand Bisa Academy.
-- Tinjau kunci jawaban kasus ambigu; tambah kasus dari pengalaman nyata.
-- Mode audit diri: peserta memasukkan masalahnya sendiri dan menilai dengan tiga parameter.
+- Isi warna brand Bisa Academy yang sebenarnya di blok `:root`.
+- Putuskan kasus zona abu-abu di `REVIEW.md`; tambah kasus dari pengalaman nyata.
 - Simpan progres per akun jika Bisa Academy punya backend.
