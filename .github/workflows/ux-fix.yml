@@ -14,55 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Patch template
-        run: |
-          python3 - <<'PY'
-          import sys, pathlib
-          p = pathlib.Path('src/template.html')
-          s = p.read_text(encoding='utf-8')
-          if '.hprog{' in s and "const XA=['start','middle','end']" in s:
-              print('already applied'); sys.exit(0)
-          def rep(old,new):
-              global s
-              assert s.count(old)==1, ('pattern not found once', s.count(old), old[:60])
-              s=s.replace(old,new)
-          rep("footer{text-align:center;font-size:0.75rem;color:var(--muted);padding:20px}",
-          """footer{text-align:center;font-size:0.75rem;color:var(--muted);padding:20px}
-          .hprog{height:6px;border-radius:3px;background:var(--track);overflow:hidden;margin:0 0 12px}
-          .hprog i{display:block;height:100%;background:var(--brand-ink);width:0;transition:width 220ms ease-out}
-          @media (max-width:520px){header{padding:12px 16px 0}.logo{margin-bottom:8px}header h1{font-size:1.375rem}header p{margin:2px 0 12px;font-size:.875rem}}
-          @media (prefers-reduced-motion:reduce){.hprog i{transition:none}}""")
-          rep("""<p class="muted" style="margin:0">Yang menentukan bukan topiknya, tapi seberapa besar akibatnya. Karyawan resign bisa urusan kecil, bisa juga urusan owner.</p>
-            </div>""",
-          """<p class="muted" style="margin:0">Yang menentukan bukan topiknya, tapi seberapa besar akibatnya. Karyawan resign bisa urusan kecil, bisa juga urusan owner.</p>
-              <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><button class="btn primary" data-go="latihan">Mulai latihan →</button><button class="btn" data-go="audit">Cek masalahku sendiri</button></div>
-            </div>""")
-          rep("""    <span class="progress" id="prog"></span>
-            </div>
-          ""","""    <span class="progress" id="prog"></span>
-            </div>
-            <div class="hprog" aria-hidden="true"><i id="hprogFill"></i></div>
-          """)
-          rep("""  <p class="small muted kbdhint">Pintasan: tombol <kbd>1</kbd>–<kbd>3</kbd> untuk menjawab, <kbd>Enter</kbd> untuk cek atau lanjut.</p>""",
-          """  <p class="small muted kbdhint">Pintasan: tombol <kbd>1</kbd>–<kbd>3</kbd> mengisi baris pertama yang belum dijawab, <kbd>Enter</kbd> untuk cek atau lanjut.</p>""")
-          rep("""  <div class="card">
-              <div class="top" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
-                <h3 style="margin:0">Ringkasan</h3>""",
-          """  <div class="card" id="aSumCard">
-              <div class="top" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
-                <h3 style="margin:0">Ringkasan</h3>""")
-          rep("""  <div class="card">
-              <h3>3 hal untuk minggu depan <span class="muted small" id="aPickCount"></span></h3>""",
-          """  <div class="card" id="aPickCard">
-              <h3>3 hal untuk minggu depan <span class="muted small" id="aPickCount"></span></h3>""")
-          rep("""  <div class="card">
-              <h3>Daftar masalah</h3>""",
-          """  <div class="card" id="aListCard">
-              <h3>Daftar masalah</h3>""")
-          rep("""  <button class="btn noprint" id="aReset">Hapus semua</button>""",
-          """  <button class="btn noprint" id="aReset" style="display:none">Hapus semua</button>""")
-          p.write_text(s, encoding='utf-8')
-          print('patched')
-          PY
+        run: python3 scripts/ux_finish.py
       - name: Build
         run: python3 scripts/build.py
       - name: Commit
@@ -71,5 +23,5 @@ jobs:
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add -A
-          git commit -m "Perbaiki temuan UX dari audit"
+          git commit -m "Selesaikan perbaikan UX dari audit"
           git push
