@@ -275,7 +275,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <h2>Cek pakai 3 pertanyaan</h2>
     <div class="params">
       <div class="param">
-        <div class="q">1. Berapa lama dampaknya?</div>
+        <div class="q">1. Kalau dibiarkan, dampaknya terasa sampai kapan?</div>
         <div class="scale"><div class="l0">Hari atau minggu</div><div class="l1">Beberapa bulan</div><div class="l2">Bertahun-tahun</div></div>
       </div>
       <div class="param">
@@ -344,7 +344,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div class="chips" id="chips"></div>
     <div class="scenario" id="scen"></div>
 
-    <div class="qrow"><div class="lab"><b>Berapa lama dampaknya?</b></div>
+    <div class="qrow"><div class="lab"><b>Kalau dibiarkan, dampaknya terasa sampai kapan?</b></div>
       <div class="seg stack-sm" data-k="h"><button data-v="0">Hari–minggu</button><button data-v="1">Beberapa bulan</button><button data-v="2">Bertahun-tahun</button></div></div>
     <div class="qrow"><div class="lab"><b>Siapa yang kena?</b></div>
       <div class="seg stack-sm" data-k="b"><button data-v="0">Satu tim</button><button data-v="1">Beberapa bagian</button><button data-v="2">Seluruh grup, pasar, mitra, nasib usaha</button></div></div>
@@ -399,7 +399,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     </div>
     <div class="qrow"><div class="lab"><b>Kalau dibiarkan, usaha kena?</b><span>Omzet, laba, atau kelangsungan usaha</span></div>
       <div><div class="seg sm" data-a="imp"><button data-v="1">Ya, kena</button><button data-v="0">Tidak</button></div></div></div>
-    <div class="qrow aParam"><div class="lab"><b>Berapa lama dampaknya?</b></div>
+    <div class="qrow aParam"><div class="lab"><b>Kalau dibiarkan, dampaknya terasa sampai kapan?</b></div>
       <div><div class="seg stack-sm" data-a="h"><button data-v="0">Hari–minggu</button><button data-v="1">Beberapa bulan</button><button data-v="2">Bertahun-tahun</button></div></div></div>
     <div class="qrow aParam"><div class="lab"><b>Siapa yang kena?</b></div>
       <div><div class="seg stack-sm" data-a="b"><button data-v="0">Satu tim</button><button data-v="1">Beberapa bagian</button><button data-v="2">Seluruh grup, pasar, mitra, nasib usaha</button></div></div></div>
@@ -566,7 +566,7 @@ function nextCase(){
   card.querySelectorAll('.qrow,.actions').forEach(e=>e.style.display='');
   document.getElementById('derived').style.display='';
   document.getElementById('chips').innerHTML =
-    `<span class="chip">#${cur.id}</span><span class="chip">${cur.ind}</span><span class="chip">${cur.size}</span><span class="chip ask">Yang bertanya: ${cur.asker} (${L[cur.al].toLowerCase()})</span>`;
+    `<span class="chip">#${cur.id}</span><span class="chip">${cur.ind}</span><span class="chip">${cur.size}</span><span class="chip ask">Kamu di kasus ini sebagai: ${cur.asker} (posisi ${L[cur.al].toLowerCase()})</span>`;
   document.getElementById('scen').textContent = cur.q;
   document.getElementById('askLab').textContent = `Kalau kamu ${cur.asker}`;
   updateDerived();
