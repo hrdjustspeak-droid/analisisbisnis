@@ -25,9 +25,9 @@
   --chip:light-dark(#e7ecf4,#17233d); --note:light-dark(#eef3fb,#121f3a); --track:light-dark(#e3e8f1,#1a2742);
   --focus:light-dark(#2f5aa6,#a9c1ec);
   /* level: makin tinggi makin menonjol, seperti "Jalur naik level" di situs */
-  --op:light-dark(#7fa3e3,#3a5a92);  --op-soft:light-dark(#eef3fb,#13213d);  --op-ink:light-dark(#2f5aa6,#9dbbef);  --op-on:light-dark(#0c1a36,#ffffff);
-  --man:light-dark(#3f6fc6,#5b86d6); --man-soft:light-dark(#dfe8f7,#1a2c50); --man-ink:light-dark(#1f427f,#bcd0f3); --man-on:light-dark(#ffffff,#0c1a36);
-  --str:light-dark(#1b3a70,#a9c1ec); --str-soft:light-dark(#cfdaee,#24406f); --str-ink:light-dark(#0c1a36,#eaf0fa); --str-on:light-dark(#ffffff,#0c1a36);
+  --op:light-dark(#7fa3e3,#3a5a92);  --op-soft:light-dark(#eef3fb,#17284b);  --op-ink:light-dark(#2f5aa6,#9dbbef);  --op-on:light-dark(#0c1a36,#ffffff);
+  --man:light-dark(#3f6fc6,#5b86d6); --man-soft:light-dark(#dfe8f7,#213a68); --man-ink:light-dark(#1f427f,#bcd0f3); --man-on:light-dark(#ffffff,#0c1a36);
+  --str:light-dark(#1b3a70,#a9c1ec); --str-soft:light-dark(#cfdaee,#2d4d85); --str-ink:light-dark(#0c1a36,#eaf0fa); --str-on:light-dark(#ffffff,#0c1a36);
   /* umpan balik benar/salah, sengaja beda dari warna level */
   --ok:light-dark(#1a7a48,#6fdba5); --ok-soft:light-dark(#e2f1e8,#0f2e20);
   --no:light-dark(#b3423a,#ff9a90); --no-soft:light-dark(#f7e3e1,#3a1714);
@@ -191,6 +191,27 @@ nav button{transition:transform 100ms ease-out}
   .seg.stack-sm{flex-direction:column}
   .seg.stack-sm button{flex:none;text-align:left;padding:10px 14px}
 }
+/* peta level: 2 sumbu, zona berbentuk L */
+.mapwrap{margin:14px 0 6px}
+.map{display:grid;grid-template-columns:minmax(0,7rem) repeat(3,minmax(0,1fr));gap:4px}
+.map .yl,.map .xl{font-size:.75rem;line-height:1.3;color:var(--muted)}
+.map .yl{display:flex;align-items:center;justify-content:flex-end;text-align:right;padding-right:6px}
+.map .xl{text-align:center;padding-top:4px}
+.map .cell{min-height:4.75rem;border-radius:10px;padding:6px;display:flex;flex-wrap:wrap;align-content:flex-start;gap:4px;position:relative}
+.map .c0{background:var(--op-soft)} .map .c1{background:var(--man-soft)} .map .c2{background:var(--str-soft)}
+.map .cell .lv{width:100%;font-size:.6875rem;font-weight:700;letter-spacing:.01em}
+.map .c0 .lv{color:var(--op-ink)} .map .c1 .lv{color:var(--man-ink)} .map .c2 .lv{color:var(--str-ink)}
+.map .cell.mine{box-shadow:inset 0 0 0 2px var(--brand-ink)}
+.axis{font-size:.75rem;font-weight:600;color:var(--muted);margin:0 0 6px}
+.axis.x{text-align:right;margin:6px 0 0}
+@media (max-width:520px){
+  .map{grid-template-columns:minmax(0,4.75rem) repeat(3,minmax(0,1fr));gap:3px}
+  .map .yl,.map .xl{font-size:.6875rem}
+  .map .cell{padding:4px;min-height:4.25rem}
+  .map .cell .lv{font-size:.625rem}
+}
+.dot{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--brand-ink);color:var(--card);font-size:.75rem;font-weight:700;line-height:1;flex:none}
+.num{width:1.5rem;height:1.5rem;margin-right:8px;vertical-align:1px}
 footer{text-align:center;font-size:0.75rem;color:var(--muted);padding:20px}
 kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;padding:1px 5px}
 </style>
@@ -237,16 +258,12 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
   </div>
 
   <div class="card">
-    <h2>Ambil jawaban yang paling tinggi</h2>
-    <p class="muted" style="margin-top:0">Jangan dirata-rata. Satu jawaban tinggi sudah cukup.</p>
-    <div class="maxrule">
-      <div>Lama dampak</div><div class="bar"><i style="width:33%;background:var(--op)"></i></div>
-      <div>Yang kena</div><div class="bar"><i style="width:100%;background:var(--str)"></i></div>
-      <div>Bisa dibalikin</div><div class="bar"><i style="width:66%;background:var(--man)"></i></div>
-      <div class="arrow">Hasilnya</div><div><span class="pill" style="background:var(--str);color:var(--str-on)">Strategist</span></div>
-    </div>
-    <p style="margin:0">Barang retur biasanya urusan harian. Tapi kalau produknya cacat dan mulai viral, yang kena sudah pasar. Jadinya urusan level Strategist.</p>
-    <p class="muted" style="margin:8px 0 0">Ukuran usaha juga ngaruh. Satu cabang rugi dari 12 cabang beda dengan satu dari 2.</p>
+    <h2>Petanya: ambil jawaban yang paling tinggi</h2>
+    <p class="muted" style="margin-top:0">Jangan dirata-rata. Geser ke kanan <b>atau</b> ke atas, levelnya ikut naik.</p>
+    <div class="mapwrap" id="mapKerangka"></div>
+    <p style="margin:0"><span class="dot num" style="width:1.4rem;height:1.4rem">A</span>Barang retur biasa: satu tim, cepat beres. Technical.</p>
+    <p style="margin:6px 0 0"><span class="dot num" style="width:1.4rem;height:1.4rem">B</span>Produk cacat yang mulai viral: yang kena sudah pasar. Strategist.</p>
+    <p class="muted" style="margin:10px 0 0">Ukuran usaha juga ngaruh. Satu cabang rugi dari 12 cabang beda dengan satu dari 2.</p>
   </div>
 
   <div class="card">
@@ -598,6 +615,30 @@ const syncPressed=root=>root.querySelectorAll('.seg button').forEach(b=>b.setAtt
 new MutationObserver(ms=>ms.forEach(m=>{ if(m.target.matches?.('.seg button')) m.target.setAttribute('aria-pressed', m.target.classList.contains('sel')); })).observe(document.body,{subtree:true,attributes:true,attributeFilter:['class']});
 syncPressed(document);
 
+const escH=s=>String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+// ===== peta level (2 sumbu) =====
+// sumbu X = siapa yang kena (b); sumbu Y = seberapa berat = yang lebih tinggi dari lama dampak (h) dan bisa dibalikin (r)
+const MAP_X=['Satu tim','Beberapa bagian','Pasar, mitra, investor, nasib usaha'];
+const MAP_Y=['Hari–minggu, gampang dibalikin','Beberapa bulan, lumayan repot','Bertahun-tahun, susah dibalikin'];
+function mapHTML(my, pts){
+  let h='<p class="axis">↑ Seberapa berat (ambil yang lebih tinggi: lama dampak atau susah dibalikin)</p><div class="map" role="group" aria-label="Peta level">';
+  for(let w=2; w>=0; w--){
+    h+=`<div class="yl">${MAP_Y[w]}</div>`;
+    for(let x=0; x<3; x++){
+      const lvl=Math.max(x,w), here=pts.filter(p=>p.b===x&&p.w===w);
+      const corner = x===w ? `<span class="lv">${L[lvl]}</span>` : '';
+      const lab = `${L[lvl]}, ${MAP_X[x].toLowerCase()}, ${MAP_Y[w].toLowerCase()}${here.length?': '+here.map(p=>p.title).join('; '):''}`;
+      h+=`<div class="cell c${lvl}${my===lvl?' mine':''}" aria-label="${escH(lab)}">${corner}${here.map(p=>`<span class="dot" style="width:${p.size}px;height:${p.size}px" title="${escH(p.title)}">${escH(p.label)}</span>`).join('')}</div>`;
+    }
+  }
+  h+='<div></div>'+MAP_X.map(t=>`<div class="xl">${t}</div>`).join('')+'</div><p class="axis x">Siapa yang kena →</p>';
+  return h;
+}
+document.getElementById('mapKerangka').innerHTML = mapHTML(null, [
+  {b:0,w:0,label:'A',size:28,title:'A: barang retur biasa'},
+  {b:2,w:1,label:'B',size:28,title:'B: produk cacat yang mulai viral'}
+]);
+
 // ===== audit diri =====
 const AKEY='plm-audit-v1';
 let audit={my:null,items:[]};
@@ -692,7 +733,7 @@ function aRender(){
   else list.innerHTML=items.map((it,i)=>{
     const a=assess(it,my);
     const trmTxt = it.trm==null?'':` · penerima: ${it.trm===-1?'belum ada orangnya':['belum siap','lumayan siap','sudah siap'][it.trm]}`;
-    return `<div class="item L${a.lvl}"><div class="top"><div class="txt">${esc(it.text)}</div>
+    return `<div class="item L${a.lvl}"><div class="top"><div class="txt"><span class="dot num">${i+1}</span>${esc(it.text)}</div>
       <div class="ops noprint"><button class="btn ${it.pick?'on':''}" data-pick="${i}">${it.pick?'✓ Dipilih':'Pilih'}</button><button class="btn" data-edit="${i}">Ubah</button><button class="btn" data-del="${i}">Hapus</button></div></div>
       <div class="meta"><span class="chip">${fmtH(it.hours)} jam/minggu</span><span class="pill" style="background:var(--chip);color:${LCI[a.lvl]}">${L[a.lvl]}</span>${a.verdict?`<span class="pill" style="background:${VC[a.verdict]}">${VL[a.verdict]}</span>`:''}${it.rep?`<span class="chip">muncul terus (${it.rep===1?'dari dalam':'dari pasar'})</span>`:''}</div>
       ${a.verdict?`<ul class="adv">${a.adv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<div class="small muted">${trmTxt.replace(/^ · /,'')}</div></div>`;
@@ -722,7 +763,9 @@ function aRender(){
     const useHours = tot>0;
     const share=l=>useHours? (hrs[l]/tot*100) : (byL[l].length/items.length*100);
     const seg=l=>{ const p=share(l); return p>0?`<div style="width:${p}%;background:${LC[l]};color:${['var(--op-on)','var(--man-on)','var(--str-on)'][l]}">${Math.round(p)}%</div>`:''; };
-    let html=`<div class="stack">${seg(0)}${seg(1)}${seg(2)}</div>
+    const pts=items.map((x,i)=>({b:x.b, w:Math.max(x.h,x.r), label:String(i+1), size:Math.round(24+Math.min(x.hours||0,20)), title:`${i+1}. ${x.text}${x.hours?` (${fmtH(x.hours)} jam)`:''}`}));
+    let html=`<div class="mapwrap">${mapHTML(my, pts)}</div>`+(my!=null?`<p class="small muted" style="margin:0 0 10px">Kotak bergaris = levelmu (${L[my]}). Titik di kiri-bawah zonamu: delegasikan. Di kanan-atasnya: naikkan. Makin besar titik, makin banyak jamnya.</p>`:'')+`
+      <div class="stack">${seg(0)}${seg(1)}${seg(2)}</div>
       <div class="legend">${[0,1,2].map(l=>`<span><i style="background:${LC[l]}"></i>${L[l]}: ${byL[l].length} masalah${useHours?`, ${fmtH(hrs[l])} jam`:''}</span>`).join('')}</div>`;
     if(!useHours) html+='<p class="small muted">Isi jam per minggu supaya hitungannya pakai waktu.</p>';
     if(my!=null){
