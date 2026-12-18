@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Peta Level Masalah · Bisa Academy</title>
-<meta name="claude:search" content="Alat belajar Bisa Academy untuk menentukan siapa yang harus memegang sebuah masalah bisnis: level Technical, Managerial, atau Strategist. Peserta menjawab tiga pertanyaan sederhana (berapa lama dampaknya, siapa yang kena, bisa dibalikin atau tidak) pada 242 kasus, lalu mengecek masalahnya sendiri untuk tahu apa yang perlu didelegasikan, dipegang, atau dinaikkan. Tampilan navy dengan header gelap dan tab.">
+<meta name="claude:search" content="Alat belajar Bisa Academy untuk menentukan siapa yang harus memegang sebuah masalah bisnis: level Technical, Managerial, atau Strategist. Peserta menjawab tiga pertanyaan sederhana (berapa lama dampaknya, siapa yang kena, bisa dibalikin atau tidak) pada 242 kasus, lalu mengecek masalahnya sendiri untuk tahu apa yang perlu didelegasikan, dipegang, atau dieskalasi. Tampilan navy dengan header gelap dan tab.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -273,7 +273,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div class="verdicts">
       <div class="vbox" style="background:var(--op-soft)"><b>Delegasikan</b><span class="small">Di bawah levelmu. Kenapa masih kamu yang pegang?</span></div>
       <div class="vbox" style="background:var(--brand-soft)"><b>Pegang</b><span class="small">Pas dengan levelmu. Kasih waktu terbaikmu.</span></div>
-      <div class="vbox" style="background:var(--str-soft)"><b>Naikkan</b><span class="small">Di atas levelmu. Lapor ke atas, bagianmu tetap dikerjakan.</span></div>
+      <div class="vbox" style="background:var(--str-soft)"><b>Eskalasi</b><span class="small">Di atas levelmu. Lapor ke atas, bagianmu tetap dikerjakan.</span></div>
     </div>
   </div>
 
@@ -318,7 +318,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div class="qrow"><div class="lab"><b>Kalau salah, bisa dibalikin?</b></div>
       <div class="seg stack-sm" data-k="r"><button data-v="0">Gampang</button><button data-v="1">Lumayan repot</button><button data-v="2">Susah dibalikin</button></div></div>
     <div class="qrow"><div class="lab"><b>Harus diapakan?</b><span id="askLab"></span></div>
-      <div class="seg" data-k="v"><button data-v="Delegasikan">Delegasikan</button><button data-v="Pegang">Pegang</button><button data-v="Eskalasikan">Naikkan</button></div></div>
+      <div class="seg" data-k="v"><button data-v="Delegasikan">Delegasikan</button><button data-v="Pegang">Pegang</button><button data-v="Eskalasikan">Eskalasi</button></div></div>
     <div class="derived" id="derived"></div>
 
     <div class="reveal" id="reveal">
@@ -437,7 +437,7 @@ const LC = ['var(--op)','var(--man)','var(--str)'];
 const LCI = ['var(--op-ink)','var(--man-ink)','var(--str-ink)'];
 const PN = {h:'Lama dampak',b:'Yang kena',r:'Bisa dibalikin'};
 const OPT = {h:['Hari–minggu','Beberapa bulan','Bertahun-tahun'], b:['Satu tim','Beberapa bagian','Seluruh grup, pasar, mitra, nasib usaha'], r:['Gampang','Lumayan repot','Susah dibalikin']};
-const VL = {Delegasikan:'Delegasikan', Pegang:'Pegang', Eskalasikan:'Naikkan', Lepaskan:'Lepaskan'};
+const VL = {Delegasikan:'Delegasikan', Pegang:'Pegang', Eskalasikan:'Eskalasi', Lepaskan:'Lepaskan'};
 const KEY = 'plm-history-v1';
 
 let hist = {};
@@ -604,7 +604,7 @@ function renderStats(){
                       : `<p class="bias"><b>${PN[k]}</b>: kamu sering menilai <b>terlalu rendah</b> (${under} kali, terlalu tinggi ${over} kali).</p>`;
   });
   const lo=cnt(id=>hist[id].lvl<by(id).lvl), hi=cnt(id=>hist[id].lvl>by(id).lvl);
-  lines.push(`<p class="bias"><b>Secara umum</b>: ${hi} kali kamu menaikkan masalah yang harusnya didelegasikan, ${lo} kali kamu menahan masalah yang harusnya naik.</p>`);
+  lines.push(`<p class="bias"><b>Secara umum</b>: ${hi} kali kamu mengeskalasi masalah yang harusnya didelegasikan, ${lo} kali kamu menahan masalah yang harusnya naik.</p>`);
   document.getElementById('bias').innerHTML=lines.join('');
   document.getElementById('perLevel').innerHTML=[0,1,2].map(l=>{
     const s=ids.filter(id=>by(id).lvl===l); return bar(L[l]+` (${s.length})`, pct(s.filter(id=>hist[id].lvl===l).length, s.length));
@@ -806,7 +806,7 @@ function aRender(){
     const share=l=>useHours? (hrs[l]/tot*100) : (byL[l].length/items.length*100);
     const seg=l=>{ const p=share(l); return p>0?`<div style="width:${p}%;background:${LC[l]};color:${['var(--op-on)','var(--man-on)','var(--str-on)'][l]}">${Math.round(p)}%</div>`:''; };
     const pts=items.map((x,i)=>({x,i})).filter(o=>!isDrop(o.x)).map(({x,i})=>({b:x.b, w:Math.max(x.h,x.r), label:String(i+1), r:Math.round(9+Math.min(x.hours||0,20)*0.3), title:`${i+1}. ${x.text}${x.hours?` (${fmtH(x.hours)} jam)`:''}`}));
-    let html=`<div class="mapwrap">${mapSVG(my, pts)}</div>`+(my!=null?`<p class="small muted" style="margin:0 0 10px">Garis putus-putus = zona levelmu (${L[my]}). Titik di zona yang lebih dalam: delegasikan. Di zona yang lebih luar: naikkan. Makin besar titik, makin banyak jamnya.</p>`:'')+`
+    let html=`<div class="mapwrap">${mapSVG(my, pts)}</div>`+(my!=null?`<p class="small muted" style="margin:0 0 10px">Garis putus-putus = zona levelmu (${L[my]}). Titik di zona yang lebih dalam: delegasikan. Di zona yang lebih luar: eskalasi. Makin besar titik, makin banyak jamnya.</p>`:'')+`
       <div class="stack">${seg(0)}${seg(1)}${seg(2)}</div>
       <div class="legend">${[0,1,2].map(l=>`<span><i style="background:${LC[l]}"></i>${L[l]}: ${byL[l].length} masalah${useHours?`, ${fmtH(hrs[l])} jam`:''}</span>`).join('')}${drop.length?`<span><i style="background:var(--track)"></i>Bisa dilepas: ${drop.length} masalah${useHours?`, ${fmtH(drop.reduce((s,x)=>s+(x.hours||0),0))} jam`:''}</span>`:''}</div>`;
     if(!useHours) html+='<p class="small muted">Isi jam per minggu supaya hitungannya pakai waktu.</p>';
@@ -821,7 +821,7 @@ function aRender(){
       else if(pct(free)>=25) msg=`Seperempat waktumu atau lebih bisa dibebaskan.`;
       else if(pct(at)>=50) msg=`Sebagian besar waktumu sudah di tempat yang pas. Pertahankan.`;
       else msg=`Yang di atas levelmu sudah dilaporkan? Tugas di levelmu sendiri sudah masuk daftar?`;
-      html+=`<div class="callout">${drop.length?`Bisa dilepas: <b>${unit(drop)}</b><br>`:''}Harusnya didelegasikan: <b>${unit(below)}</b><br>Memang tugasmu: <b>${unit(at)}</b><br>Harusnya dinaikkan: <b>${unit(above)}</b><p style="margin:8px 0 0">${msg}</p></div>`;
+      html+=`<div class="callout">${drop.length?`Bisa dilepas: <b>${unit(drop)}</b><br>`:''}Harusnya didelegasikan: <b>${unit(below)}</b><br>Memang tugasmu: <b>${unit(at)}</b><br>Harusnya dieskalasi: <b>${unit(above)}</b><p style="margin:8px 0 0">${msg}</p></div>`;
       if(!at.length && L[my]) html+=`<p class="small muted">Belum ada satu pun tugas di levelmu. Apa yang jadi tertunda?</p>`;
     } else html+='<p class="small muted">Pilih posisimu dulu di atas.</p>';
     sum.innerHTML=html;

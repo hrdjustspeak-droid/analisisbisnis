@@ -155,7 +155,7 @@
   "r": 2,
   "rep": 0,
   "trap": "Bentuknya nego gaji biasa.",
-  "why": "Dia pegang klien yang bawa 40% pendapatan. Kalau klien ikut pergi, susah balik. Naikkan ke owner.",
+  "why": "Dia pegang klien yang bawa 40% pendapatan. Kalau klien ikut pergi, susah balik. Eskalasi ke owner.",
   "lvl": 2,
   "verdict": "Eskalasikan"
  },
@@ -171,7 +171,7 @@
   "r": 1,
   "rep": 0,
   "trap": "Nego perpanjangan kontrak terasa urusan rutin.",
-  "why": "Klien ini 35% pendapatan, dan diskonnya terkunci 2 tahun. Untung perusahaan dipertaruhkan. Naikkan ke direksi.",
+  "why": "Klien ini 35% pendapatan, dan diskonnya terkunci 2 tahun. Untung perusahaan dipertaruhkan. Eskalasi ke direksi.",
   "lvl": 2,
   "verdict": "Eskalasikan"
  },
@@ -347,7 +347,7 @@
   "r": 2,
   "rep": 1,
   "trap": "Teknis dan berulang, jadi kelihatan urusan tim IT.",
-  "why": "Dua klien besar (30% pendapatan) sudah kirim surat peringatan. Kalau mereka pergi, susah balik. Naikkan ke CTO dan CEO.",
+  "why": "Dua klien besar (30% pendapatan) sudah kirim surat peringatan. Kalau mereka pergi, susah balik. Eskalasi ke CTO dan CEO.",
   "lvl": 2,
   "verdict": "Eskalasikan"
  },
@@ -491,7 +491,7 @@
   "r": 1,
   "rep": 0,
   "trap": "Nominalnya sama dengan tunggakan toko kecil.",
-  "why": "Yang nunggak mitra yang bawa hampir separuh penjualan. Kasih tempo 90 hari atau tidak, itu menyangkut kas. Naikkan ke direksi.",
+  "why": "Yang nunggak mitra yang bawa hampir separuh penjualan. Kasih tempo 90 hari atau tidak, itu menyangkut kas. Eskalasi ke direksi.",
   "lvl": 2,
   "verdict": "Eskalasikan"
  },
@@ -523,7 +523,7 @@
   "r": 2,
   "rep": 0,
   "trap": "Kelihatannya cuma tambah satu sertifikat.",
-  "why": "Tanpa sertifikat itu, pembeli 40% ekspor pergi. Perlu investasi besar. Naikkan ke direksi.",
+  "why": "Tanpa sertifikat itu, pembeli 40% ekspor pergi. Perlu investasi besar. Eskalasi ke direksi.",
   "lvl": 2,
   "verdict": "Eskalasikan"
  },
@@ -763,7 +763,7 @@
   "r": 2,
   "rep": 0,
   "trap": "Hapus posting kelihatan tugas admin medsos.",
-  "why": "Sikap brand di depan publik tidak bisa ditarik. Naikkan ke brand manager dan direksi.",
+  "why": "Sikap brand di depan publik tidak bisa ditarik. Eskalasi ke brand manager dan direksi.",
   "lvl": 2,
   "verdict": "Eskalasikan"
  },
@@ -875,7 +875,7 @@
   "r": 0,
   "rep": 0,
   "trap": "Kelihatannya urusan QC saja.",
-  "why": "Sebabnya di supplier, jadi perlu QC dan pembelian bergerak bareng. Naikkan ke manajer QA.",
+  "why": "Sebabnya di supplier, jadi perlu QC dan pembelian bergerak bareng. Eskalasi ke manajer QA.",
   "lvl": 1,
   "verdict": "Eskalasikan"
  },
@@ -1259,7 +1259,7 @@
   "r": 1,
   "rep": 0,
   "trap": "Komisi biasanya urusan sales manager.",
-  "why": "Tiga orang ini pegang lebih dari separuh outlet. Kalau mereka pergi bareng, outletnya ikut. Naikkan ke direksi.",
+  "why": "Tiga orang ini pegang lebih dari separuh outlet. Kalau mereka pergi bareng, outletnya ikut. Eskalasi ke direksi.",
   "lvl": 2,
   "verdict": "Eskalasikan"
  },
@@ -1579,7 +1579,7 @@
   "r": 0,
   "rep": 0,
   "trap": "Pelanggan berhenti terasa tugas CS untuk ditahan satu per satu.",
-  "why": "10 akun pergi dengan alasan sama. Ini butuh keputusan produk. Naikkan ke manajer CS dan manajer produk.",
+  "why": "10 akun pergi dengan alasan sama. Ini butuh keputusan produk. Eskalasi ke manajer CS dan manajer produk.",
   "lvl": 1,
   "verdict": "Eskalasikan"
  },
@@ -1595,7 +1595,7 @@
   "r": 1,
   "rep": 0,
   "trap": "Pelanggan berhenti adalah target tim CS.",
-  "why": "Pelanggan yang berhenti naik dua kali lipat dan sebabnya tersebar. Pertanyaannya: produknya masih dibutuhkan pasar? Naikkan ke direksi.",
+  "why": "Pelanggan yang berhenti naik dua kali lipat dan sebabnya tersebar. Pertanyaannya: produknya masih dibutuhkan pasar? Eskalasi ke direksi.",
   "lvl": 2,
   "verdict": "Eskalasikan"
  },
@@ -1691,7 +1691,7 @@
   "r": 2,
   "rep": 0,
   "trap": "Kelihatannya cari pengganti.",
-  "why": "Cabangnya bawa 35% pendapatan dan orang-orangnya bisa ikut pindah. Naikkan ke direksi.",
+  "why": "Cabangnya bawa 35% pendapatan dan orang-orangnya bisa ikut pindah. Eskalasi ke direksi.",
   "lvl": 2,
   "verdict": "Eskalasikan"
  },
@@ -1771,7 +1771,7 @@
   "r": 1,
   "rep": 0,
   "trap": "Kelihatannya urusan teknis IT.",
-  "why": "Pindah sistem melibatkan operasional dan keuangan. Naikkan ke manajer IT.",
+  "why": "Pindah sistem melibatkan operasional dan keuangan. Eskalasi ke manajer IT.",
   "lvl": 1,
   "verdict": "Eskalasikan"
  },
@@ -2891,7 +2891,7 @@
   "r": 0,
   "rep": 0,
   "trap": "Kata AI terdengar besar.",
-  "why": "Melibatkan support, produk, dan IT, tapi bisa diuji coba. Naikkan ke manajer support.",
+  "why": "Melibatkan support, produk, dan IT, tapi bisa diuji coba. Eskalasi ke manajer support.",
   "lvl": 1,
   "verdict": "Eskalasikan"
  },
@@ -3035,7 +3035,7 @@
   "r": 1,
   "rep": 0,
   "trap": "Kelihatannya urusan brand atau legal biasa.",
-  "why": "Penjualan produk andalan sudah turun 18%. Pilihan harga, langkah hukum, dan sikap ke publik susah ditarik. Naikkan ke direksi.",
+  "why": "Penjualan produk andalan sudah turun 18%. Pilihan harga, langkah hukum, dan sikap ke publik susah ditarik. Eskalasi ke direksi.",
   "lvl": 2,
   "verdict": "Eskalasikan"
  },
@@ -3674,7 +3674,7 @@
   "r": 0,
   "rep": 1,
   "trap": "Masalah satu titik terasa urusan operator.",
-  "why": "Muncul tiap shift. Cara kalibrasi dan perawatan alatnya perlu diperbaiki. Naikkan ke manajer engineering dan perawatan.",
+  "why": "Muncul tiap shift. Cara kalibrasi dan perawatan alatnya perlu diperbaiki. Eskalasi ke manajer engineering dan perawatan.",
   "id": 230,
   "lvl": 1,
   "verdict": "Eskalasikan"
@@ -3850,7 +3850,7 @@
   "r": 2,
   "rep": 0,
   "trap": "Kelihatannya nego dengan klien iklan.",
-  "why": "Pembaca percaya karena berita tidak bisa dibeli. Sekali dituruti, tidak bisa ditarik. Naikkan ke direksi dan pemimpin redaksi.",
+  "why": "Pembaca percaya karena berita tidak bisa dibeli. Sekali dituruti, tidak bisa ditarik. Eskalasi ke direksi dan pemimpin redaksi.",
   "id": 241,
   "lvl": 2,
   "verdict": "Eskalasikan"
