@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Peta Level Masalah · Bisa Academy</title>
-<meta name="claude:search" content="Alat belajar Bisa Academy untuk menentukan siapa yang harus memegang sebuah masalah bisnis: level Technical, Managerial, atau Strategist. Peserta menjawab tiga pertanyaan sederhana (berapa lama dampaknya, siapa yang kena, bisa dibalikin atau tidak) pada 242 kasus, lalu mengecek masalahnya sendiri untuk tahu apa yang perlu didelegasikan, dipegang, atau dieskalasi. Tampilan navy dengan header gelap dan tab.">
+<meta name="claude:search" content="Alat belajar Bisa Academy untuk menentukan siapa yang harus memegang sebuah masalah bisnis: level Technical, Managerial, atau Strategist. Peserta menjawab tiga pertanyaan sederhana (berapa lama dampaknya, siapa yang kena, bisa dibalikin atau tidak) pada 242 kasus, lalu mengecek masalahnya sendiri untuk tahu apa yang perlu didelegasikan, diselesaikan sendiri, atau dieskalasi. Tampilan navy dengan header gelap dan tab.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -272,7 +272,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <p class="muted" style="margin-top:0">Bandingkan level masalahnya dengan posisimu.</p>
     <div class="verdicts">
       <div class="vbox" style="background:var(--op-soft)"><b>Delegasikan</b><span class="small">Di bawah levelmu. Kenapa masih kamu yang pegang?</span></div>
-      <div class="vbox" style="background:var(--brand-soft)"><b>Pegang</b><span class="small">Pas dengan levelmu. Kasih waktu terbaikmu.</span></div>
+      <div class="vbox" style="background:var(--brand-soft)"><b>Selesaikan sendiri</b><span class="small">Pas dengan levelmu. Kasih waktu terbaikmu.</span></div>
       <div class="vbox" style="background:var(--str-soft)"><b>Eskalasi</b><span class="small">Di atas levelmu. Lapor ke atas, bagianmu tetap dikerjakan.</span></div>
     </div>
   </div>
@@ -318,7 +318,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div class="qrow"><div class="lab"><b>Kalau salah, bisa dibalikin?</b></div>
       <div class="seg stack-sm" data-k="r"><button data-v="0">Gampang</button><button data-v="1">Lumayan repot</button><button data-v="2">Susah dibalikin</button></div></div>
     <div class="qrow"><div class="lab"><b>Harus diapakan?</b><span id="askLab"></span></div>
-      <div class="seg" data-k="v"><button data-v="Delegasikan">Delegasikan</button><button data-v="Pegang">Pegang</button><button data-v="Eskalasikan">Eskalasi</button></div></div>
+      <div class="seg stack-sm" data-k="v"><button data-v="Delegasikan">Delegasikan</button><button data-v="Pegang">Selesaikan sendiri</button><button data-v="Eskalasikan">Eskalasi</button></div></div>
     <div class="derived" id="derived"></div>
 
     <div class="reveal" id="reveal">
@@ -437,7 +437,7 @@ const LC = ['var(--op)','var(--man)','var(--str)'];
 const LCI = ['var(--op-ink)','var(--man-ink)','var(--str-ink)'];
 const PN = {h:'Lama dampak',b:'Yang kena',r:'Bisa dibalikin'};
 const OPT = {h:['Hari–minggu','Beberapa bulan','Bertahun-tahun'], b:['Satu tim','Beberapa bagian','Seluruh grup, pasar, mitra, nasib usaha'], r:['Gampang','Lumayan repot','Susah dibalikin']};
-const VL = {Delegasikan:'Delegasikan', Pegang:'Pegang', Eskalasikan:'Eskalasi', Lepaskan:'Lepaskan'};
+const VL = {Delegasikan:'Delegasikan', Pegang:'Selesaikan sendiri', Eskalasikan:'Eskalasi', Lepaskan:'Lepaskan'};
 const KEY = 'plm-history-v1';
 
 let hist = {};

@@ -1802,7 +1802,7 @@
   "b": 1,
   "r": 0,
   "rep": 0,
-  "trap": "Tidak ada jebakan. Pegang di levelmu.",
+  "trap": "Tidak ada jebakan. Selesaikan sendiri di levelmu.",
   "why": "Perlu dapur, pembelian, dan marketing bergerak bareng. Head chef yang pegang.",
   "lvl": 1,
   "verdict": "Pegang"
@@ -2138,7 +2138,7 @@
   "b": 1,
   "r": 0,
   "rep": 0,
-  "trap": "Tidak ada jebakan. Pegang di levelmu.",
+  "trap": "Tidak ada jebakan. Selesaikan sendiri di levelmu.",
   "why": "Atur pembagian klien selama cuti adalah tugas manajer.",
   "lvl": 1,
   "verdict": "Pegang"
@@ -2442,7 +2442,7 @@
   "b": 1,
   "r": 0,
   "rep": 0,
-  "trap": "Tidak ada jebakan. Berani pegang?",
+  "trap": "Tidak ada jebakan. Berani selesaikan sendiri?",
   "why": "Uji coba antarbagian yang bisa dihentikan. Memang levelnya.",
   "lvl": 1,
   "verdict": "Pegang"
@@ -2538,7 +2538,7 @@
   "b": 0,
   "r": 0,
   "rep": 0,
-  "trap": "Tidak ada jebakan. Pegang di levelmu.",
+  "trap": "Tidak ada jebakan. Selesaikan sendiri di levelmu.",
   "why": "Menentukan pelatihan untuk tim adalah tugas manajer.",
   "lvl": 1,
   "verdict": "Pegang"
@@ -2666,7 +2666,7 @@
   "b": 1,
   "r": 0,
   "rep": 0,
-  "trap": "Tidak ada jebakan. Pegang di levelmu.",
+  "trap": "Tidak ada jebakan. Selesaikan sendiri di levelmu.",
   "why": "Alat kerja yang masih wewenang revenue manager.",
   "lvl": 1,
   "verdict": "Pegang"
