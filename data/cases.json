@@ -3513,8 +3513,8 @@
   "b": 0,
   "r": 0,
   "rep": 1,
-  "trap": "Menilai murid terasa terlalu penting untuk diserahkan.",
-  "why": "Muncul tiap bulan dan polanya jelas. Bikin panduan nilai dan serahkan ke satu tutor senior. Owner cek beberapa sesekali.",
+  "trap": "Menilai murid terasa terlalu penting untuk didelegasikan.",
+  "why": "Muncul tiap bulan dan polanya jelas. Bikin panduan nilai dan delegasikan ke satu tutor senior. Owner cek beberapa sesekali.",
   "id": 220,
   "lvl": 0,
   "verdict": "Delegasikan"
