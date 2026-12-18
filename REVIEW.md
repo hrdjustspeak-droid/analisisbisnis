@@ -46,3 +46,9 @@ Ini penting karena latihan menilai tiap parameter. Sebelumnya peserta yang menja
 - Industri baru: Laundry, Bengkel, Katering, Toko Bangunan, Konveksi, Agribisnis, Perbankan, Telekomunikasi, Pertambangan, Asuransi, Farmasi, Media, Teknologi.
 - Berpasangan dengan kasus lama: #1/#2 (gerai rugi di jaringan 300), #41 (ERP yang sudah diputuskan holding), #63 (OTA 12% di jaringan 40 hotel), #146, #190, #30/#31 (tempo Rp400 juta vs kas Rp500 juta), serta pasangan internal (laundry, toko bangunan, agribisnis, perbankan, farmasi, pertambangan).
 - Distribusi akhir: 108 strategis, 84 manajerial, 50 operasional; 89 Delegasikan, 86 Eskalasikan, 67 Pegang.
+
+## Penyelarasan dengan transkrip Hasan Askari (Desember 2026)
+
+- Contoh di video sudah ada dengan level yang sama: skincare 91% reseller dan 2 distributor (#152, #82, #174), Alfa dan Beta (#29 dan versi strategisnya #28), pertumbuhan 3 kali lipat tanpa program pemimpin (#158), masalah musiman (#25), pimpinan kunci resign (#69, #106), serta daftar operasional dan manajerialnya (#205, #45, #85, #27, #104).
+- Ambang 20% pendapatan: semua kasus dengan ketergantungan ≥ 20% sudah Strategist; #146 (15%) tetap Managerial.
+- Tambahan 7 kasus (#243–#249): struktur organisasi vs rencana ekspansi dan pasangannya, laba tipis meski omzet naik, manajer baru yang masih jualan sendiri, ketergantungan pada owner, pesaing agresif yang merebut pelanggan dan salesman, dan satu masalah yang cukup dilepas.

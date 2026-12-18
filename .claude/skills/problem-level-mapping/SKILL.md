@@ -18,10 +18,27 @@ Level ditentukan oleh **sifat** masalah, bukan **topiknya**.
 | Parameter | Pertanyaan | 0 Operasional | 1 Manajerial | 2 Strategis | Dasar |
 |---|---|---|---|---|---|
 | **Horizon (h)** | Berapa lama sampai dampaknya terasa penuh? | Hari sampai minggu | Bulan sampai ±1 tahun | Bertahun-tahun | Jaques |
-| **Batas (b)** | Batas apa yang dilintasi? | Di dalam satu tim | Lintas fungsi/departemen | Posisi perusahaan terhadap pasar, mitra kunci, pemodal, atau keberlangsungan | Ansoff |
+| **Batas (b)** | Batas apa yang dilintasi? | Di dalam satu tim | Lintas fungsi/departemen | Seluruh grup (beberapa unit bisnis/anak perusahaan), atau posisi perusahaan terhadap pasar, mitra kunci, pemodal, atau keberlangsungan | Ansoff |
 | **Reversibilitas (r)** | Seberapa mahal kalau salah, bisa dibatalkan? | Murah, mudah diulang | Biaya sedang / preseden kecil | Mahal, sulit ditarik, preseden besar | Grove |
 
 **Level = skor tertinggi**, bukan rata-rata. Ambang relatif terhadap ukuran perusahaan; parameternya universal.
+
+**Patokan ketergantungan (dari Hasan Askari):** bergantung pada satu pelanggan, mitra, atau orang yang membawa lebih dari 20% pendapatan = Batas 2. Semua kasus di proyek ini konsisten dengan patokan itu.
+
+## Hubungan dengan empat variabel Hasan Askari
+
+Video asal proyek memakai empat variabel yang "ditimbang-timbang". Kerangka ini meringkasnya jadi tiga parameter dengan aturan skor tertinggi:
+
+| Hasan Askari | Di kerangka ini |
+|---|---|
+| Scope of impact (satu divisi → lintas departemen → beberapa unit bisnis) | Batas (b) |
+| Long-term implication (musiman vs jangka panjang) | Horizon (h) |
+| Strategic risk (bisa meruntuhkan perusahaan, orang kunci resign) | Reversibilitas (r) dan Batas 2 |
+| Business impact (omzet, laba, keberlangsungan; "kalau dibiarkan, bisnis terdampak?") | Tersebar di ketiganya; di Cek Diri jadi saringan pertama. Kalau dibiarkan usaha tidak kena → **Lepaskan** (tidak usah dipikirkan) |
+
+Perbedaan yang disengaja: Hasan menimbang keempatnya ("kalau kuat banget dari empat dimensi"), kerangka ini cukup satu yang tinggi. Contohnya sendiri (GM andalan resign = strategis karena risikonya) sejalan dengan aturan skor tertinggi.
+
+Istilah Hasan untuk delegasi penuh: **"your call"**, yaitu biarkan bawahan memutuskan dan jadikan kesalahannya bahan belajar. Dipakai untuk TRM sedang (keputusan reversibel) dan tinggi.
 
 ## Filter Sistem
 
