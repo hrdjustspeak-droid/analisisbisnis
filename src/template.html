@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Peta Level Masalah · Bisa Academy</title>
+<meta name="claude:search" content="Alat belajar interaktif Bisa Academy untuk membedakan masalah operasional, manajerial, dan strategis dengan tiga parameter: Horizon, Batas, dan Reversibilitas. Peserta berlatih dengan 242 kasus bisnis, melihat rekap akurasi, dan mengaudit masalahnya sendiri untuk tahu apa yang harus didelegasikan, dipegang, atau dieskalasikan. Tampilan navy dengan header gelap, kartu putih, dan tab.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -138,6 +139,8 @@ textarea{min-height:64px;resize:vertical}
 .item .adv li{margin:2px 0}
 .item .ops{display:flex;gap:6px;flex-shrink:0}
 .item .ops button{font-size:12px;padding:4px 8px}
+.btn.warn{background:var(--no-soft);border-color:var(--no);color:var(--no)}
+.msg{margin:8px 0;padding:8px 12px;border-radius:10px;background:var(--brand-soft);color:var(--brand);font-size:14px;font-weight:600}
 .btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
 .stack{display:flex;height:26px;border-radius:8px;overflow:hidden;background:var(--track);margin:8px 0}
 .stack div{height:100%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;white-space:nowrap;overflow:hidden}
@@ -361,6 +364,8 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
         <button class="btn" id="aPrint">Cetak / PDF</button>
       </div>
     </div>
+    <p class="msg" id="aSumMsg" style="display:none" role="status"></p>
+    <textarea id="aCopyBox" readonly style="display:none;margin-top:10px;min-height:140px;font-size:13px"></textarea>
     <div id="aSummary"><p class="muted small">Belum ada masalah yang dinilai.</p></div>
   </div>
 
@@ -371,6 +376,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 
   <div class="card">
     <h3>Daftar masalah</h3>
+    <p class="msg" id="aListMsg" style="display:none" role="status"></p>
     <div class="items" id="aList"></div>
   </div>
   <button class="btn noprint" id="aReset">Hapus semua data audit</button>
@@ -525,6 +531,18 @@ document.addEventListener('keydown',e=>{
   }
 });
 
+// konfirmasi dua klik dan pesan singkat (dialog bawaan browser diblokir di beberapa tempat tampil)
+function confirm2(btn, fn, label='Yakin? Klik lagi'){
+  if(btn.dataset.armed){ clearTimeout(+btn.dataset.armed); delete btn.dataset.armed; btn.textContent=btn.dataset.orig; fn(); return; }
+  btn.dataset.orig=btn.textContent; btn.textContent=label; btn.classList.add('warn');
+  btn.dataset.armed=setTimeout(()=>{ delete btn.dataset.armed; btn.textContent=btn.dataset.orig; btn.classList.remove('warn'); },3500);
+}
+function flash(id, text){
+  const el=document.getElementById(id); if(!el) return;
+  el.textContent=text; el.style.display='';
+  clearTimeout(el._t); el._t=setTimeout(()=>{ el.style.display='none'; },3500);
+}
+
 // stats
 function renderStats(){
   const ids=Object.keys(hist).filter(id=>CASES[id-1]);
@@ -552,7 +570,7 @@ function renderStats(){
     const s=ids.filter(id=>by(id).lvl===l); return bar(L[l]+` (${s.length})`, pct(s.filter(id=>hist[id].lvl===l).length, s.length));
   }).join('');
 }
-document.getElementById('reset').onclick=()=>{ if(confirm('Hapus semua riwayat latihan di perangkat ini?')){ hist={}; save(); renderStats(); buildQueue(); } };
+document.getElementById('reset').onclick=e=>confirm2(e.currentTarget,()=>{ hist={}; save(); renderStats(); buildQueue(); },'Yakin hapus semua riwayat? Klik lagi');
 
 // ===== audit diri =====
 const AKEY='plm-audit-v1';
@@ -653,7 +671,7 @@ function aRender(){
       <div class="meta"><span class="chip">${fmtH(it.hours)} jam/minggu</span><span class="chip">H${it.h} · B${it.b} · R${it.r}</span><span class="pill" style="background:var(--chip);color:${LCI[a.lvl]}">${L[a.lvl]}</span>${a.verdict?`<span class="pill" style="background:${VC[a.verdict]}">${a.verdict}</span>`:''}${it.rep?`<span class="chip">berulang (${it.rep===1?'internal':'eksternal'})</span>`:''}</div>
       ${a.verdict?`<ul class="adv">${a.adv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<div class="small muted">${trmTxt.replace(/^ · /,'')}</div></div>`;
   }).join('');
-  list.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{ if(confirm('Hapus masalah ini?')){ audit.items.splice(+b.dataset.del,1); aSave(); if(aEdit!=null) aResetForm(); aRender(); }});
+  list.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>confirm2(b,()=>{ audit.items.splice(+b.dataset.del,1); aSave(); if(aEdit!=null) aResetForm(); aRender(); },'Yakin?'));
   list.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>{
     const i=+b.dataset.edit, it=audit.items[i]; aEdit=i;
     aForm={h:it.h,b:it.b,r:it.r,rep:it.rep}; if(it.trm!=null) aForm.trm=it.trm;
@@ -664,7 +682,7 @@ function aRender(){
   });
   list.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{
     const it=audit.items[+b.dataset.pick];
-    if(!it.pick && items.filter(x=>x.pick).length>=3){ alert('Maksimal tiga tindakan. Lepaskan salah satu dulu.'); return; }
+    if(!it.pick && items.filter(x=>x.pick).length>=3){ flash('aListMsg','Maksimal tiga tindakan. Lepaskan salah satu dulu.'); return; }
     it.pick=!it.pick; aSave(); aRender();
   });
 
@@ -720,11 +738,13 @@ function aText(){
 }
 document.getElementById('aCopy').onclick=async()=>{
   const t=aText();
-  try{ await navigator.clipboard.writeText(t); alert('Ringkasan disalin.'); }
-  catch(e){ const ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy'); alert('Ringkasan disalin.');}catch(_){ prompt('Salin teks ini:', t); } ta.remove(); }
+  const box=document.getElementById('aCopyBox');
+  try{ await navigator.clipboard.writeText(t); box.style.display='none'; flash('aSumMsg','Ringkasan disalin.'); }
+  catch(e){ box.value=t; box.style.display=''; box.focus(); box.select(); flash('aSumMsg','Salin teks di bawah ini.'); }
 };
 document.getElementById('aPrint').onclick=()=>window.print();
-document.getElementById('aReset').onclick=()=>{ if(confirm('Hapus semua data audit di perangkat ini?')){ audit={my:null,items:[]}; aSave(); aResetForm(); aRender(); } };
+if(window.self!==window.top) document.getElementById('aPrint').style.display='none';
+document.getElementById('aReset').onclick=e=>confirm2(e.currentTarget,()=>{ audit={my:null,items:[]}; aSave(); aResetForm(); aRender(); },'Yakin hapus semua data audit? Klik lagi');
 aSegs(); aLive(); aRender();
 
 buildQueue();
