@@ -955,6 +955,27 @@ function fwSvg(kind){
       g+=T(130,18,'Kursi tepat (GWC)','fts')+T(250,18,'Kursi salah','fts')+T(62,58,'Orang|tepat','fts','end')+T(62,122,'Orang|salah','fts','end');
       [['Delegasikan,|your call',1],['Pindah kursi|atau latih',0],['Bicarakan|nilainya',0],['Jangan|diserahi',0]].forEach(([t,a],i)=>{ g+=B(72+(i%2)*120,28+Math.floor(i/2)*62,114,56,t,a); });
       break; }
+    case 'process': {
+      const ws=[50,50,50,50,68]; let x=4;
+      [['Komit',0],['Kenali',0],['Tulis',0],['Kemas',0],['Semua|jalankan',1]].forEach(([t,a],i)=>{ g+=B(x,50,ws[i],42,t,a); if(i<4) g+=A(x+ws[i],71,x+ws[i]+8,71); x+=ws[i]+10; });
+      g+=P('M278 92V122H29V96')+T(156,138,'tinjau tiap kuartal','fts')+T(29,40,'pimpinan','fts')+T(156,40,'1–2 halaman, 7–15 langkah','fts');
+      break; }
+    case 'measurables': {
+      g+=T(160,20,'angka pendahulu: bisa diubah minggu ini','fts');
+      [['Kunjungan',0],['Penawaran',0],['Pesanan',0]].forEach(([t,a],i)=>{ g+=B(10+i*104,32,92,38,t,a); if(i<2) g+=A(102+i*104,51,114+i*104,51); });
+      g+=A(264,70,264,100)+B(218,102,92,38,'Omzet',1)+T(206,126,'hasil akhir: baru|kelihatan belakangan','fts','end');
+      break; }
+    case 'culture': {
+      g+=`<path d="M160 52L92 124M160 52L228 124M120 136H200" class="fl"/>`;
+      [[160,36,'Makna'],[78,136,'Ritual'],[242,136,'Aturan']].forEach(([x,y,t])=>g+=`<circle cx="${x}" cy="${y}" r="30" class="bx"/>`+T(x,y+4,t,'ft'));
+      g+=T(160,104,'kultur','ft fb');
+      break; }
+    case 'vto': {
+      g+=`<rect x="10" y="14" width="140" height="146" rx="10" class="bx"/><rect x="170" y="14" width="140" height="146" rx="10" class="bxa"/>`+A(150,87,168,87);
+      g+=T(80,36,'Visi','ft fb')+T(240,36,'Daya tarik','ft fb');
+      ['Nilai inti','Fokus inti','Target 10 tahun','Strategi pasar'].forEach((t,i)=>g+=T(24,64+i*24,t,'ft','start'));
+      ['Gambaran 3 tahun','Rencana 1 tahun','Rocks 90 hari','Daftar masalah'].forEach((t,i)=>g+=T(184,64+i*24,t,'ft','start'));
+      break; }
     case 'ids': {
       [['Kenali',0],['Diskusikan',0],['Selesaikan',1]].forEach(([t,a],i)=>{ g+=B(8+i*108,52,92,36,t,a); if(i<2) g+=A(102+i*108,70,114+i*108,70); });
       g+=T(54,112,'sebab asli','fts')+T(162,112,'satu per satu','fts')+T(270,112,'siapa, apa,|kapan','fts');

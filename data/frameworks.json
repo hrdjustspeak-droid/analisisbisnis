@@ -425,6 +425,90 @@
    "trap": "Menyebut keunggulan yang ternyata juga dimiliki pesaing.",
    "diagram": "position",
    "fit": "Positioning menentukan cara usaha dikenal di pasar, dan berlaku bertahun-tahun."
+  },
+  {
+   "id": "process",
+   "lvls": [
+    1
+   ],
+   "name": "Prosedur tidak jelas atau tidak dijalankan",
+   "tool": "Process: Komit → Kenali → Tulis → Kemas → Dijalankan semua",
+   "when": "Pekerjaan yang sama dikerjakan beda-beda tiap orang, hasilnya naik-turun, dan orang baru lama sekali bisa jalan sendiri.",
+   "steps": [
+    "Komit: pimpinan sepakat cara kerja inti harus seragam, dan memberi waktu untuk membereskannya.",
+    "Kenali: pilih 5–7 proses inti, misalnya rekrut, jualan, layanan pelanggan, pengiriman, dan keuangan. Tiap proses punya satu pemilik.",
+    "Tulis: cukup langkah utamanya, sekitar 7–15 langkah dalam 1–2 halaman. Tulis 20% yang menentukan 80% hasil, bukan manual tebal.",
+    "Kemas: kumpulkan di satu tempat yang gampang dicari, beri nama yang mudah diingat, dan siapkan untuk dilatihkan.",
+    "Dijalankan semua: latih semua orang yang terlibat, cek acak tiap bulan, ukur di scorecard, dan tinjau tiap kuartal. Kalau ada langkah yang terus dilanggar, tegakkan atau ubah langkahnya."
+   ],
+   "case": 104,
+   "example": "Direktur menandatangani 40 surat pesanan kecil tiap hari: tulis proses pembelian (batas nilai, siapa yang menyetujui, dokumen apa saja), latih ke semua admin, lalu cek acak sebulan sekali.",
+   "trap": "Menulis manual tebal yang tidak dibaca, atau menulis tapi tidak pernah dilatih dan dicek. Prosedur yang tidak dijalankan semua orang sama saja dengan tidak ada.",
+   "fit": "Cara kerja inti biasanya melintasi beberapa bagian dan berlaku berbulan-bulan, jadi ini kerja manajer. Untuk satu tugas di satu tim cukup Checklist (Technical). Yang butuh pimpinan hanya langkah pertama: komitmen.",
+   "diagram": "process"
+  },
+  {
+   "id": "measurables",
+   "lvls": [
+    1
+   ],
+   "name": "Ukuran kerja atau capaian tidak jelas",
+   "tool": "Angka pendahulu: semua orang punya angka",
+   "when": "Orang sibuk tapi tidak ada yang tahu siapa berhasil, dan masalah baru ketahuan setelah omzet atau laba turun.",
+   "steps": [
+    "Untuk tiap peran, tulis 3–5 tanggung jawab utamanya.",
+    "Ubah jadi 1–3 angka mingguan yang bisa dihitung. Susun bersama orangnya, jangan ditentukan sepihak.",
+    "Utamakan angka pendahulu: kegiatan yang mendorong hasil (kunjungan, penawaran dikirim, pesanan diproses), bukan cuma hasil akhir (omzet, laba).",
+    "Tiap angka punya satu pemilik dan satu target.",
+    "Masukkan ke scorecard tim dan bahas tiap minggu. Angka yang meleset dicari sebabnya, bukan langsung dihukum."
+   ],
+   "case": 164,
+   "example": "30% komplain berasal dari satu hub yang kurang tenaga sortir: jangan cuma pantau jumlah komplain (hasil akhir). Pantau paket tersortir per jam dan jumlah orang per shift tiap minggu, supaya kekurangan ketahuan sebelum pelanggan kecewa.",
+   "trap": "Cuma mengukur hasil akhir seperti omzet. Saat angkanya jelek, sudah terlambat untuk diperbaiki.",
+   "fit": "Menetapkan angka untuk tiap orang dan tim adalah kerja manajer, karena menyatukan beberapa orang ke target yang sama. Di level Strategist yang diukur adalah posisi usaha (pelanggan dan ketergantungan), bukan angka per orang.",
+   "diagram": "measurables"
+  },
+  {
+   "id": "culture",
+   "lvls": [
+    2
+   ],
+   "name": "Kultur kerja tidak terbentuk",
+   "tool": "Ritual, Makna, Aturan",
+   "when": "Nilai perusahaan sudah ditulis, tapi perilaku sehari-hari tidak berubah dan tiap orang punya standar sendiri.",
+   "steps": [
+    "Pilih 3–5 nilai yang benar-benar dipegang, bukan slogan, dan tulis contoh perilakunya.",
+    "Makna: beri tiap nilai cerita dan simbol yang mudah diingat, dan sampaikan lewat orang yang dihormati tim, bukan cuma lewat poster.",
+    "Ritual: bikin kebiasaan rutin yang membuat nilai itu terasa wajar, misalnya apresiasi mingguan, cerita pelanggan di awal rapat, atau cara menyambut karyawan baru.",
+    "Aturan: masukkan nilai ke keputusan nyata seperti rekrut, penilaian, promosi, dan teguran. Yang melanggar ditegur, yang menjalankan diakui.",
+    "Pimpinan jadi contoh pertama. Satu pelanggaran oleh atasan yang dibiarkan menghapus semua ritual."
+   ],
+   "case": 43,
+   "example": "Setelah ketahuan mark-up 2 tahun oleh kepala area: maknanya \"jujur walau rugi\", ritualnya laporan pengadaan terbuka tiap bulan, aturannya pelanggaran integritas berarti keluar, siapa pun orangnya.",
+   "trap": "Berhenti di poster dan slogan. Tanpa ritual dan aturan yang ditegakkan, nilai cuma hiasan dinding. Lakukan secara terbuka: tujuannya membentuk kebiasaan bersama, bukan menggiring orang diam-diam.",
+   "fit": "Kultur terbentuk bertahun-tahun dan menyangkut seluruh usaha, jadi dipegang pemilik dan pimpinan. Manajer menjalankan ritualnya di timnya, tapi makna dan aturannya diputuskan di atas.",
+   "diagram": "culture"
+  },
+  {
+   "id": "vto",
+   "lvls": [
+    2
+   ],
+   "name": "Visi belum jelas",
+   "tool": "Vision/Traction Organizer (V/TO)",
+   "when": "Tiap pimpinan punya bayangan sendiri soal mau dibawa ke mana usaha ini, dan prioritas berubah tiap bulan.",
+   "steps": [
+    "Nilai inti: 3–7 sifat yang benar-benar dimiliki orang-orang terbaikmu, lengkap dengan contoh perilaku.",
+    "Fokus inti: kenapa usaha ini ada selain mencari uang, dan apa yang paling kamu kuasai.",
+    "Target 10 tahun dan strategi pasar: satu sasaran besar yang terukur, siapa pelanggan idealmu, dan 3 hal yang membedakanmu.",
+    "Gambaran 3 tahun dan rencana 1 tahun: angka (omzet, laba) dan seperti apa usahanya nanti, lalu 3–7 sasaran tahun ini.",
+    "Turunkan ke prioritas 90 hari (Rocks) dan daftar masalah. Tulis semuanya dalam 2 halaman, bagikan ke seluruh tim, tinjau tiap kuartal, perbarui tiap tahun."
+   ],
+   "case": 98,
+   "example": "Sebelum mengubah konsep hotel bisnis jadi hotel keluarga, isi dulu fokus inti dan target 10 tahunnya. Kalau jawabannya \"tempat keluarga berlibur dekat kota\", keputusan renovasi, harga, dan pemasarannya jadi punya arah.",
+   "trap": "Menulis visi indah yang tidak mengubah keputusan apa pun. Kalau tidak bisa diturunkan ke prioritas 90 hari, visinya belum dipakai.",
+   "fit": "Visi menentukan arah usaha bertahun-tahun dan jadi dasar semua prioritas di bawahnya. Manajer memakai hasilnya (rencana 1 tahun dan Rocks), tapi tidak merumuskannya.",
+   "diagram": "vto"
   }
  ],
  "levels": [
