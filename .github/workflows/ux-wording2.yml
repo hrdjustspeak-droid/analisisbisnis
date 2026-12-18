@@ -1,0 +1,69 @@
+name: Fix wording 2
+
+on:
+  push:
+    paths:
+      - .github/workflows/ux-wording2.yml
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Patch words
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys
+          p = pathlib.Path('src/template.html')
+          s = p.read_text(encoding='utf-8')
+          if 'Naikkan ke atasan' in s:
+              print('already'); sys.exit(0)
+          def rep(old,new,n=1):
+              global s
+              assert s.count(old)==n,(s.count(old),old[:50])
+              s=s.replace(old,new)
+          rep('nasib usaha','kelangsungan usaha',5)
+          rep('<div class="q">2. Siapa yang kena?</div>','<div class="q">2. Siapa yang kena dampaknya?</div>')
+          rep('<div class="q">3. Kalau salah, bisa dibalikin?</div>','<div class="q">3. Kalau keputusannya salah, bisa dibalikin?</div>')
+          rep('<b>Eskalasi</b>','<b>Naikkan ke atasan</b>')
+          rep('<h3 style="margin-top:18px">Sejauh mana delegasinya?</h3>','<h3 style="margin-top:18px">Seberapa siap orang yang menerima delegasi?</h3>')
+          rep('<i>your call</i>.','<i>your call</i> (terserah dia).')
+          rep('Bilang <i>"your call"</i>,','Bilang <i>"your call" (terserah dia)</i>,')
+          rep('>Belum dikerjakan</option>','>Belum pernah saya kerjakan</option>')
+          rep('>Yang pernah salah</option>','>Yang pernah saya jawab salah</option>')
+          rep('<b>Siapa yang kena?</b>','<b>Siapa yang kena dampaknya?</b>',2)
+          rep('<b>Kalau salah, bisa dibalikin?</b>','<b>Kalau keputusannya salah, bisa dibalikin?</b>',2)
+          rep('<button data-v="0">Gampang</button><button data-v="1">Lumayan repot</button><button data-v="2">Susah dibalikin</button>','<button data-v="0">Gampang dibalikin</button><button data-v="1">Lumayan susah</button><button data-v="2">Susah dibalikin</button>',2)
+          rep('<button data-v="Eskalasikan">Eskalasi</button>','<button data-v="Eskalasikan">Naikkan ke atasan</button>')
+          rep("Eskalasikan:'Eskalasi'","Eskalasikan:'Naikkan ke atasan'")
+          rep('<h2>Waktumu habis di level mana?</h2>','<h2>Tugas di level mana yang paling makan waktumu?</h2>')
+          rep('<b>Kalau dibiarkan, usaha kena?</b>','<b>Kalau dibiarkan, usaha ikut kena?</b>')
+          rep('<button data-v="1">Ya, kena</button>','<button data-v="1">Ya, berdampak</button>')
+          rep('<button data-v="1">Ya, sebabnya dari dalam</button><button data-v="2">Ya, sebabnya dari pasar</button>','<button data-v="1">Ya, dari dalam usaha (aturan, cara kerja)</button><button data-v="2">Ya, dari luar (pasar, pelanggan, mitra)</button>')
+          rep('<button data-v="1">Lumayan</button>','<button data-v="1">Lumayan siap</button>')
+          rep("const PN = {h:'Lama dampak',b:'Yang kena',r:'Bisa dibalikin'};","const PN = {h:'Jika dibiarkan',b:'Siapa yang kena dampaknya',r:'Bisa dibalikin'};")
+          rep("r:['Gampang','Lumayan repot','Susah dibalikin']","r:['Gampang dibalikin','Lumayan susah','Susah dibalikin']")
+          rep('· ${queue.length} di antrean','· sisa ${queue.length} kasus')
+          rep('<b>terlalu tinggi</b> (${over} kali, terlalu rendah ${under} kali)','<b>lebih tinggi dari kunci</b> (${over} kali, lebih rendah ${under} kali)')
+          rep('<b>terlalu rendah</b> (${under} kali, terlalu tinggi ${over} kali)','<b>lebih rendah dari kunci</b> (${under} kali, lebih tinggi ${over} kali)')
+          rep('${hi} kali kamu mengeskalasi masalah yang harusnya didelegasikan, ${lo} kali kamu menahan masalah yang harusnya naik.','${hi} kali kamu menaikkan masalah yang harusnya didelegasikan, ${lo} kali kamu tidak menaikkan masalah yang harusnya ke atasan.')
+          rep('>Siapa yang kena →</text>','>Siapa yang kena dampaknya →</text>')
+          rep("it.rep===1?'dari dalam':'dari pasar'","it.rep===1?'dari dalam usaha':'dari luar'",2)
+          rep('<span class="node">Sebabnya dari dalam</span>','<span class="node">Penyebabnya dari dalam usaha</span>')
+          rep('<span class="node">Sebabnya dari pasar</span>','<span class="node">Penyebabnya dari luar (pasar)</span>')
+          p.write_text(s, encoding='utf-8')
+          print('patched')
+          PY
+      - name: Build
+        run: python3 scripts/build.py
+      - name: Commit
+        run: |
+          if git diff --quiet; then echo nothing; exit 0; fi
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -A
+          git commit -m "Perjelas wording opsi, filter, dan rekap"
+          git push
