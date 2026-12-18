@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peta Level Masalah · Bisa Academy</title>
+<style>
+:root{
+  /* Ganti warna brand di sini */
+  --brand:#1f3a5f;
+  --bg:#f6f5f1; --card:#ffffff; --ink:#1c1c1c; --muted:#6b6b6b; --line:#e4e1d8;
+  --op:#2f8f6b; --op-soft:#e3f2ec;
+  --man:#c98a1b; --man-soft:#f8eed9;
+  --str:#b3423a; --str-soft:#f6e1df;
+  --radius:14px;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--font)}
+header{background:var(--brand);color:#fff;padding:22px 20px 0}
+.wrap{max-width:880px;margin:0 auto}
+header h1{margin:0;font-size:22px;letter-spacing:-.01em}
+header p{margin:4px 0 16px;opacity:.8;font-size:14px}
+nav{display:flex;gap:4px}
+nav button{background:transparent;border:0;color:#fff;opacity:.7;font:600 15px var(--font);padding:10px 14px;border-radius:10px 10px 0 0;cursor:pointer}
+nav button.on{background:var(--bg);color:var(--brand);opacity:1}
+main{padding:22px 16px 60px}
+section{display:none} section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-bottom:16px}
+h2{font-size:19px;margin:0 0 6px} h3{font-size:16px;margin:0 0 8px}
+.muted{color:var(--muted)} .small{font-size:14px}
+.principle{font-size:20px;line-height:1.4;font-weight:650;letter-spacing:-.01em}
+.principle em{font-style:normal;color:var(--brand);background:#e8edf4;padding:0 4px;border-radius:4px}
+/* parameter grid */
+.params{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:700px){.params{grid-template-columns:1fr}}
+.param{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}
+.param .q{font-weight:600;margin-bottom:10px}
+.scale{display:flex;flex-direction:column;gap:6px}
+.scale div{border-radius:8px;padding:6px 10px;font-size:14px}
+.l0{background:var(--op-soft);border-left:4px solid var(--op)}
+.l1{background:var(--man-soft);border-left:4px solid var(--man)}
+.l2{background:var(--str-soft);border-left:4px solid var(--str)}
+.src{font-size:12px;color:var(--muted);margin-top:8px}
+/* max rule visual */
+.maxrule{display:grid;grid-template-columns:110px 1fr;gap:8px 12px;align-items:center;margin:12px 0}
+.bar{height:22px;border-radius:6px;background:#eee;position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:6px}
+.arrow{font-weight:700}
+/* flow */
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.node{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:#fff;font-size:14px}
+.node.k{background:var(--brand);color:#fff;border-color:var(--brand)}
+.flowrow{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--muted);font-weight:600}
+.verdicts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:700px){.verdicts{grid-template-columns:1fr}}
+.vbox{border-radius:12px;padding:12px;border:1px solid var(--line)}
+.vbox b{display:block;margin-bottom:2px}
+/* practice */
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+select,.btn{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px}
+.btn{cursor:pointer;font-weight:600}
+.btn.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.chip{font-size:12px;background:#f0eee7;border-radius:999px;padding:3px 10px;color:#444}
+.chip.ask{background:#e8edf4;color:var(--brand);font-weight:600}
+.scenario{font-size:17px;line-height:1.55;margin:4px 0 16px}
+.qrow{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+@media(max-width:600px){.qrow{grid-template-columns:1fr}}
+.qrow .lab b{display:block}
+.qrow .lab span{font-size:13px;color:var(--muted)}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{flex:1;min-width:92px;font:600 14px var(--font);padding:9px 8px;border-radius:10px;border:1.5px solid var(--line);background:#fff;cursor:pointer}
+.seg button.sel.v0,.seg button.sel[data-v="0"]{background:var(--op-soft);border-color:var(--op)}
+.seg button.sel[data-v="1"]{background:var(--man-soft);border-color:var(--man)}
+.seg button.sel[data-v="2"]{background:var(--str-soft);border-color:var(--str)}
+.seg button.sel.vb{background:#e8edf4;border-color:var(--brand)}
+.seg button.right{box-shadow:0 0 0 3px var(--op) inset}
+.seg button.wrong{box-shadow:0 0 0 3px var(--str) inset}
+.derived{font-size:14px;margin:10px 0 0;color:var(--muted)}
+.derived b{color:var(--ink)}
+.reveal{display:none;margin-top:16px;border-top:2px dashed var(--line);padding-top:14px}
+.reveal.on{display:block}
+.res{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.pill{border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+.ok{background:var(--op-soft);color:#1d5e46} .no{background:var(--str-soft);color:#7d2a24}
+.trap{background:#fbf7ea;border-radius:10px;padding:10px 12px;margin:8px 0;font-size:15px}
+.why{font-size:15px}
+.actions{display:flex;gap:8px;justify-content:space-between;margin-top:16px;flex-wrap:wrap}
+.progress{font-size:13px;color:var(--muted)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.stat .n{font-size:26px;font-weight:700;letter-spacing:-.02em}
+.stat .t{font-size:13px;color:var(--muted)}
+.hbar{display:grid;grid-template-columns:130px 1fr 54px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.hbar .track{height:12px;background:#eee;border-radius:6px;overflow:hidden}
+.hbar .fill{height:100%;background:var(--brand)}
+.bias{font-size:14px;margin:4px 0}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:20px}
+kbd{font:12px ui-monospace,monospace;background:#eee;border-radius:4px;padding:1px 5px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Peta Level Masalah</h1>
+  <p>Masalah ini milik siapa: operasional, manajerial, atau strategis?</p>
+  <nav>
+    <button data-tab="kerangka" class="on">Kerangka</button>
+    <button data-tab="latihan">Latihan</button>
+    <button data-tab="rekap">Rekap</button>
+  </nav>
+</div></header>
+
+<main class="wrap">
+<!-- KERANGKA -->
+<section id="kerangka" class="on">
+  <div class="card">
+    <div class="muted small">Prinsip pertama</div>
+    <p class="principle">Masalah diselesaikan oleh <em>level terendah</em> yang bisa <em>melihat seluruh konsekuensinya</em> dan <em>sanggup menanggung akibatnya</em>.</p>
+    <p class="muted small" style="margin:0">Level ditentukan oleh <b>sifat</b> masalah, bukan <b>topiknya</b>. "Retur tinggi" tidak otomatis operasional; "karyawan resign" tidak otomatis manajerial.</p>
+  </div>
+
+  <div class="card">
+    <h2>Tiga parameter</h2>
+    <p class="muted small">Nilai setiap masalah dengan tiga pertanyaan ini.</p>
+    <div class="params">
+      <div class="param">
+        <div class="q">1. Horizon<br><span class="muted small">Berapa lama sampai dampaknya terasa penuh?</span></div>
+        <div class="scale">
+          <div class="l0">Hari sampai minggu</div>
+          <div class="l1">Bulan sampai ±1 tahun</div>
+          <div class="l2">Bertahun-tahun</div>
+        </div>
+        <div class="src">Jaques: time-span of discretion</div>
+      </div>
+      <div class="param">
+        <div class="q">2. Batas<br><span class="muted small">Batas apa yang dilintasi?</span></div>
+        <div class="scale">
+          <div class="l0">Di dalam satu tim</div>
+          <div class="l1">Lintas fungsi atau departemen</div>
+          <div class="l2">Posisi perusahaan terhadap pasar, mitra kunci, pemodal, atau keberlangsungan</div>
+        </div>
+        <div class="src">Ansoff: operating, administrative, strategic</div>
+      </div>
+      <div class="param">
+        <div class="q">3. Reversibilitas<br><span class="muted small">Seberapa mahal kalau salah, dan bisa dibatalkan?</span></div>
+        <div class="scale">
+          <div class="l0">Murah, mudah diulang</div>
+          <div class="l1">Biaya sedang atau ada preseden kecil</div>
+          <div class="l2">Mahal, sulit ditarik, atau preseden besar</div>
+        </div>
+        <div class="src">Grove: irreversible and precedent-setting calls escalate</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Aturan baca: ambil skor tertinggi</h2>
+    <p class="muted small">Jangan dirata-rata. Satu parameter yang tinggi sudah cukup menaikkan level.</p>
+    <div class="maxrule">
+      <div>Horizon</div><div class="bar"><i style="width:33%;background:var(--op)"></i></div>
+      <div>Batas</div><div class="bar"><i style="width:100%;background:var(--str)"></i></div>
+      <div>Reversibilitas</div><div class="bar"><i style="width:66%;background:var(--man)"></i></div>
+      <div class="arrow">Level</div><div><span class="pill" style="background:var(--str-soft);color:#7d2a24">Strategis</span></div>
+    </div>
+    <p class="small" style="margin:0">Contoh: retur tinggi biasanya operasional. Tapi kalau penyebabnya kualitas produk yang mulai viral dan mengancam merek, sumbu <b>Batas</b> naik ke level pasar, dan masalahnya menjadi strategis.</p>
+    <p class="small muted" style="margin:8px 0 0">Ambang bersifat relatif terhadap ukuran perusahaan. Satu outlet rugi di jaringan 12 outlet berbeda dengan satu outlet rugi dari 2 outlet.</p>
+  </div>
+
+  <div class="card">
+    <h2>Filter sistem: masalah berulang</h2>
+    <div class="flowrow"><span class="node k">Masalah muncul lagi?</span></div>
+    <div class="flowrow" style="padding-left:14px">
+      <span>↳</span><span class="node">Penyebab internal dan terstruktur</span><span>→</span>
+      <span class="node" style="border-color:var(--man)">Buat sistemnya sekali, lalu turunkan</span>
+    </div>
+    <div class="flowrow" style="padding-left:14px">
+      <span>↳</span><span class="node">Penyebab eksternal di pasar</span><span>→</span>
+      <span class="node" style="border-color:var(--str)">Sinyal strategis, sistem internal tidak cukup</span>
+    </div>
+    <p class="small muted" style="margin:8px 0 0">Jembatan ke E-Myth: entrepreneur membangun sistem, manager memeliharanya, technician menjalankannya.</p>
+  </div>
+
+  <div class="card">
+    <h2>Lalu apa yang harus dilakukan?</h2>
+    <p class="muted small">Bandingkan level masalah dengan level orang yang sedang memegangnya.</p>
+    <div class="verdicts">
+      <div class="vbox" style="background:var(--op-soft)"><b>Delegasikan</b><span class="small">Level masalah di bawah levelmu. Serahkan, atau buatkan sistemnya. Tanyakan: kenapa aku yang memegang ini?</span></div>
+      <div class="vbox" style="background:#e8edf4"><b>Pegang</b><span class="small">Level masalah sesuai levelmu. Lindungi waktumu untuk ini.</span></div>
+      <div class="vbox" style="background:var(--str-soft)"><b>Eskalasikan</b><span class="small">Level masalah di atas levelmu. Naikkan ke atas, sambil tetap mengeksekusi bagianmu.</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Seberapa lepas delegasinya: task-relevant maturity</h2>
+    <p class="muted small">Level masalah menentukan siapa yang memegang. Kematangan orang itu pada tugas spesifik menentukan seberapa lepas kamu menyerahkannya (Grove).</p>
+    <table>
+      <tr><th>Kematangan</th><th>Gaya</th><th>"Your call"?</th></tr>
+      <tr><td>Rendah</td><td>Arahan jelas, checkpoint rapat</td><td>Belum. Putuskan bersama</td></tr>
+      <tr><td>Sedang</td><td>Dia mengusulkan, kamu menguji</td><td>Ya, untuk keputusan yang reversibel</td></tr>
+      <tr><td>Tinggi</td><td>Lepas, pantau lewat hasil</td><td>Ya, kecuali yang tidak reversibel atau menciptakan preseden</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3>Rujukan</h3>
+    <p class="small muted" style="margin:0">Elliott Jaques, <i>Requisite Organization</i> · H. Igor Ansoff, <i>Corporate Strategy</i> · Herbert A. Simon, <i>The New Science of Management Decision</i> · Andrew S. Grove, <i>High Output Management</i> · Ram Charan dkk., <i>The Leadership Pipeline</i> · Michael E. Gerber, <i>The E-Myth Revisited</i> · Richard Rumelt, <i>Good Strategy Bad Strategy</i>. Ambang horizon adalah heuristik, bukan hukum.</p>
+    <div style="margin-top:14px"><button class="btn primary" data-go="latihan">Mulai latihan →</button></div>
+  </div>
+</section>
+
+<!-- LATIHAN -->
+<section id="latihan">
+  <div class="toolbar">
+    <select id="fInd"><option value="">Semua industri</option></select>
+    <select id="fSize"><option value="">Semua ukuran</option><option>UMKM</option><option>Menengah</option><option>Korporasi</option></select>
+    <select id="fMode"><option value="new">Belum dikerjakan</option><option value="all">Semua kasus</option><option value="wrong">Yang pernah salah</option></select>
+    <button class="btn" id="shuffle">Acak ulang</button>
+    <span class="progress" id="prog"></span>
+  </div>
+
+  <div class="card" id="caseCard">
+    <div class="chips" id="chips"></div>
+    <div class="scenario" id="scen"></div>
+
+    <div class="qrow"><div class="lab"><b>Horizon</b><span>Berapa lama dampaknya terasa penuh?</span></div>
+      <div class="seg" data-k="h"><button data-v="0">Operasional</button><button data-v="1">Manajerial</button><button data-v="2">Strategis</button></div></div>
+    <div class="qrow"><div class="lab"><b>Batas</b><span>Batas apa yang dilintasi?</span></div>
+      <div class="seg" data-k="b"><button data-v="0">Operasional</button><button data-v="1">Manajerial</button><button data-v="2">Strategis</button></div></div>
+    <div class="qrow"><div class="lab"><b>Reversibilitas</b><span>Seberapa mahal kalau salah?</span></div>
+      <div class="seg" data-k="r"><button data-v="0">Operasional</button><button data-v="1">Manajerial</button><button data-v="2">Strategis</button></div></div>
+    <div class="qrow"><div class="lab"><b>Tindakan</b><span id="askLab">Untuk penanya</span></div>
+      <div class="seg" data-k="v"><button data-v="Delegasikan" class="vb0">Delegasikan</button><button data-v="Pegang">Pegang</button><button data-v="Eskalasikan">Eskalasikan</button></div></div>
+    <div class="derived" id="derived">Level menurutmu: <b>–</b></div>
+
+    <div class="reveal" id="reveal">
+      <div class="res" id="res"></div>
+      <div class="trap"><b>Jebakan:</b> <span id="trap"></span></div>
+      <div class="why"><b>Kenapa:</b> <span id="why"></span></div>
+      <div class="small muted" id="repNote" style="margin-top:8px"></div>
+    </div>
+
+    <div class="actions">
+      <button class="btn" id="skip">Lewati</button>
+      <div style="display:flex;gap:8px">
+        <button class="btn primary" id="check" disabled>Cek jawaban</button>
+        <button class="btn primary" id="next" style="display:none">Kasus berikutnya →</button>
+      </div>
+    </div>
+  </div>
+  <p class="small muted">Pintasan: <kbd>1</kbd>–<kbd>3</kbd> isi parameter berikutnya, <kbd>Enter</kbd> cek atau lanjut.</p>
+</section>
+
+<!-- REKAP -->
+<section id="rekap">
+  <div class="stats" id="stats"></div>
+  <div class="card">
+    <h3>Akurasi per parameter</h3>
+    <div id="perParam"></div>
+  </div>
+  <div class="card">
+    <h3>Kecenderunganmu</h3>
+    <div id="bias"></div>
+  </div>
+  <div class="card">
+    <h3>Akurasi per level masalah</h3>
+    <div id="perLevel"></div>
+  </div>
+  <button class="btn" id="reset">Hapus riwayat latihan</button>
+</section>
+</main>
+<footer>Bisa Academy · Kerangka Peta Level Masalah</footer>
+
+<script>
+const CASES = /*__DATA__*/[];
+const L = ['Operasional','Manajerial','Strategis'];
+const LC = ['var(--op)','var(--man)','var(--str)'];
+const PN = {h:'Horizon',b:'Batas',r:'Reversibilitas'};
+const KEY = 'plm-history-v1';
+
+let hist = {};
+try { hist = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e) { hist = {}; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(hist)); } catch(e){} }
+
+// tabs
+const tabs = document.querySelectorAll('nav button');
+function show(t){
+  tabs.forEach(b=>b.classList.toggle('on', b.dataset.tab===t));
+  document.querySelectorAll('section').forEach(s=>s.classList.toggle('on', s.id===t));
+  if(t==='rekap') renderStats();
+  window.scrollTo(0,0);
+}
+tabs.forEach(b=>b.onclick=()=>show(b.dataset.tab));
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>show(b.dataset.go));
+
+// filters
+const inds = [...new Set(CASES.map(c=>c.ind))].sort();
+const fInd = document.getElementById('fInd');
+inds.forEach(i=>{ const o=document.createElement('option'); o.textContent=i; fInd.appendChild(o); });
+
+let queue = [], cur = null, ans = {}, checked = false;
+function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function buildQueue(){
+  const ind=fInd.value, size=document.getElementById('fSize').value, mode=document.getElementById('fMode').value;
+  queue = shuffle(CASES.filter(c=>
+    (!ind||c.ind===ind) && (!size||c.size===size) &&
+    (mode==='all' || (mode==='new' && !hist[c.id]) || (mode==='wrong' && hist[c.id] && !hist[c.id].allOk))
+  ));
+  nextCase();
+}
+['fInd','fSize','fMode'].forEach(id=>document.getElementById(id).onchange=buildQueue);
+document.getElementById('shuffle').onclick=buildQueue;
+
+function nextCase(){
+  checked=false; ans={};
+  document.querySelectorAll('.seg button').forEach(b=>b.classList.remove('sel','right','wrong'));
+  document.getElementById('reveal').classList.remove('on');
+  document.getElementById('check').style.display=''; document.getElementById('next').style.display='none';
+  document.getElementById('check').disabled=true;
+  const done = Object.keys(hist).length;
+  document.getElementById('prog').textContent = `${done}/${CASES.length} kasus dikerjakan · ${queue.length} di antrean`;
+  cur = queue.shift();
+  const card=document.getElementById('caseCard');
+  if(!cur){
+    document.getElementById('chips').innerHTML='';
+    document.getElementById('scen').innerHTML='Tidak ada kasus untuk filter ini. Ganti filter atau pilih <b>Semua kasus</b>.';
+    card.querySelectorAll('.qrow,.derived,.actions').forEach(e=>e.style.display='none');
+    return;
+  }
+  card.querySelectorAll('.qrow,.actions').forEach(e=>e.style.display='');
+  document.getElementById('derived').style.display='';
+  document.getElementById('chips').innerHTML =
+    `<span class="chip">#${cur.id}</span><span class="chip">${cur.ind}</span><span class="chip">${cur.size}</span><span class="chip ask">Penanya: ${cur.asker} (level ${L[cur.al].toLowerCase()})</span>`;
+  document.getElementById('scen').textContent = cur.q;
+  document.getElementById('askLab').textContent = `Untuk ${cur.asker}`;
+  updateDerived();
+}
+
+document.querySelectorAll('.seg').forEach(seg=>{
+  seg.querySelectorAll('button').forEach(btn=>btn.onclick=()=>{
+    if(checked) return;
+    seg.querySelectorAll('button').forEach(b=>b.classList.remove('sel'));
+    btn.classList.add('sel'); if(seg.dataset.k==='v') btn.classList.add('vb');
+    ans[seg.dataset.k] = seg.dataset.k==='v' ? btn.dataset.v : +btn.dataset.v;
+    updateDerived();
+  });
+});
+function updateDerived(){
+  const have = ['h','b','r'].filter(k=>k in ans);
+  const d=document.getElementById('derived');
+  if(have.length===3){ const m=Math.max(ans.h,ans.b,ans.r); d.innerHTML=`Level menurutmu (skor tertinggi): <b style="color:${LC[m]}">${L[m]}</b>`; }
+  else d.innerHTML='Level menurutmu: <b>–</b> <span class="small">(isi tiga parameter)</span>';
+  document.getElementById('check').disabled = !(have.length===3 && ans.v);
+}
+
+function check(){
+  if(!cur||checked) return; checked=true;
+  const res={}; let allOk=true;
+  ['h','b','r'].forEach(k=>{
+    res[k]=ans[k]===cur[k];
+    const seg=document.querySelector(`.seg[data-k="${k}"]`);
+    seg.querySelectorAll('button').forEach(b=>{
+      if(+b.dataset.v===cur[k]) b.classList.add('right');
+      else if(b.classList.contains('sel')) b.classList.add('wrong');
+    });
+  });
+  const myLvl=Math.max(ans.h,ans.b,ans.r);
+  res.lvl = myLvl===cur.lvl; res.v = ans.v===cur.verdict;
+  document.querySelectorAll('.seg[data-k="v"] button').forEach(b=>{
+    if(b.dataset.v===cur.verdict) b.classList.add('right'); else if(b.classList.contains('sel')) b.classList.add('wrong');
+  });
+  allOk = res.lvl && res.v;
+  hist[cur.id] = {h:ans.h,b:ans.b,r:ans.r,v:ans.v,lvl:myLvl,allOk,t:Date.now()};
+  save();
+  const pill=(ok,t)=>`<span class="pill ${ok?'ok':'no'}">${ok?'✓':'✗'} ${t}</span>`;
+  document.getElementById('res').innerHTML =
+    `<span class="pill" style="background:#f0eee7">Jawaban: <b style="color:${LC[cur.lvl]}">${L[cur.lvl]}</b> → ${cur.verdict}</span>` +
+    pill(res.lvl,'Level') + pill(res.v,'Tindakan') +
+    ['h','b','r'].map(k=>pill(res[k], `${PN[k]}: ${L[cur[k]]}`)).join('');
+  document.getElementById('trap').textContent=cur.trap;
+  document.getElementById('why').textContent=cur.why;
+  document.getElementById('repNote').textContent = cur.rep ? 'Masalah ini berulang: pertimbangkan filter sistem.' : '';
+  document.getElementById('reveal').classList.add('on');
+  document.getElementById('check').style.display='none'; document.getElementById('next').style.display='';
+}
+document.getElementById('check').onclick=check;
+document.getElementById('next').onclick=nextCase;
+document.getElementById('skip').onclick=()=>{ if(cur) queue.push(cur); nextCase(); };
+
+document.addEventListener('keydown',e=>{
+  if(!document.getElementById('latihan').classList.contains('on')||!cur) return;
+  if(e.target.tagName==='SELECT') return;
+  if(e.key==='Enter'){ e.preventDefault(); checked ? nextCase() : (!document.getElementById('check').disabled && check()); return; }
+  if(['1','2','3'].includes(e.key) && !checked){
+    const k=['h','b','r','v'].find(k=>!(k in ans)); if(!k) return;
+    const seg=document.querySelector(`.seg[data-k="${k}"]`);
+    seg.querySelectorAll('button')[+e.key-1].click();
+  }
+});
+
+// stats
+function renderStats(){
+  const ids=Object.keys(hist).filter(id=>CASES[id-1]);
+  const n=ids.length;
+  const by=id=>CASES[id-1];
+  const cnt=f=>ids.filter(f).length;
+  const pct=(a,b)=>b?Math.round(a/b*100):0;
+  const lvlOk=cnt(id=>hist[id].lvl===by(id).lvl), vOk=cnt(id=>hist[id].v===by(id).verdict);
+  document.getElementById('stats').innerHTML=[
+    [n,'kasus dikerjakan'],[pct(lvlOk,n)+'%','level tepat'],[pct(vOk,n)+'%','tindakan tepat'],[pct(cnt(id=>hist[id].allOk),n)+'%','sempurna (level + tindakan)']
+  ].map(([a,b])=>`<div class="stat"><div class="n">${a}</div><div class="t">${b}</div></div>`).join('');
+  const bar=(lab,p)=>`<div class="hbar"><div>${lab}</div><div class="track"><div class="fill" style="width:${p}%"></div></div><div>${p}%</div></div>`;
+  document.getElementById('perParam').innerHTML = n ? ['h','b','r'].map(k=>bar(PN[k],pct(cnt(id=>hist[id][k]===by(id)[k]),n))).join('') : '<p class="muted small">Belum ada data.</p>';
+  if(!n){ document.getElementById('bias').innerHTML='<p class="muted small">Belum ada data.</p>'; document.getElementById('perLevel').innerHTML=''; return; }
+  const lines=['h','b','r'].map(k=>{
+    const over=cnt(id=>hist[id][k]>by(id)[k]), under=cnt(id=>hist[id][k]<by(id)[k]);
+    if(over===under) return `<p class="bias"><b>${PN[k]}</b>: seimbang.</p>`;
+    return over>under ? `<p class="bias"><b>${PN[k]}</b>: kamu cenderung <b>melebih-lebihkan</b> (${over} kali terlalu tinggi, ${under} kali terlalu rendah).</p>`
+                      : `<p class="bias"><b>${PN[k]}</b>: kamu cenderung <b>meremehkan</b> (${under} kali terlalu rendah, ${over} kali terlalu tinggi).</p>`;
+  });
+  const lo=cnt(id=>hist[id].lvl<by(id).lvl), hi=cnt(id=>hist[id].lvl>by(id).lvl);
+  lines.push(`<p class="bias"><b>Level keseluruhan</b>: ${hi} kali menaikkan masalah yang seharusnya didelegasikan, ${lo} kali menurunkan masalah yang seharusnya naik.</p>`);
+  document.getElementById('bias').innerHTML=lines.join('');
+  document.getElementById('perLevel').innerHTML=[0,1,2].map(l=>{
+    const s=ids.filter(id=>by(id).lvl===l); return bar(L[l]+` (${s.length})`, pct(s.filter(id=>hist[id].lvl===l).length, s.length));
+  }).join('');
+}
+document.getElementById('reset').onclick=()=>{ if(confirm('Hapus semua riwayat latihan di perangkat ini?')){ hist={}; save(); renderStats(); buildQueue(); } };
+
+buildQueue();
+</script>
+</body>
+</html>
