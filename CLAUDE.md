@@ -32,8 +32,8 @@ Jalankan `python3 scripts/build.py` setiap kali data atau template berubah. Kasu
 - Bahasa konten: Indonesia sehari-hari, gaya situs Bisa Academy ("kamu", kalimat pendek). Di halaman, ketiga parameter ditulis sebagai pertanyaan: "Berapa lama dampaknya?" (h), "Siapa yang kena?" (b), "Kalau salah, bisa dibalikin?" (r). Level tampil dengan nama yang sama dengan situs: Technical / Managerial / Strategist (di data tetap angka 0/1/2). Tindakan tampil sebagai Serahkan / Pegang / Naikkan; nilai di data tetap Delegasikan / Pegang / Eskalasikan supaya riwayat lama tetap cocok.
 - Hindari istilah teori dan jargon di teks yang dibaca peserta (horizon, reversibilitas, preseden, keberlangsungan, lintas fungsi, ARR, churn, MOQ, dst.). Istilah teori cukup ada di SKILL.md.
 
-## Ide lanjutan
+- Audit UI (Des 2026) memakai skill `apple-design` (HIG) dan `apple-motion`. Yang dijaga sejak itu: mode terang/gelap ikut perangkat lewat `light-dark()` (semua token di `:root`, `data-theme` dari viewer juga dihormati); semua kontrol minimal 44px; fokus keyboard terlihat (`--focus`); tab pakai role tab + panah kiri/kanan; tombol pilihan pakai `aria-pressed` dan grup berlabel; benar/salah ditandai ✓/✗, bukan warna saja; tidak ada UI yang hilang sendiri karena waktu (hapus satu item pakai Urungkan, hapus semua pakai Batal); gerak hanya tekan tombol (scale .97, 100ms) dan munculnya hasil (220ms), dengan versi tanpa gerak untuk `prefers-reduced-motion`; ukuran huruf dalam `rem`; di layar < 520px pilihan panjang tampil sebagai daftar tegak.
 
-- Mode gelap (situs memakai `light-dark()`); halaman ini baru mode terang.
+## Ide lanjutan
 - Putuskan kasus zona abu-abu di `REVIEW.md`; tambah kasus dari pengalaman nyata.
 - Simpan progres per akun jika Bisa Academy punya backend.
