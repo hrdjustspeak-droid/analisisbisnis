@@ -206,6 +206,36 @@ nav button{transition:transform 100ms ease-out}
 @keyframes flowdash{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
 .dot{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--brand-ink);color:var(--card);font-size:.75rem;font-weight:700;line-height:1;flex:none}
 .num{width:1.5rem;height:1.5rem;margin-right:8px;vertical-align:1px}
+/* framework */
+.fwcard{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:10px;box-shadow:var(--sh-1)}
+.fwcard>summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;gap:12px;align-items:center;min-height:44px}
+.fwcard>summary::-webkit-details-marker{display:none}
+.fwcard .fq{font-size:.8125rem;color:var(--muted);font-weight:600}
+.fwcard .fn{font-weight:700;font-size:1.0625rem;line-height:1.3}
+.fwcard .fg{font-size:.875rem;color:var(--muted)}
+.fwcard .chev{margin-left:auto;font-size:1.4rem;color:var(--muted);transition:transform 150ms ease-out;flex:none}
+.fwcard[open] .chev{transform:rotate(90deg)}
+.fwbody{padding:0 16px 16px}
+.fwbody ol{padding-left:20px;margin:4px 0 12px} .fwbody ol li{margin:3px 0}
+.fwbody p{margin:8px 0}
+.linkbtn{background:none;border:0;padding:0 2px;color:var(--brand-ink);font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.fwd{display:block;width:100%;max-width:26rem;height:auto;margin:4px auto 8px;font-family:var(--font)}
+.fwd .bx{fill:var(--card);stroke:var(--ctl-line);stroke-width:1.5}
+.fwd .bxa{fill:var(--brand-soft);stroke:var(--brand-ink);stroke-width:1.5}
+.fwd .ft{font-size:12px;fill:var(--ink)} .fwd .fb{font-weight:700} .fwd .fts{font-size:11px;fill:var(--muted)}
+.fwd .fl{stroke:var(--muted);stroke-width:1.5;fill:none}
+.fwd .ring{stroke:var(--track);stroke-width:3;fill:none}
+.fwd .okc{fill:var(--ok-soft)} .fwd .noc{fill:var(--no-soft)}
+.fwd .okt{fill:var(--ok);font-size:12px;font-weight:700} .fwd .not{fill:var(--no);font-size:12px;font-weight:700}
+.fwd .lnm{stroke:var(--muted);stroke-width:2;fill:none;stroke-dasharray:5 4} .fwd .lnb{stroke:var(--brand-ink);stroke-width:2.5;fill:none}
+.fwd .dotm{fill:var(--track)}
+.fwd .z0{fill:var(--op-soft)} .fwd .z1{fill:var(--man-soft)} .fwd .z2{fill:var(--no-soft)}
+.fwtable{width:100%;min-width:34rem}
+.fwtable td,.fwtable th{vertical-align:top}
+.fwtable .linkbtn{text-align:left}
+@media (max-width:400px){nav button{padding:11px 5px;font-size:.8125rem}}
+nav button{white-space:nowrap}
+@media (max-width:360px){header{padding-left:12px;padding-right:12px} nav{gap:0} nav button{padding:11px 4px;font-size:.75rem}}
 footer{text-align:center;font-size:0.75rem;color:var(--muted);padding:20px}
 kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;padding:1px 5px}
 </style>
@@ -220,6 +250,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <button data-tab="kerangka" class="on">Kerangka</button>
     <button data-tab="latihan">Latihan</button>
     <button data-tab="audit">Cek Diri</button>
+    <button data-tab="framework">Framework</button>
     <button data-tab="rekap">Rekap</button>
   </nav>
 </div></header>
@@ -288,7 +319,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     </table>
   </div>
 
-  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><button class="btn primary" data-go="latihan">Mulai latihan →</button><button class="btn" data-go="audit">Cek masalahku sendiri</button></div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><button class="btn primary" data-go="latihan">Mulai latihan →</button><button class="btn" data-go="audit">Cek masalahku sendiri</button><button class="btn" data-go="framework">Lihat framework</button></div>
   <details class="small muted"><summary>Dasar teori</summary><p>Diolah dari Elliott Jaques (<i>Requisite Organization</i>), Igor Ansoff (<i>Corporate Strategy</i>), Herbert Simon, dan Andy Grove (<i>High Output Management</i>). Batas waktu dampak adalah patokan kasar, bukan hukum pasti.</p></details>
 </section>
 
@@ -321,6 +352,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
       <div class="trap"><b>Jebakan:</b> <span id="trap"></span></div>
       <div class="why"><b>Kenapa:</b> <span id="why"></span></div>
       <div class="small muted" id="repNote" style="margin-top:8px"></div>
+      <div id="fwHint"></div>
     </div>
 
     <div class="actions">
@@ -406,6 +438,19 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
   <p class="small muted noprint">Data ini hanya tersimpan di browser ini.</p>
 </section>
 
+<!-- FRAMEWORK -->
+<section id="framework">
+  <div class="card">
+    <h2>Mikirnya pakai apa?</h2>
+    <p class="muted" style="margin:0 0 12px">Sudah tahu levelnya? Pilih levelnya, lalu buka pertanyaan yang sedang kamu hadapi.</p>
+    <div class="seg sm" id="fwLvl" aria-label="Level"><button data-v="0">Technical</button><button data-v="1">Managerial</button><button data-v="2">Strategist</button></div>
+  </div>
+  <div id="fwList"></div>
+  <h3 style="margin:22px 0 10px">Masalah khusus</h3>
+  <div id="fwTopics"></div>
+  <details class="card" style="margin-top:16px"><summary><b>Lihat semua dalam satu tabel</b></summary><div class="scroll" id="fwTable"></div></details>
+</section>
+
 <!-- REKAP -->
 <section id="rekap">
   <div class="stats" id="stats"></div>
@@ -427,6 +472,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 
 <script>
 const CASES = /*__DATA__*/[];
+const FW = /*__FW__*/{};
 const L = ['Technical','Managerial','Strategist'];
 const LC = ['var(--op)','var(--man)','var(--str)'];
 const LCI = ['var(--op-ink)','var(--man-ink)','var(--str-ink)'];
@@ -542,6 +588,7 @@ function check(){
     ['h','b','r'].map(k=>pill(res[k], `${PN[k]}: ${OPT[k][cur[k]]}`)).join('');
   document.getElementById('trap').textContent=cur.trap;
   document.getElementById('why').textContent=cur.why;
+  { const fc=fwFor(cur.lvl, cur.rep?'sebab':'putuskan'); document.getElementById('fwHint').innerHTML = fc ? `<div class="small" style="margin-top:8px">Alat untuk menyelesaikannya: <button class="linkbtn" data-fw="${fc.id}">${esc(fc.name)}</button></div>` : ''; }
   document.getElementById('repNote').textContent = cur.rep ? 'Masalah ini muncul terus. Pikirkan juga: aturan apa yang bisa dibikin supaya tidak terulang?' : '';
   document.getElementById('reveal').classList.add('on');
   document.getElementById('check').style.display='none'; document.getElementById('next').style.display='';
@@ -772,7 +819,7 @@ function aRender(){
     return `<div class="item ${isDrop(it)?'Ld':'L'+a.lvl}"><div class="top"><div class="txt"><span class="dot num">${i+1}</span>${esc(it.text)}</div>
       <div class="ops noprint"><button class="btn ${it.pick?'on':''}" data-pick="${i}">${it.pick?'✓ Dipilih':'Pilih'}</button><button class="btn" data-edit="${i}">Ubah</button><button class="btn" data-del="${i}">Hapus</button></div></div>
       <div class="meta"><span class="chip">${fmtH(it.hours)} jam/minggu</span>${isDrop(it)?'':`<span class="pill" style="background:var(--chip);color:${LCI[a.lvl]}">${L[a.lvl]}</span>`}${a.verdict?`<span class="pill" style="background:${VC[a.verdict]}">${VL[a.verdict]}</span>`:''}${it.rep?`<span class="chip">muncul terus (${it.rep===1?'dari dalam':'dari pasar'})</span>`:''}</div>
-      ${a.verdict?`<ul class="adv">${a.adv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<div class="small muted">${trmTxt.replace(/^ · /,'')}</div></div>`;
+      ${a.verdict?`<ul class="adv">${a.adv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${fwLink(fwSuggest(a.lvl, a.verdict, it.rep, my))}<div class="small muted">${trmTxt.replace(/^ · /,'')}</div></div>`;
   }).join('');
   list.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{ const i=+b.dataset.del, gone=audit.items.splice(i,1)[0]; aSave(); if(aEdit!=null) aResetForm(); aRender(); flash('aListMsg','Masalah dihapus.',{label:'Urungkan',fn:()=>{ audit.items.splice(i,0,gone); aSave(); aRender(); }}); });
   list.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>{
@@ -853,6 +900,155 @@ document.getElementById('aPrint').onclick=()=>window.print();
 if(window.self!==window.top) document.getElementById('aPrint').style.display='none';
 document.getElementById('aReset').onclick=e=>confirm2(e.currentTarget,()=>{ audit={my:null,items:[]}; aSave(); aResetForm(); aRender(); },'Yakin hapus semua? Klik lagi');
 aSegs(); aLive(); aRender();
+
+// ===== framework per level (data FW ada di atas, dekat CASES) =====
+let fwN=0;
+function fwSvg(kind){
+  const u=++fwN;
+  const mk=`<defs><marker id="fa${u}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>`;
+  const A=(x1,y1,x2,y2)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" class="fl" marker-end="url(#fa${u})"/>`;
+  const P=d=>`<path d="${d}" class="fl" marker-end="url(#fa${u})"/>`;
+  const T=(x,y,t,cls='ft',an='middle')=>{ const ls=String(t).split('|'); return `<text x="${x}" y="${y-(ls.length-1)*7}" class="${cls}" text-anchor="${an}">${ls.map((l,i)=>`<tspan x="${x}" dy="${i?14:0}">${escH(l)}</tspan>`).join('')}</text>`; };
+  const B=(x,y,w,h,t,acc)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" class="${acc?'bxa':'bx'}"/>`+T(x+w/2,y+h/2+4,t,acc?'ft fb':'ft');
+  let g='';
+  switch(kind){
+    case 'whys': {
+      const lab=['Masalah','Kenapa?','Kenapa?','Kenapa?','Akar sebab'];
+      lab.forEach((t,i)=>{ const x=8+i*56, y=8+i*32; g+=B(x,y,80,24,t,i===4); if(i<4) g+=P(`M${x+20} ${y+24}V${y+44}H${x+54}`); });
+      break; }
+    case 'eisenhower': {
+      g+=T(130,18,'Mendesak','fts')+T(250,18,'Tidak mendesak','fts')+T(62,60,'Penting','fts','end')+T(62,120,'Tidak|penting','fts','end');
+      [['Kerjakan|sekarang',1],['Jadwalkan',0],['Minta tolong|orang lain',0],['Coret',0]].forEach(([t,a],i)=>{ g+=B(72+(i%2)*120,28+Math.floor(i/2)*62,114,56,t,a); });
+      break; }
+    case 'checklist': {
+      g+=`<rect x="70" y="8" width="180" height="154" rx="10" class="bx"/>`;
+      for(let i=0;i<5;i++){ const y=26+i*27, d=i<3; g+=`<rect x="88" y="${y}" width="16" height="16" rx="4" class="${d?'bxa':'bx'}"/>`+(d?T(96,y+13,'✓','ft fb'):'')+T(116,y+13,`Langkah ${i+1}`,'ft','start'); }
+      break; }
+    case 'pdca': {
+      const c=(a)=>[160+56*Math.cos(a*Math.PI/180), 85+56*Math.sin(a*Math.PI/180)];
+      g+=`<circle cx="160" cy="85" r="56" class="ring"/>`;
+      [[-62,-28],[28,62],[118,152],[208,242]].forEach(([a,b])=>{ const p=c(a),q=c(b); g+=P(`M${p[0].toFixed(1)} ${p[1].toFixed(1)}A56 56 0 0 1 ${q[0].toFixed(1)} ${q[1].toFixed(1)}`); });
+      g+=B(122,17,76,26,'Rencana',1)+B(182,72,76,26,'Coba')+B(122,127,76,26,'Cek')+B(62,72,76,26,'Lanjut');
+      break; }
+    case 'aar': {
+      ['1. Harusnya|terjadi apa?','2. Nyatanya|terjadi apa?','3. Kenapa|beda?','4. Lain kali|ubah apa?'].forEach((t,i)=>{ g+=B(22+(i%2)*144,10+Math.floor(i/2)*80,132,68,t,i===3); });
+      break; }
+    case 'fishbone': {
+      g+=`<line x1="16" y1="85" x2="236" y2="85" class="fl"/>`+B(238,63,78,44,'Masalah',1);
+      [['Orang',50],['Cara kerja',120],['Alat',190]].forEach(([t,x])=>{ g+=`<line x1="${x}" y1="28" x2="${x+30}" y2="85" class="fl"/>`+T(x,20,t,'fts'); });
+      [['Bahan',50],['Ukuran',120],['Lingkungan',190]].forEach(([t,x])=>{ g+=`<line x1="${x}" y1="142" x2="${x+30}" y2="85" class="fl"/>`+T(x,158,t,'fts'); });
+      break; }
+    case 'rocks': {
+      g+=`<rect x="100" y="14" width="120" height="146" rx="16" class="bx"/>`;
+      [[116,40],[140,34],[196,42],[204,66],[122,70],[178,30]].forEach(([x,y])=>g+=`<circle cx="${x}" cy="${y}" r="6" class="dotm"/>`);
+      [[134,128,'1'],[186,128,'2'],[160,86,'3']].forEach(([x,y,t])=>g+=`<circle cx="${x}" cy="${y}" r="24" class="bxa"/>`+T(x,y+5,t,'ft fb'));
+      g+=T(92,80,'3–7|prioritas','fts','end')+T(230,84,'90 hari','fts','start')+T(230,38,'kerja rutin','fts','start');
+      break; }
+    case 'raci': {
+      ['Ani','Budi','Citra'].forEach((t,i)=>g+=T(160+i*56,22,t,'fts'));
+      const rows=[['Tugas 1','RAI'],['Tugas 2','ARC'],['Tugas 3','CIA']];
+      rows.forEach(([t,s],r)=>{ const y=38+r*42; g+=T(20,y+20,t,'ft','start'); [...s].forEach((ch,i)=>{ g+=B(138+i*56,y,44,30,ch,ch==='A'); }); });
+      break; }
+    case 'ids': {
+      [['Kenali',0],['Diskusikan',0],['Selesaikan',1]].forEach(([t,a],i)=>{ g+=B(8+i*108,52,92,36,t,a); if(i<2) g+=A(102+i*108,70,114+i*108,70); });
+      g+=T(54,112,'sebab asli','fts')+T(162,112,'satu per satu','fts')+T(270,112,'siapa, apa,|kapan','fts');
+      break; }
+    case 'scorecard': {
+      g+=T(16,22,'Angka','fts','start')+T(140,22,'Target','fts');['M1','M2','M3','M4'].forEach((t,i)=>g+=T(190+i*36,22,t,'fts'));
+      const rows=[['Pesanan','120','✓✓✗✓'],['Kunjungan','40','✓✗✗✓'],['Selisih kas','0','✓✓✓✗'],['Komplain','≤ 5','✓✓✓✓']];
+      rows.forEach(([n,tg,m],r)=>{ const y=34+r*32; g+=T(16,y+18,n,'ft','start')+T(140,y+18,tg,'ft'); [...m].forEach((ch,i)=>{ const ok=ch==='✓'; g+=`<rect x="${176+i*36}" y="${y+2}" width="28" height="24" rx="6" class="${ok?'okc':'noc'}"/>`+T(190+i*36,y+19,ch,ok?'okt':'not'); }); });
+      break; }
+    case 'kernel': {
+      [['Diagnosis',0],['Arah',0],['Aksi',1]].forEach(([t,a],i)=>{ g+=B(8+i*108,46,92,40,t,a); if(i<2) g+=A(102+i*108,66,114+i*108,66); });
+      g+=T(54,112,'tantangan|paling kritis','fts')+T(162,112,'satu|pendekatan','fts')+T(270,112,'3–5 langkah|saling menguatkan','fts');
+      break; }
+    case 'canvas': {
+      g+=`<line x1="34" y1="138" x2="312" y2="138" class="fl"/><line x1="34" y1="20" x2="34" y2="138" class="fl"/>`+T(40,30,'tinggi','fts','start')+T(40,132,'rendah','fts','start');
+      const xs=[62,122,182,242,302], lab=['Harga','Menu','Dekor','Cepat','Nugas'];
+      lab.forEach((t,i)=>g+=T(xs[i],156,t,'fts'));
+      const line=(ys,c)=>`<polyline points="${xs.map((x,i)=>x+','+ys[i]).join(' ')}" class="${c}"/>`+xs.map((x,i)=>`<circle cx="${x}" cy="${ys[i]}" r="3.5" class="${c==='lnb'?'bxa':'dotm'}"/>`).join('');
+      g+=line([60,52,58,104,116],'lnm')+line([96,112,118,40,34],'lnb');
+      g+=`<line x1="96" y1="12" x2="114" y2="12" class="lnm"/>`+T(118,16,'pesaing','fts','start')+`<line x1="170" y1="12" x2="188" y2="12" class="lnb"/>`+T(192,16,'kamu','fts','start');
+      break; }
+    case 'chart': {
+      g+=B(110,6,100,30,'Direktur',1)+`<path d="M160 36V52M55 52H265M55 52V64M160 52V64M265 52V64" class="fl"/>`;
+      g+=B(10,64,90,30,'Jualan')+B(115,64,90,30,'Operasional')+B(220,64,90,30,'Keuangan');
+      g+=`<path d="M160 94V108M122 108H198M122 108V120M198 108V120" class="fl"/>`+B(88,120,68,28,'Area 1')+B(164,120,68,28,'Area 2');
+      break; }
+    case 'doors': {
+      g+=T(80,18,'Dua arah','ft fb')+`<rect x="45" y="26" width="70" height="112" rx="6" class="bx"/><circle cx="104" cy="84" r="3.5" class="dotm"/>`+A(58,74,96,74)+A(96,92,58,92)+T(80,158,'putuskan cepat','fts');
+      g+=T(240,18,'Satu arah','ft fb')+`<rect x="205" y="26" width="70" height="112" rx="6" class="bxa"/><circle cx="264" cy="84" r="3.5" class="dotm"/>`+A(218,84,258,84)+T(240,158,'pre-mortem dulu','fts');
+      break; }
+    case 'jtbd': {
+      g+=`<line x1="160" y1="10" x2="160" y2="160" class="lnm"/>`+T(160,8,'pindah?','fts');
+      g+=T(85,36,'Kesal dengan cara lama','fts')+A(20,46,150,46)+T(85,72,'Tertarik yang baru','fts')+A(20,82,150,82);
+      g+=T(235,108,'Takut berubah','fts')+A(300,118,170,118)+T(235,144,'Kebiasaan','fts')+A(300,154,170,154);
+      break; }
+    case 'amp': {
+      g+=`<path d="M160 52L92 124M160 52L228 124M120 136H200" class="fl"/>`;
+      [[160,36,'Tujuan'],[78,136,'Otonomi'],[242,136,'Penguasaan']].forEach(([x,y,t])=>g+=`<circle cx="${x}" cy="${y}" r="30" class="bx"/>`+T(x,y+4,t,'ft'));
+      g+=T(160,104,'semangat','ft fb');
+      break; }
+    case 'nego': {
+      g+=B(10,14,206,46,'Sepertinya kenaikan ini|memberatkan Anda.',0)+`<path d="M40 60L34 76L58 60" class="bx"/>`;
+      g+=B(104,96,206,46,'Bagaimana kita bisa|sama-sama tidak rugi?',1)+`<path d="M280 142L288 158L262 142" class="bxa"/>`;
+      break; }
+    case 'price': {
+      g+=`<rect x="20" y="56" width="110" height="34" class="z0"/><rect x="130" y="56" width="90" height="34" class="z1"/><rect x="220" y="56" width="80" height="34" class="z2"/>`;
+      g+=T(75,77,'Wajar','ft')+T(175,77,'Mahal','ft')+T(260,77,'Terlalu mahal','ft');
+      g+=`<path d="M150 98L143 110H157Z" class="bxa"/>`+T(150,128,'harga paket|untuk kelompok ini','fts')+T(20,42,'kata pelanggan:','fts','start');
+      break; }
+    case 'position': {
+      g+=B(24,22,116,40,'1. Alternatif')+A(140,42,176,42)+B(180,22,116,40,'2. Keunggulan')+P('M238 62V102')+B(180,106,116,40,'3. Manfaat')+A(180,126,144,126)+B(24,106,116,40,'4. Pelanggan|terbaik',1);
+      break; }
+  }
+  return `<svg class="fwd" viewBox="0 0 320 170" aria-hidden="true">${mk}${g}</svg>`;
+}
+function fwFor(lvl,key){ return FW.cards.find(c=>c.lvl===lvl&&c.q===key); }
+function fwBody(c){
+  return `<div class="fwbody">${fwSvg(c.diagram)}
+    <p><b>Pakai kalau:</b> ${esc(c.when)}</p>
+    <p style="margin-bottom:0"><b>Langkahnya:</b></p><ol>${c.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>
+    <div class="trap"><b>Contoh:</b> ${esc(c.example)} <button class="linkbtn" data-case="${c.case}">Lihat kasus #${c.case} →</button></div>
+    <p class="small"><b>Jebakan:</b> ${esc(c.trap)}</p></div>`;
+}
+let fwLvl=null; try{ const v=localStorage.getItem('plm-fw-lvl'); if(v!==null) fwLvl=+v; }catch(e){}
+if(![0,1,2].includes(fwLvl)) fwLvl = [0,1,2].includes(audit.my) ? audit.my : 1;
+function fwRender(){
+  document.querySelectorAll('#fwLvl button').forEach(b=>{ const on=+b.dataset.v===fwLvl; b.classList.toggle('sel', on); b.classList.toggle('vb', on); });
+  document.getElementById('fwList').innerHTML = FW.questions.map(q=>{ const c=fwFor(fwLvl,q.key); return `<details class="fwcard" id="fw-${c.id}"><summary><div><div class="fq">${esc(q.label)}</div><div class="fn">${esc(c.name)}</div><div class="fg">${esc(c.tag)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(c)}</details>`; }).join('');
+}
+document.getElementById('fwTopics').innerHTML = FW.topics.map(t=>`<details class="fwcard" id="fw-${t.id}"><summary><div><div class="fq">${t.lvls.map(l=>L[l]).join(' / ')}</div><div class="fn">${esc(t.name)}</div><div class="fg">Alat: ${esc(t.tool)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(t)}</details>`).join('');
+document.getElementById('fwTable').innerHTML = `<table class="fwtable"><tr><th></th>${L.map(l=>`<th>${l}</th>`).join('')}</tr>${FW.questions.map(q=>`<tr><td><b>${esc(q.label)}</b></td>${[0,1,2].map(l=>{ const c=fwFor(l,q.key); return `<td><button class="linkbtn" data-fw="${c.id}">${esc(c.name)}</button></td>`; }).join('')}</tr>`).join('')}</table>`;
+document.querySelectorAll('#fwLvl button').forEach(b=>b.onclick=()=>{ fwLvl=+b.dataset.v; try{ localStorage.setItem('plm-fw-lvl', fwLvl); }catch(e){} fwRender(); });
+fwRender();
+function openFw(id){
+  const c=FW.cards.find(x=>x.id===id);
+  if(c && c.lvl!==fwLvl){ fwLvl=c.lvl; fwRender(); }
+  show('framework');
+  const d=document.getElementById('fw-'+id); if(!d) return;
+  d.open=true;
+  d.scrollIntoView({block:'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+  d.querySelector('summary').focus({preventScroll:true});
+}
+function openCase(id){
+  const c=CASES[id-1]; if(!c) return;
+  show('latihan');
+  if(cur && cur.id!==id) queue.push(cur);
+  queue=[c, ...queue.filter(x=>x.id!==id)];
+  nextCase();
+}
+document.addEventListener('click',e=>{
+  const fc=e.target.closest('[data-case]'); if(fc){ openCase(+fc.dataset.case); return; }
+  const fo=e.target.closest('[data-fw]'); if(fo){ openFw(fo.dataset.fw); }
+});
+// saran alat untuk sebuah masalah: diselesaikan sendiri -> alat di level masalahnya; didelegasikan -> alat bagi peran di levelmu
+function fwSuggest(lvl, verdict, rep, my){
+  if(verdict==='Pegang') { const c=fwFor(lvl, rep?'sebab':'putuskan'); return c&&{label:'Coba pakai', c}; }
+  if(verdict==='Delegasikan' && my!=null) { const c=fwFor(my,'peran'); return c&&{label:'Untuk mendelegasikan', c}; }
+  return null;
+}
+function fwLink(s){ return s?`<div class="small" style="margin-top:6px">${s.label}: <button class="linkbtn" data-fw="${s.c.id}">${esc(s.c.name)}</button></div>`:''; }
 
 buildQueue();
 </script>

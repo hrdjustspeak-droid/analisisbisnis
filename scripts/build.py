@@ -1,4 +1,4 @@
-"""Gabungkan data/cases.json ke src/template.html -> dist/index.html.
+"""Gabungkan data/cases.json dan data/frameworks.json ke src/template.html -> dist/index.html.
 Level dan tindakan dihitung ulang dari skor, jadi cukup edit h/b/r/al di cases.json."""
 import json, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
@@ -8,7 +8,11 @@ for i, c in enumerate(cases, 1):
     c['lvl'] = max(c['h'], c['b'], c['r'])
     c['verdict'] = 'Pegang' if c['lvl'] == c['al'] else ('Delegasikan' if c['lvl'] < c['al'] else 'Eskalasikan')
 (root/'data/cases.json').write_text(json.dumps(cases, ensure_ascii=False, indent=1), encoding='utf-8')
-html = (root/'src/template.html').read_text(encoding='utf-8').replace('/*__DATA__*/[]', json.dumps(cases, ensure_ascii=False))
+fw = json.loads((root/'data/frameworks.json').read_text(encoding='utf-8'))
+ids = {c['id'] for c in cases}
+for c in fw['cards'] + fw['topics']:
+    assert c['case'] in ids, f"framework {c['id']}: kasus #{c['case']} tidak ada"
+html = (root/'src/template.html').read_text(encoding='utf-8').replace('/*__DATA__*/[]', json.dumps(cases, ensure_ascii=False)).replace('/*__FW__*/{}', json.dumps(fw, ensure_ascii=False))
 (root/'dist').mkdir(exist_ok=True)
 (root/'dist/index.html').write_text(html, encoding='utf-8')
 print(f'{len(cases)} kasus -> dist/index.html')
