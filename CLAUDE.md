@@ -18,7 +18,6 @@ Lihat `.claude/skills/problem-level-mapping/SKILL.md`. Ringkasnya: tiga paramete
 - `src/template.html`: halaman (tab Kerangka, Latihan, Audit Diri, Rekap). Data disisipkan di placeholder `/*__DATA__*/[]`.
 - `scripts/build.py`: hitung ulang id/lvl/verdict, lalu tulis `dist/index.html`.
 - `dist/index.html`: hasil build, satu file mandiri, siap deploy.
-
 - `REVIEW.md`: catatan tinjauan kunci jawaban dan daftar kasus yang masih zona abu-abu.
 
 Jalankan `python3 scripts/build.py` setiap kali data atau template berubah. Kasus baru ditambahkan di akhir daftar supaya ID lama (dan riwayat latihan peserta) tidak bergeser.
