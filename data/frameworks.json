@@ -804,6 +804,250 @@
    "trap": "Memutuskan hanya dari harga per unit. Biaya mengawasi vendor, risiko ketergantungan, dan mutu sering lebih mahal dari selisih harganya.",
    "fit": "Keputusan ini mengikat usaha bertahun-tahun, menyangkut mitra kunci, dan mahal untuk dibalikin. Memilih vendor untuk barang rutin yang kecil cukup urusan manajer.",
    "diagram": "grid2:Kamu lebih mampu;Vendor lebih mampu;Inti;Bukan inti;*Buat sendiri;Bangun|kemampuan;Bandingkan|biaya;Vendor +|kontrak"
+  },
+  {
+   "id": "ownership",
+   "lvls": [
+    0
+   ],
+   "name": "Menyalahkan anak buah atau keadaan",
+   "tool": "Extreme Ownership",
+   "when": "Target timmu meleset, dan penjelasanmu ke atasan selalu soal anak buah, sistem, atau keadaan.",
+   "steps": [
+    "Mulai dengan bertanya ke diri sendiri: apa yang bisa saya lakukan secara berbeda?",
+    "Cek perintahmu: apakah anak buah benar-benar paham apa yang diminta, dan kenapa?",
+    "Cek bekal mereka: apakah alat, waktu, dan pelatihannya sudah cukup?",
+    "Akui bagianmu ke tim dan ke atasan, lalu sampaikan rencana perbaikannya.",
+    "Kalau setelah semua itu masih ada orang yang tidak jalan, barulah bicarakan orangnya dengan cara SBI."
+   ],
+   "case": 278,
+   "example": "Target penjualan tim meleset tiga minggu dan supervisornya bilang anak buahnya malas. Sebelum menyalahkan, supervisor mengecek apakah targetnya jelas dan bekal timnya cukup, lalu memperbaiki bagiannya sendiri dulu.",
+   "trap": "Menanggung semua kesalahan sampai tidak pernah menegur. Ownership berarti memperbaiki, termasuk menegur kalau memang perlu.",
+   "diagram": "chain:Akui;Cek perintah|dan bekal;*Perbaiki",
+   "fit": "Sikap ini dimulai dari diri sendiri dan tim kecil yang langsung kamu pimpin, jadi bisa dipraktikkan hari ini juga. Di level Managerial, cek dirimu lebih lengkap dengan checklist Great Boss.",
+   "cat": "sdm"
+  },
+  {
+   "id": "grow",
+   "lvls": [
+    0
+   ],
+   "name": "Anak buah terus bertanya untuk hal kecil",
+   "tool": "Coaching GROW",
+   "when": "Orang di timmu selalu datang meminta jawaban, padahal sebenarnya ia bisa memikirkannya sendiri.",
+   "steps": [
+    "Goal: tanyakan apa yang ingin ia capai dari masalah ini.",
+    "Reality: tanyakan apa yang sudah terjadi dan apa yang sudah ia coba.",
+    "Options: tanyakan pilihan apa saja yang ada. Tahan dirimu untuk tidak langsung memberi jawaban.",
+    "Will: tanyakan pilihan mana yang akan ia jalankan, dan kapan.",
+    "Lain kali, minta ia datang membawa usulan, bukan hanya pertanyaan."
+   ],
+   "case": 274,
+   "example": "Staf CS baru selalu bertanya ke seniornya, termasuk untuk keluhan yang jawabannya ada di panduan. Seniornya balik bertanya dengan empat pertanyaan GROW, sampai staf baru itu menemukan jawabannya sendiri.",
+   "trap": "Bertanya seolah-olah sedang coaching, padahal jawabannya sudah kamu siapkan. Orang cepat merasakannya.",
+   "diagram": "chain:Goal;Reality;Options;*Will",
+   "fit": "Membimbing satu orang dalam pekerjaan hariannya bisa dilakukan langsung oleh atasan atau senior, tanpa rapat. Untuk melatih tugas baru dari nol, pakai Lihat–Coba–Ajarkan.",
+   "cat": "sdm"
+  },
+  {
+   "id": "huddle",
+   "lvls": [
+    0
+   ],
+   "name": "Tim sering salah paham soal pekerjaan hari ini",
+   "tool": "Daily huddle 15 menit",
+   "when": "Informasi penting tidak sampai ke semua orang, pekerjaan terlewat saat pergantian shift, atau masalah baru ketahuan siang hari.",
+   "steps": [
+    "Kumpul sambil berdiri di awal shift, paling lama 15 menit, di jam dan tempat yang sama setiap hari.",
+    "Setiap orang menjawab tiga hal: apa yang kemarin selesai, apa rencana hari ini, dan apa yang menghambat.",
+    "Lihat bersama satu angka harian, misalnya jumlah pesanan, komplain, atau target produksi.",
+    "Hambatan tidak dibahas panjang di situ. Catat dulu, lalu selesaikan setelahnya bersama orang yang terkait.",
+    "Tutup dengan satu pengingat atau satu pujian."
+   ],
+   "case": 276,
+   "example": "Shift pagi dan shift siang di dapur katering sering salah paham soal pesanan yang belum selesai. Kepala dapur mengadakan huddle singkat di setiap pergantian shift, dan pesanan yang terlewat berhenti terjadi.",
+   "trap": "Huddle berubah menjadi rapat panjang atau ceramah atasan. Kalau lebih dari 15 menit, orang mulai menghindarinya.",
+   "diagram": "chain:Kemarin;Hari ini;*Hambatan",
+   "fit": "Menyamakan informasi harian satu tim cukup dilakukan di tempat kerja, tanpa rapat formal. Kalau yang perlu disamakan adalah beberapa bagian setiap minggu, pakai Scorecard dan IDS (Managerial).",
+   "cat": "sdm"
+  },
+  {
+   "id": "greatboss",
+   "lvls": [
+    1,
+    2
+   ],
+   "name": "Tim baru jalan kalau ditunggui atasan",
+   "tool": "Checklist Great Boss (LMA): 5 praktik leadership + 5 praktik manajemen",
+   "when": "Kamu sudah mendelegasikan, tapi pekerjaan tetap lambat, hasilnya tidak sesuai harapan, atau timmu selalu menunggu kamu.",
+   "steps": [
+    "Untuk setiap anak buah langsung, nilai dirimu dengan jujur: apakah kesepuluh praktik di diagram sudah kamu jalankan?",
+    "Leadership, untuk memberi arah: arah yang bisa diulang anak buah dengan kata-katanya sendiri; bekal berupa orang, alat, pelatihan, dan waktumu; melepas pekerjaannya dan memercayai orangnya; memutuskan demi tujuan perusahaan, bukan demi kenyamananmu; dan waktu rutin untuk berpikir, jauh dari kerja harian.",
+    "Management, untuk menjaga harapan: setiap orang tahu peran, prioritas, dan angka yang ia pegang; komunikasi dua arah; rapat rutin dengan ritme yang tetap; obrolan empat mata setiap 90 hari; serta pujian dan teguran yang diberikan secepatnya.",
+    "Pilih 1–2 praktik yang paling lemah, lalu perbaiki dalam 90 hari ke depan.",
+    "Kalau kesepuluh praktik sudah kamu jalankan tapi orangnya tetap tidak jalan, masalahnya mungkin ada di orang dan kursinya. Cek dengan kartu GWC."
+   ],
+   "case": 266,
+   "example": "Kepala cabang sudah membagi tugas ke 4 supervisor, tapi target selalu meleset saat ia cuti. Dari checklist, ia melihat dua praktik yang lemah: harapan untuk tiap supervisor belum jelas, dan belum ada rapat rutin. Dua hal itu ia perbaiki dulu.",
+   "trap": "Menuntut tanggung jawab sebelum memberi arah dan alat. Akuntabilitas muncul kalau leadership dan manajemen sudah dijalankan, bukan karena diperintah.",
+   "diagram": "lma",
+   "fit": "Checklist ini untuk orang yang memimpin anak buah langsung, dan hasilnya terasa dalam hitungan bulan, jadi pas di level Managerial. Di level Strategist, pimpinan puncak memakai checklist yang sama untuk tim intinya.",
+   "cat": "sdm"
+  },
+  {
+   "id": "situational",
+   "lvls": [
+    1
+   ],
+   "name": "Gaya memimpin sama untuk semua orang",
+   "tool": "Situational Leadership",
+   "when": "Ada anak buah yang merasa terlalu diawasi, dan ada juga yang merasa dibiarkan.",
+   "steps": [
+    "Nilai kesiapan orang itu untuk satu tugas tertentu, bukan untuk semua tugas: seberapa mampu, dan seberapa mau.",
+    "Belum mampu tapi semangat: arahkan. Beri instruksi yang jelas, contohkan, dan cek sering.",
+    "Mulai mampu tapi semangatnya turun: latih. Tetap beri arahan, sambil menambah penjelasan dan dukungan.",
+    "Mampu tapi masih ragu: dukung. Ajak ia memutuskan, dengarkan pendapatnya, dan beri semangat.",
+    "Mampu dan mau: delegasikan. Sepakati hasil yang diharapkan, lalu biarkan ia memilih caranya."
+   ],
+   "case": 268,
+   "example": "Kepala produksi mengecek detail laporan semua supervisor setiap hari. Supervisor senior merasa tidak dipercaya, sementara supervisor baru masih sering salah. Ia lalu melepas supervisor senior dan tetap mengarahkan supervisor baru.",
+   "trap": "Menilai orang sekali untuk semua tugas. Orang yang sudah bisa dilepas di satu tugas mungkin masih perlu diarahkan di tugas baru.",
+   "diagram": "chain:Arahkan;Latih;Dukung;*Delegasikan",
+   "fit": "Mengatur gaya memimpin untuk beberapa orang selama berbulan-bulan adalah kerja manajer. Tabel kesiapan penerima delegasi di tab Kerangka adalah versi singkatnya.",
+   "cat": "sdm"
+  },
+  {
+   "id": "hardtalk",
+   "lvls": [
+    1
+   ],
+   "name": "Percakapan sulit yang terus ditunda",
+   "tool": "Crucial Conversations (STATE)",
+   "when": "Ada masalah dengan rekan, atasan, atau kepala bagian lain yang semua orang tahu, tapi tidak ada yang berani membicarakannya.",
+   "steps": [
+    "Mulai dari tujuanmu: apa yang kamu inginkan untuk dirimu, untuk dia, dan untuk hubungan kalian?",
+    "Share your facts: sebutkan fakta yang bisa dilihat, bukan kesimpulanmu.",
+    "Tell your story: sampaikan kesimpulanmu sebagai dugaan, misalnya \"Saya jadi berpikir bahwa…\".",
+    "Ask for others' paths: tanyakan bagaimana ia melihat masalah ini, lalu dengarkan sampai selesai.",
+    "Talk tentatively dan Encourage testing: bicara tanpa memaksa, persilakan ia membantah, lalu sepakati siapa melakukan apa dan kapan."
+   ],
+   "case": 280,
+   "example": "Kepala gudang dan kepala sales sudah berbulan-bulan saling kesal soal pesanan mendadak. Kepala gudang mengajak bicara langsung, menyebut faktanya, menyampaikan dugaannya, lalu mendengarkan. Hasilnya, mereka menyepakati batas waktu untuk pesanan mendadak.",
+   "trap": "Diam karena takut ribut, lalu meledak setelah kesalnya menumpuk.",
+   "diagram": "chain:Fakta;Dugaan;Tanya;*Sepakati",
+   "fit": "Di level Managerial, gesekan biasanya terjadi antarbagian atau antarorang yang setara, jadi tidak bisa diselesaikan dengan perintah. Untuk menegur satu anak buah, kartu SBI (Technical) sudah cukup.",
+   "cat": "sdm"
+  },
+  {
+   "id": "safety",
+   "lvls": [
+    1
+   ],
+   "name": "Masalah baru ketahuan setelah membesar",
+   "tool": "Psychological safety",
+   "when": "Kesalahan sering disembunyikan, rapat sepi tanpa masukan, dan kabar buruk baru sampai ke atas saat sudah terlambat.",
+   "steps": [
+    "Jelaskan bahwa pekerjaan ini penuh ketidakpastian, jadi masalah pasti muncul. Yang dicari adalah laporan yang cepat, bukan orang yang tidak pernah salah.",
+    "Akui kesalahanmu sendiri di depan tim lebih dulu.",
+    "Ajukan pertanyaan terbuka, misalnya \"Apa yang belum kita lihat?\" atau \"Apa yang membuatmu khawatir?\"",
+    "Tanggapi kabar buruk dengan ucapan terima kasih, lalu fokus pada perbaikan. Satu reaksi marah bisa membuat tim diam selama berbulan-bulan.",
+    "Bedakan kesalahan yang jujur dari pelanggaran aturan. Yang pertama dibahas untuk belajar, sedangkan yang kedua tetap ditegur."
+   ],
+   "case": 270,
+   "example": "Di sebuah pabrik, kerusakan mesin selalu baru dilaporkan setelah produksi berhenti, sejak ada operator yang dimarahi karena jujur. Plant manager mulai berterima kasih atas setiap laporan dini, dan laporan pun datang lebih cepat.",
+   "trap": "Mengira rasa aman berarti semuanya boleh. Standarnya tetap tinggi; yang dihilangkan hanyalah rasa takut untuk melapor.",
+   "diagram": "chain:Atasan|mengaku salah;Tim berani|melapor;*Masalah|ketahuan dini",
+   "fit": "Rasa aman di tim terbentuk dari kebiasaan atasan selama berbulan-bulan dan menyangkut beberapa bagian, jadi ini kerja manajer. Kalau masalahnya ada di budaya seluruh perusahaan, pakai kartu Kultur (Strategist).",
+   "cat": "sdm"
+  },
+  {
+   "id": "leadpipe",
+   "lvls": [
+    1,
+    2
+   ],
+   "name": "Naik jabatan, tapi masih bekerja seperti di level lama",
+   "tool": "Leadership Pipeline",
+   "when": "Orang terbaikmu dipromosikan, tapi ia masih mengerjakan pekerjaan lamanya, timnya tidak berkembang, atau ia kewalahan.",
+   "steps": [
+    "Tulis level kepemimpinan di usahamu, misalnya memimpin diri sendiri, memimpin orang, memimpin manajer, dan memimpin usaha.",
+    "Untuk setiap kenaikan level, tulis tiga hal yang berubah: keterampilan yang dibutuhkan, cara membagi waktu, dan pekerjaan apa yang dianggap penting.",
+    "Sebelum dan sesudah promosi, bahas tiga hal itu dengan orangnya. Sebutkan juga pekerjaan apa yang harus ia lepaskan.",
+    "Dampingi ia selama 3–6 bulan pertama: cek waktunya habis untuk apa, dan pekerjaan lama apa yang masih ia pegang.",
+    "Siapkan calon untuk setiap level sebelum dibutuhkan, supaya promosi tidak terburu-buru."
+   ],
+   "case": 158,
+   "example": "Perusahaan dengan 300 karyawan mau tumbuh tiga kali lipat, tapi HR hanya merencanakan pelatihan kepemimpinan sehari. Pimpinan mengganti rencananya dengan jalur pemimpin: setiap level punya bekal yang jelas, dan calon pemimpin disiapkan sebelum cabang baru dibuka.",
+   "trap": "Mempromosikan orang karena ia paling jago di pekerjaan lamanya, lalu membiarkannya belajar sendiri.",
+   "diagram": "chain:Memimpin diri;Memimpin orang;Memimpin manajer;*Memimpin usaha",
+   "fit": "Merancang jalur pemimpin untuk seluruh usaha menentukan apakah usaha bisa tumbuh selama bertahun-tahun, jadi ini urusan pimpinan. Manajer memakainya untuk menyiapkan anak buah yang akan naik level.",
+   "cat": "sdm"
+  },
+  {
+   "id": "kotter",
+   "lvls": [
+    2
+   ],
+   "name": "Perubahan besar tidak diikuti orang",
+   "tool": "Kotter: 8 langkah memimpin perubahan",
+   "when": "Keputusan besarnya sudah diambil, misalnya sistem baru, struktur baru, atau konsep baru, tapi orang tetap bekerja dengan cara lama.",
+   "steps": [
+    "Bangun rasa perlu: tunjukkan dengan data kenapa cara lama tidak bisa dipertahankan. Lalu kumpulkan tim inti yang dihormati dari beberapa bagian.",
+    "Rumuskan gambaran perubahannya dalam satu atau dua kalimat yang mudah diulang, lalu sampaikan terus lewat banyak saluran.",
+    "Singkirkan penghalang, misalnya aturan, sistem, atau atasan yang masih memakai cara lama.",
+    "Cari kemenangan kecil dalam 3–6 bulan pertama, lalu umumkan dan beri penghargaan.",
+    "Jangan terburu-buru menyatakan selesai. Masukkan cara baru ke rekrutmen, penilaian, dan promosi sampai menjadi kebiasaan."
+   ],
+   "case": 272,
+   "example": "Enam bulan setelah sistem stok baru diwajibkan di 60 toko, sebagian besar kepala toko kembali ke buku catatan. Direksi berhenti mengulang pelatihan. Mereka menunjukkan angka kerugian dari cara lama, memamerkan toko yang berhasil, dan memasukkan pemakaian sistem ke penilaian kepala toko.",
+   "trap": "Mengumumkan perubahan sekali lewat email, lalu menganggap semua orang sudah ikut.",
+   "diagram": "chain:Rasa perlu;Gambaran;Singkirkan penghalang;Kemenangan kecil;*Jadi kebiasaan",
+   "fit": "Perubahan yang menyangkut seluruh perusahaan dan berlaku bertahun-tahun harus dipimpin dari atas. Untuk perubahan di satu bagian, cukup pakai Rocks 90 hari dan Process (Managerial).",
+   "cat": "sdm"
+  },
+  {
+   "id": "crisis",
+   "lvls": [
+    2
+   ],
+   "name": "Krisis yang disorot publik",
+   "tool": "Komunikasi krisis: akui, bertindak, kabari rutin",
+   "when": "Ada kejadian serius, misalnya pelanggan dirawat, kecelakaan kerja, kebocoran data, atau video viral, dan publik menunggu sikap perusahaan.",
+   "steps": [
+    "Dalam beberapa jam pertama, bentuk tim kecil: satu pengambil keputusan, satu juru bicara, serta perwakilan operasional dan legal.",
+    "Utamakan keselamatan orang, lalu kumpulkan fakta. Pisahkan yang sudah pasti dari yang masih dugaan.",
+    "Sampaikan pernyataan pertama dengan cepat: akui kejadiannya, tunjukkan kepedulian, sebutkan langkah yang sedang diambil, dan kapan kabar berikutnya.",
+    "Kabari karyawan sebelum atau bersamaan dengan publik, supaya mereka tidak tahu dari media sosial.",
+    "Beri kabar rutin sesuai janji sampai masalahnya selesai, lalu umumkan perbaikan supaya kejadian yang sama tidak terulang."
+   ],
+   "case": 94,
+   "example": "Dua puluh pelanggan dirawat karena keracunan makanan, dan media lokal memberitakannya. Hari itu juga direksi menyatakan bertanggung jawab, menutup outlet itu untuk diperiksa, menanggung biaya pengobatan, dan berjanji memberi kabar setiap hari.",
+   "trap": "Diam menunggu semua fakta lengkap, atau langsung membantah. Kalau perusahaan diam, orang lain yang akan mengisi ceritanya.",
+   "diagram": "chain:Tim kecil;Fakta;Pernyataan pertama;*Kabar rutin",
+   "fit": "Krisis yang disorot publik menyangkut nama baik, hukum, dan kepercayaan, dan kata-kata yang sudah diucapkan tidak bisa ditarik. Komplain dari satu pelanggan cukup ditangani di tempat dengan kartu Komplain (Technical).",
+   "cat": "sdm"
+  },
+  {
+   "id": "succession",
+   "lvls": [
+    2
+   ],
+   "name": "Belum ada penerus untuk posisi kunci",
+   "tool": "Succession planning",
+   "when": "Kalau satu orang kunci, termasuk owner, tiba-tiba tidak ada, usaha akan goyah.",
+   "steps": [
+    "Daftar posisi dan orang yang kalau hilang membuat usaha berhenti atau kehilangan pelanggan besar.",
+    "Untuk setiap posisi, tulis calon penerusnya dan seberapa siap ia: siap sekarang, siap 1–2 tahun lagi, atau belum ada.",
+    "Pindahkan hubungan penting dari nama pribadi ke nama perusahaan, misalnya kontrak, rekening, dan kontak dengan mitra.",
+    "Beri calon penerus tugas nyata secara bertahap, dan perkenalkan ia ke mitra dan pelanggan utama.",
+    "Tinjau rencananya setiap tahun, dan siapkan pengganti sementara untuk keadaan darurat."
+   ],
+   "case": 200,
+   "example": "Owner distributor berusia 65 tahun, dan semua hubungan dengan prinsipal atas nama pribadinya. Ia mulai memindahkan kontrak ke nama perusahaan, menunjuk calon penerus, dan mengajaknya ke setiap pertemuan dengan prinsipal.",
+   "trap": "Menunda karena merasa masih sehat dan semuanya masih berjalan. Penerus butuh bertahun-tahun untuk siap.",
+   "diagram": "chain:Posisi kunci;Calon penerus;Pindahkan hubungan;*Tugas bertahap",
+   "fit": "Siapa yang memimpin dan memegang hubungan penting menentukan nasib usaha selama bertahun-tahun. Untuk mengganti sementara satu orang yang cuti, cukup pakai kartu GWC atau RACI (Managerial).",
+   "cat": "sdm"
   }
  ],
  "levels": [
@@ -818,7 +1062,7 @@
   },
   {
    "key": "sdm",
-   "label": "SDM"
+   "label": "SDM dan leadership"
   },
   {
    "key": "keuangan",
