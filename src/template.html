@@ -244,6 +244,20 @@ footer{text-align:center;font-size:0.75rem;color:var(--muted);padding:20px}
 .hprog i{display:block;height:100%;background:var(--brand-ink);width:0;transition:width 220ms ease-out}
 @media (max-width:520px){header{padding:12px 16px 0}.logo{margin-bottom:8px}header h1{font-size:1.375rem}header p{margin:2px 0 12px;font-size:.875rem}}
 @media (prefers-reduced-motion:reduce){.hprog i{transition:none}}
+/* langkah demi langkah + filter terlipat (mengurangi beban kognitif) */
+.stepbar{display:flex;justify-content:space-between;align-items:center;margin:6px 0 4px;min-height:20px}
+.dots i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--track);margin-left:6px}
+.dots i.done{background:var(--brand-ink)} .dots i.now{box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--brand-ink)}
+.editchip{font:inherit;font-size:.8125rem;border:1px solid var(--ctl-line);background:var(--chip);color:var(--ink);border-radius:999px;padding:4px 12px;min-height:36px;cursor:pointer}
+@media (pointer:coarse){.editchip{min-height:44px}}
+.editchip[aria-pressed=true]{background:var(--brand-soft);border-color:var(--brand-ink);color:var(--brand-ink);font-weight:600}
+#fwCat{margin:4px 0 4px}
+.filters{flex:1 1 auto}
+.filters>summary{list-style:none;display:inline-flex;align-items:center;gap:6px}
+.filters>summary::-webkit-details-marker{display:none}
+.filters .fbody{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#aMyCard.compact #aMyLvl,#aMyCard.compact .hint{display:none}
+.mypos{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;padding:1px 5px}
 </style>
 </head>
@@ -332,17 +346,23 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 <!-- LATIHAN -->
 <section id="latihan">
   <div class="toolbar">
-    <select id="fInd" aria-label="Filter industri"><option value="">Semua industri</option></select>
-    <select id="fSize" aria-label="Filter ukuran usaha"><option value="">Semua ukuran</option><option>UMKM</option><option>Menengah</option><option>Korporasi</option></select>
-    <select id="fMode" aria-label="Filter status kasus"><option value="new">Belum pernah saya kerjakan</option><option value="all">Semua kasus</option><option value="wrong">Yang pernah saya jawab salah</option></select>
-    <button class="btn" id="shuffle">Acak ulang</button>
-    <span class="progress" id="prog"></span>
+    <details class="filters" id="fBox"><summary class="btn" id="fSum">Filter kasus</summary>
+      <div class="fbody">
+        <select id="fInd" aria-label="Filter industri"><option value="">Semua industri</option></select>
+        <select id="fSize" aria-label="Filter ukuran usaha"><option value="">Semua ukuran</option><option>UMKM</option><option>Menengah</option><option>Korporasi</option></select>
+        <select id="fMode" aria-label="Filter status kasus"><option value="new">Belum pernah saya kerjakan</option><option value="all">Semua kasus</option><option value="wrong">Yang pernah saya jawab salah</option></select>
+        <button class="btn" id="shuffle">Acak ulang</button>
+      </div>
+    </details>
   </div>
+  <p class="progress" id="prog" style="margin:0 0 6px"></p>
   <div class="hprog" aria-hidden="true"><i id="hprogFill"></i></div>
 
   <div class="card" id="caseCard">
     <div class="chips" id="chips"></div>
     <div class="scenario" id="scen"></div>
+    <div class="stepbar" id="stepBar"><span id="stepInfo" class="small muted"></span><span id="stepDots" class="dots" aria-hidden="true"></span></div>
+    <div class="chips" id="ansSum"></div>
 
     <div class="qrow"><div class="lab"><b>Kalau dibiarkan, dampaknya terasa sampai kapan?</b></div>
       <div class="seg stack-sm" data-k="h"><button data-v="0">Hari–minggu</button><button data-v="1">Beberapa bulan</button><button data-v="2">Bertahun-tahun</button></div></div>
@@ -380,8 +400,9 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <p class="muted" style="margin:0">Tulis 5–10 hal yang paling makan waktumu minggu ini, lalu nilai satu per satu.</p>
   </div>
 
-  <div class="card">
-    <div class="form-grid">
+  <div class="card" id="aMyCard">
+    <div class="mypos" id="aMyShow" style="display:none"><span>Posisimu: <b id="aMyName"></b></span><button class="btn" id="aMyEdit">Ubah</button></div>
+    <div class="form-grid" id="aMyPick">
       <div><b>Posisiku</b></div>
       <div class="seg sm" id="aMyLvl"><button data-v="0">Technical</button><button data-v="1">Managerial</button><button data-v="2">Strategist</button></div>
       <div></div>
@@ -453,9 +474,11 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div class="seg sm" id="fwLvl" aria-label="Level"><button data-v="0">Technical</button><button data-v="1">Managerial</button><button data-v="2">Strategist</button></div>
     <p class="callout" id="fwIntro" style="margin:12px 0 0" aria-live="polite"></p>
   </div>
+  <h3 style="margin:22px 0 8px">Lima pertanyaan umum</h3>
   <div id="fwList"></div>
   <h3 style="margin:26px 0 2px">Masalah khusus per kaki meja</h3>
   <p class="small muted" style="margin:0 0 6px">Dikelompokkan ke empat kaki meja usaha: Operasional, SDM, Keuangan, Marketing.</p>
+  <div class="chips" id="fwCat" role="group" aria-label="Kaki meja"></div>
   <div id="fwTopics"></div>
   <details class="card" style="margin-top:16px"><summary><b>Lihat semua dalam satu tabel</b></summary><div class="scroll" id="fwTable"></div></details>
 </section>
@@ -530,6 +553,8 @@ function buildQueue(){
     (mode==='all' || (mode==='new' && !hist[c.id]) || (mode==='wrong' && hist[c.id] && !hist[c.id].allOk))
   ));
   qTotal = queue.length;
+  const act=[ind!=='', size!=='', mode!=='new'].filter(Boolean).length;
+  document.getElementById('fSum').textContent = act ? `Filter kasus · ${act} aktif` : 'Filter kasus';
   nextCase();
 }
 ['fInd','fSize','fMode'].forEach(id=>document.getElementById(id).onchange=buildQueue);
@@ -564,6 +589,7 @@ function nextCase(){
     return;
   }
   card.querySelectorAll('.qrow,.actions').forEach(e=>e.style.display='');
+  editK=null; stepUpdate(false);
   document.getElementById('derived').style.display='';
   document.getElementById('chips').innerHTML =
     `<span class="chip">#${cur.id}</span><span class="chip">${cur.ind}</span><span class="chip">${cur.size}</span><span class="chip ask">Kamu di kasus ini sebagai: ${cur.asker} (posisi ${L[cur.al].toLowerCase()})</span>`;
@@ -578,13 +604,30 @@ document.querySelectorAll('#caseCard .seg').forEach(seg=>{
     seg.querySelectorAll('button').forEach(b=>b.classList.remove('sel'));
     btn.classList.add('sel'); if(seg.dataset.k==='v') btn.classList.add('vb');
     ans[seg.dataset.k] = seg.dataset.k==='v' ? btn.dataset.v : +btn.dataset.v;
+    editK=null;
     updateDerived();
+    if(seg.dataset.k!=='v'){ const go=()=>stepUpdate(true); matchMedia('(prefers-reduced-motion: reduce)').matches ? go() : setTimeout(go,160); } else stepUpdate(false);
   });
 });
+// satu pertanyaan per langkah; jawaban sebelumnya jadi chip yang bisa diubah
+const STEPS=['h','b','r','v'], STEP_LAB={h:'Lama dampak',b:'Yang kena',r:'Bisa dibalikin',v:'Tindakan'};
+let editK=null;
+function curStep(){ return editK || STEPS.find(k=>!(k in ans)) || 'v'; }
+function stepUpdate(focus){
+  if(!cur) return;
+  const card=document.getElementById('caseCard'), st=curStep(), idx=STEPS.indexOf(st);
+  card.querySelectorAll('.qrow').forEach(r=>{ const k=r.querySelector('.seg').dataset.k; r.style.display = (checked || k===st) ? '' : 'none'; });
+  document.getElementById('stepBar').style.display = checked ? 'none' : '';
+  document.getElementById('stepInfo').textContent = `Pertanyaan ${idx+1} dari 4`;
+  document.getElementById('stepDots').innerHTML = STEPS.map((k,i)=>`<i class="${k in ans?'done':''}${i===idx?' now':''}"></i>`).join('');
+  document.getElementById('ansSum').innerHTML = checked ? '' : STEPS.filter(k=>k in ans && k!==st).map(k=>`<button class="editchip" data-editk="${k}" aria-label="Ubah jawaban ${STEP_LAB[k]}">${STEP_LAB[k]}: ${esc(k==='v'?VL[ans[k]]:OPT[k][ans[k]])} ✎</button>`).join('');
+  if(focus && !checked){ const row=[...card.querySelectorAll('.qrow')].find(r=>r.style.display!=='none'); const b=row&&row.querySelector('.seg button'); if(b){ b.focus({preventScroll:true}); row.scrollIntoView({block:'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); } }
+}
+document.getElementById('ansSum').addEventListener('click',e=>{ const c=e.target.closest('[data-editk]'); if(!c) return; editK=c.dataset.editk; stepUpdate(true); });
 function updateDerived(){
   const have = ['h','b','r'].filter(k=>k in ans);
   const d=document.getElementById('derived');
-  if(have.length===3){ const m=Math.max(ans.h,ans.b,ans.r); d.innerHTML=`Menurutmu levelnya: <b style="color:${LCI[m]}">${L[m]}</b>`; }
+  if(have.length===3){ const m=Math.max(ans.h,ans.b,ans.r); d.innerHTML=`Menurutmu levelnya: <b style="color:${LCI[m]}">${L[m]}</b>${cur?` · posisi ${esc(cur.asker)}: <b>${L[cur.al]}</b>`:''}`; }
   else d.innerHTML='Jawab tiga pertanyaan dulu.';
   document.getElementById('check').disabled = !(have.length===3 && ans.v);
 }
@@ -619,6 +662,7 @@ function check(){
   document.getElementById('repNote').textContent = cur.rep ? 'Masalah ini muncul terus. Pikirkan juga: aturan apa yang bisa dibikin supaya tidak terulang?' : '';
   document.getElementById('reveal').classList.add('on');
   document.getElementById('check').style.display='none'; document.getElementById('next').style.display='';
+  stepUpdate(false);
 }
 document.getElementById('check').onclick=check;
 document.getElementById('next').onclick=nextCase;
@@ -629,7 +673,7 @@ document.addEventListener('keydown',e=>{
   if(e.target.tagName==='SELECT') return;
   if(e.key==='Enter'){ e.preventDefault(); checked ? nextCase() : (!document.getElementById('check').disabled && check()); return; }
   if(['1','2','3'].includes(e.key) && !checked){
-    const k=['h','b','r','v'].find(k=>!(k in ans)); if(!k) return;
+    const k=curStep(); if(!k) return;
     const seg=document.querySelector(`#caseCard .seg[data-k="${k}"]`);
     seg.querySelectorAll('button')[+e.key-1].click();
   }
@@ -793,16 +837,27 @@ function aSegs(){
     });
   });
   document.querySelectorAll('#aMyLvl button').forEach(b=>b.classList.toggle('sel', audit.my===+b.dataset.v));
+  const has=[0,1,2].includes(audit.my), pick=!has||aMyEditing;
+  document.getElementById('aMyPick').style.display = pick ? '' : 'none';
+  document.getElementById('aMyShow').style.display = pick ? 'none' : '';
+  if(has) document.getElementById('aMyName').textContent = L[audit.my];
+  document.getElementById('auditForm').style.display = has ? '' : 'none';
 }
+let aMyEditing=false;
+document.getElementById('aMyEdit').onclick=()=>{ aMyEditing=true; aSegs(); document.querySelector('#aMyLvl button').focus(); };
 document.querySelectorAll('#auditForm .seg').forEach(seg=>{
   seg.querySelectorAll('button').forEach(btn=>btn.onclick=()=>{ aForm[seg.dataset.a]=+btn.dataset.v; aSegs(); aLive(); });
 });
-document.querySelectorAll('#aMyLvl button').forEach(btn=>btn.onclick=()=>{ audit.my=+btn.dataset.v; aSave(); aSegs(); aLive(); aRender(); });
+document.querySelectorAll('#aMyLvl button').forEach(btn=>btn.onclick=()=>{ audit.my=+btn.dataset.v; aMyEditing=false; aSave(); aSegs(); aLive(); aRender(); });
 ['aText','aHours'].forEach(id=>document.getElementById(id).oninput=aLive);
 
 function aLive(){
   const drop=aForm.imp===0;
-  document.querySelectorAll('#auditForm .aParam').forEach(r=>r.style.display=drop?'none':'');
+  // tampilkan pertanyaan satu per satu: baris berikutnya muncul setelah baris sebelumnya dijawab
+  const seq=['imp','h','b','r','rep'];
+  document.querySelectorAll('#auditForm .qrow').forEach(r=>{ const sg=r.querySelector('.seg'); const k=sg&&sg.dataset.a; if(!seq.includes(k)) return;
+    const i=seq.indexOf(k), prevOk=seq.slice(0,i).every(x=>x in aForm);
+    r.style.display = (k!=='imp' && drop) ? 'none' : (prevOk ? '' : 'none'); });
   if(drop){ aForm.h=aForm.b=aForm.r=0; aForm.rep=0; aForm._auto=1; }
   else if(aForm._auto){ delete aForm.h; delete aForm.b; delete aForm.r; delete aForm.rep; delete aForm._auto; aSegs(); }
   const ok3=['h','b','r'].every(k=>k in aForm);
@@ -1124,23 +1179,29 @@ function fwBody(c){
 }
 let fwLvl=null; try{ const v=localStorage.getItem('plm-fw-lvl'); if(v!==null) fwLvl=+v; }catch(e){}
 if(![0,1,2].includes(fwLvl)) fwLvl = [0,1,2].includes(audit.my) ? audit.my : 1;
+let fwCatSel='';
 function fwRender(){
   document.querySelectorAll('#fwLvl button').forEach(b=>{ const on=+b.dataset.v===fwLvl; b.classList.toggle('sel', on); b.classList.toggle('vb', on); });
   document.getElementById('fwTopics').innerHTML = FW.categories.map(cat=>{
     const ts=FW.topics.filter(t=>t.cat===cat.key && t.lvls.includes(fwLvl));
     if(!ts.length && cat.key==='semua') return '';
-    return `<div class="fwgroup"><h4>${esc(cat.label)}</h4>${ts.length ? ts.map(t=>{ const other=t.lvls.filter(l=>l!==fwLvl).map(l=>L[l]); return `<details class="fwcard" id="fw-${t.id}"><summary><div><div class="fq">${other.length?`Juga di level ${other.join(', ')}`:'Masalah khusus'}</div><div class="fn">${esc(t.name)}</div><div class="fg">Alat: ${esc(t.tool)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(t)}</details>`; }).join('') : `<p class="fwempty">Belum ada kartu untuk ${esc(cat.label)} di level ${L[fwLvl]}.</p>`}</div>`;
+    if(fwCatSel && fwCatSel!==cat.key) return '';
+    return `<div class="fwgroup"><h4>${esc(cat.label)}</h4>${ts.length ? ts.map(t=>{ const other=t.lvls.filter(l=>l!==fwLvl).map(l=>L[l]); return `<details class="fwcard" id="fw-${t.id}"><summary><div>${other.length?`<div class="fq">Juga di level ${other.join(', ')}</div>`:''}<div class="fn">${esc(t.name)}</div><div class="fg">Alat: ${esc(t.tool)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(t)}</details>`; }).join('') : `<p class="fwempty">Belum ada kartu untuk ${esc(cat.label)} di level ${L[fwLvl]}.</p>`}</div>`;
   }).join('');
+  const cats=FW.categories.filter(c=>c.key!=='semua'||FW.topics.some(t=>t.cat==='semua'&&t.lvls.includes(fwLvl)));
+  document.getElementById('fwCat').innerHTML = [`<button class="editchip" data-cat="" aria-pressed="${!fwCatSel}">Semua</button>`].concat(cats.map(c=>{ const n=FW.topics.filter(t=>t.cat===c.key&&t.lvls.includes(fwLvl)).length; return `<button class="editchip" data-cat="${c.key}" aria-pressed="${fwCatSel===c.key}">${esc(c.key==='semua'?'Lintas':c.label)} · ${n}</button>`; })).join('');
   document.getElementById('fwIntro').innerHTML = `<b>${L[fwLvl]}:</b> ${esc(FW.levels[fwLvl])}`;
   document.getElementById('fwList').innerHTML = FW.questions.flatMap(q=>FW.cards.filter(c=>c.lvl===fwLvl&&c.q===q.key).map(c=>({q,c}))).map(({q,c})=>{ return `<details class="fwcard" id="fw-${c.id}"><summary><div><div class="fq">${esc(q.label)}${c.deleg?' · untuk delegasi':''}</div><div class="fn">${esc(c.name)}</div><div class="fg">${esc(c.tag)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(c)}</details>`; }).join('');
 }
 document.getElementById('fwTable').innerHTML = `<p class="small"><b>Lima pertanyaan umum</b></p><table class="fwtable"><tr><th></th>${L.map(l=>`<th>${l}</th>`).join('')}</tr>${FW.questions.map(q=>`<tr><td><b>${esc(q.label)}</b></td>${[0,1,2].map(l=>`<td>${FW.cards.filter(c=>c.lvl===l&&c.q===q.key).map(c=>`<button class="linkbtn" data-fw="${c.id}">${esc(c.name)}</button>`).join('<br>')}</td>`).join('')}</tr>`).join('')}</table>`+`<p class="small" style="margin-top:14px"><b>Masalah khusus per kaki meja</b></p><table class="fwtable"><tr><th></th>${L.map(l=>`<th>${l}</th>`).join('')}</tr>${FW.categories.map(cat=>`<tr><td><b>${esc(cat.label)}</b></td>${[0,1,2].map(l=>{ const ts=FW.topics.filter(t=>t.cat===cat.key&&t.lvls.includes(l)); return `<td>${ts.length?ts.map(t=>`<button class="linkbtn" data-fw="${t.id}" data-lvl="${l}">${esc(t.name)}</button>`).join('<br>'):'<span class="muted">–</span>'}</td>`; }).join('')}</tr>`).join('')}</table>`;
 document.querySelectorAll('#fwLvl button').forEach(b=>b.onclick=()=>{ fwLvl=+b.dataset.v; try{ localStorage.setItem('plm-fw-lvl', fwLvl); }catch(e){} fwRender(); });
 fwRender();
+document.getElementById('fwCat').addEventListener('click',e=>{ const b=e.target.closest('[data-cat]'); if(!b) return; fwCatSel=b.dataset.cat; fwRender(); });
 function openFw(id){
   const c=FW.cards.find(x=>x.id===id), t=FW.topics.find(x=>x.id===id);
   if(c && c.lvl!==fwLvl){ fwLvl=c.lvl; fwRender(); }
   if(t && !t.lvls.includes(fwLvl)){ fwLvl=t.lvls[0]; fwRender(); }
+  if(t && fwCatSel && fwCatSel!==t.cat){ fwCatSel=''; fwRender(); }
   show('framework');
   const d=document.getElementById('fw-'+id); if(!d) return;
   d.open=true;
