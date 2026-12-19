@@ -30,17 +30,21 @@
    "tag": "Tanya kenapa sampai 5 kali",
    "when": "Masalah kecil muncul lagi dan lagi, dan kamu ingin tahu sebab aslinya, bukan hanya gejalanya.",
    "steps": [
-    "Tulis masalahnya dalam satu kalimat yang spesifik.",
-    "Tanyakan kenapa masalah itu terjadi, lalu tulis jawabannya.",
-    "Tanyakan lagi \"kenapa?\" untuk jawaban itu. Ulangi sampai kira-kira 5 kali.",
-    "Berhenti saat kamu menemukan sebab yang bisa kamu perbaiki sendiri.",
-    "Perbaiki sebab itu, bukan hanya gejalanya."
+    "Tulis masalahnya: Tulis masalahnya dalam satu kalimat yang spesifik.",
+    "Tanya kenapa: Tanyakan kenapa masalah itu terjadi, lalu tulis jawabannya.",
+    "Ulangi sampai 5 kali: Tanyakan lagi \"kenapa?\" untuk jawaban itu. Ulangi sampai kira-kira 5 kali.",
+    "Berhenti di sebab nyata: Berhenti saat kamu menemukan sebab yang bisa kamu perbaiki sendiri.",
+    "Perbaiki sebabnya: Perbaiki sebab itu, bukan hanya gejalanya."
    ],
    "case": 56,
    "example": "Hari ini ada paket yang salah kirim. Kenapa? Labelnya tertukar. Kenapa tertukar? Label untuk 50 paket dicetak sekaligus. Kenapa itu jadi masalah? Label baru ditempel setelah semua paket dikemas. Jadi perbaikannya: cetak dan tempel label satu per satu, saat paket dikemas.",
    "trap": "Berhenti di jawaban pertama, atau berhenti di jawaban yang menyalahkan orang, misalnya \"dia ceroboh\". Cari sebabnya di cara kerja, bukan di orangnya.",
    "diagram": "whys",
-   "fit": "Di satu tim, sebab masalah biasanya satu jalur lurus, jadi cukup ditanya \"kenapa?\" berulang kali. Kalau sebabnya bercabang ke beberapa bagian, pakai Diagram tulang ikan (Managerial)."
+   "fit": "Di satu tim, sebab masalah biasanya satu jalur lurus, jadi cukup ditanya \"kenapa?\" berulang kali. Kalau sebabnya bercabang ke beberapa bagian, pakai Diagram tulang ikan (Managerial).",
+   "fitA": "Sebabnya satu jalur",
+   "whenA": "Masalah kecil berulang",
+   "exampleA": "Paket salah kirim",
+   "trapA": "Berhenti terlalu cepat"
   },
   {
    "id": "eisenhower",
@@ -50,17 +54,21 @@
    "tag": "Penting atau mendesak?",
    "when": "Kerjaan harianmu menumpuk, dan semuanya terasa harus dikerjakan sekarang.",
    "steps": [
-    "Tulis semua kerjaan hari ini.",
+    "Tulis semua kerjaan: Tulis semua kerjaan hari ini.",
     "Tandai setiap kerjaan: penting atau tidak, dan mendesak atau tidak.",
-    "Kerjakan sekarang yang penting dan mendesak.",
-    "Jadwalkan yang penting tapi tidak mendesak.",
-    "Minta tolong orang lain untuk yang mendesak tapi tidak penting. Coret yang tidak penting dan tidak mendesak."
+    "Kerjakan sekarang: Kerjakan sekarang yang penting dan mendesak.",
+    "Jadwalkan: Jadwalkan yang penting tapi tidak mendesak.",
+    "Minta tolong atau coret: Minta tolong orang lain untuk yang mendesak tapi tidak penting. Coret yang tidak penting dan tidak mendesak."
    ],
    "case": 51,
    "example": "Pagi ini mesin espresso rusak. Itu penting dan mendesak, jadi langsung pakai mesin cadangan. Melatih barista baru juga penting, tapi tidak mendesak, jadi jadwalkan di minggu ini.",
    "trap": "Semua pekerjaan dimasukkan ke kotak \"penting dan mendesak\". Kalau kotak itu selalu penuh, berarti ada pekerjaan yang seharusnya dijadwalkan lebih awal.",
    "diagram": "eisenhower",
-   "fit": "Matriks ini pas untuk memilah kerjaan harian satu orang. Untuk prioritas satu tim selama berbulan-bulan, pakai Rocks 90 hari (Managerial). Untuk memilih di mana usaha bersaing, pakai Strategy Canvas (Strategist)."
+   "fit": "Matriks ini pas untuk memilah kerjaan harian satu orang. Untuk prioritas satu tim selama berbulan-bulan, pakai Rocks 90 hari (Managerial). Untuk memilih di mana usaha bersaing, pakai Strategy Canvas (Strategist).",
+   "fitA": "Untuk kerjaan harian",
+   "whenA": "Semua terasa mendesak",
+   "exampleA": "Mesin espresso rusak",
+   "trapA": "Semua dianggap mendesak"
   },
   {
    "id": "checklist",
@@ -70,17 +78,21 @@
    "tag": "Tulis sekali, pakai terus",
    "when": "Tugas rutin sering ada yang terlewat, atau setiap orang mengerjakannya dengan cara yang berbeda.",
    "steps": [
-    "Tulis langkah-langkah tugas itu dari awal sampai selesai.",
-    "Pilih 5–9 langkah yang paling sering terlewat atau paling fatal kalau terlupa.",
-    "Jadikan daftar centang yang singkat, cukup satu halaman.",
+    "Tulis semua langkah: Tulis langkah-langkah tugas itu dari awal sampai selesai.",
+    "Pilih 5–9 langkah penting: Pilih 5–9 langkah yang paling sering terlewat atau paling fatal kalau terlupa.",
+    "Buat daftar centang: Jadikan daftar centang yang singkat, cukup satu halaman.",
     "Uji ke orang lain: apakah ia bisa mengerjakannya tanpa bertanya?",
-    "Perbarui daftarnya setiap kali ada kesalahan baru."
+    "Perbarui terus: Perbarui daftarnya setiap kali ada kesalahan baru."
    ],
    "case": 117,
    "example": "Setiap bulan ada siswa yang telat membayar SPP. Admin membuat daftar langkah untuk tanggal 1, 5, dan 10: kirim pengingat, telepon orang tuanya, lalu catat hasilnya. Dengan daftar itu, admin mana pun bisa menjalankannya.",
    "trap": "Checklist dibuat terlalu panjang sampai tidak ada yang membacanya. Cukup catat langkah-langkah yang sering terlewat.",
    "diagram": "checklist",
-   "fit": "Pekerjaan rutin satu tim bisa ditulis langkah demi langkah. Begitu pekerjaannya melibatkan beberapa bagian, masalahnya bukan lagi urutan langkah, tapi siapa yang menanggung hasilnya. Untuk itu, pakai RACI (Managerial)."
+   "fit": "Pekerjaan rutin satu tim bisa ditulis langkah demi langkah. Begitu pekerjaannya melibatkan beberapa bagian, masalahnya bukan lagi urutan langkah, tapi siapa yang menanggung hasilnya. Untuk itu, pakai RACI (Managerial).",
+   "fitA": "Untuk tugas rutin satu tim",
+   "whenA": "Tugas rutin terlewat",
+   "exampleA": "SPP sering telat",
+   "trapA": "Daftar terlalu panjang"
   },
   {
    "id": "pdca",
@@ -99,7 +111,11 @@
    "example": "Tim ingin tahu apakah warna tombol bayar berpengaruh. Versi B dicoba ke sebagian pengunjung, dan hasilnya pembelian naik 0,4%. Setelah itu, versi B dipakai untuk semua pengunjung.",
    "trap": "Mengubah banyak hal sekaligus, sehingga tidak tahu perubahan mana yang berhasil.",
    "diagram": "pdca",
-   "fit": "Keputusan di level ini murah dan gampang dibalikin, jadi cara terbaik adalah langsung mencobanya dalam skala kecil. Keputusan yang mahal dan susah dibalikin tidak boleh dicoba sembarangan. Untuk itu, pakai One-way vs two-way door (Strategist)."
+   "fit": "Keputusan di level ini murah dan gampang dibalikin, jadi cara terbaik adalah langsung mencobanya dalam skala kecil. Keputusan yang mahal dan susah dibalikin tidak boleh dicoba sembarangan. Untuk itu, pakai One-way vs two-way door (Strategist).",
+   "fitA": "Murah untuk dicoba",
+   "whenA": "Belum yakin idenya berhasil",
+   "exampleA": "Warna tombol bayar",
+   "trapA": "Mengubah banyak hal sekaligus"
   },
   {
    "id": "aar",
@@ -109,16 +125,20 @@
    "tag": "4 pertanyaan, 15 menit",
    "when": "Satu pekerjaan, proyek kecil, atau kejadian yang salah baru saja selesai.",
    "steps": [
-    "Apa yang seharusnya terjadi?",
-    "Apa yang benar-benar terjadi?",
-    "Kenapa ada perbedaan di antara keduanya?",
-    "Apa yang akan dilakukan secara berbeda lain kali? Tulis jawabannya dan bagikan ke tim."
+    "Rencananya apa: Apa yang seharusnya terjadi?",
+    "Kenyataannya apa: Apa yang benar-benar terjadi?",
+    "Kenapa berbeda: Kenapa ada perbedaan di antara keduanya?",
+    "Apa yang diubah: Apa yang akan dilakukan secara berbeda lain kali? Tulis jawabannya dan bagikan ke tim."
    ],
    "case": 107,
    "example": "Kamu salah mengirim file versi lama ke klien. Setelah diperbaiki, tim membahasnya selama 15 menit: kenapa versi lama masih ada di folder kirim? Hasilnya, tim sepakat memakai satu folder \"final\".",
    "trap": "Evaluasi berubah menjadi sesi mencari siapa yang salah. Fokuslah ke cara kerja, dan pastikan semua orang boleh bicara.",
    "diagram": "aar",
-   "fit": "Kerja harian cepat selesai, jadi evaluasinya cukup dilakukan sesudah setiap kejadian. Di level Managerial, yang dipantau adalah tren setiap minggu lewat Scorecard, bukan satu kejadian."
+   "fit": "Kerja harian cepat selesai, jadi evaluasinya cukup dilakukan sesudah setiap kejadian. Di level Managerial, yang dipantau adalah tren setiap minggu lewat Scorecard, bukan satu kejadian.",
+   "fitA": "Evaluasi per kejadian",
+   "whenA": "Pekerjaan baru selesai",
+   "exampleA": "Salah kirim file",
+   "trapA": "Mencari kambing hitam"
   },
   {
    "id": "fishbone",
@@ -128,17 +148,21 @@
    "tag": "Cari sebab dari beberapa sisi",
    "when": "Masalahnya melibatkan beberapa bagian, dan sebabnya bisa datang dari mana saja.",
    "steps": [
-    "Tulis masalahnya di \"kepala ikan\".",
-    "Buat \"tulang\" untuk setiap sisi yang mungkin menjadi sebab: orang, cara kerja, alat, bahan, ukuran, dan lingkungan.",
-    "Kumpulkan orang dari bagian-bagian terkait, lalu isi dugaan sebab di setiap tulang.",
-    "Pilih 2–3 dugaan yang paling kuat, lalu cek dengan data.",
-    "Perbaiki sebab yang terbukti. Pakai 5 Whys untuk menggali lebih dalam."
+    "Tulis masalahnya: Tulis masalahnya di \"kepala ikan\".",
+    "Buat tulang sebab: Buat \"tulang\" untuk setiap sisi yang mungkin menjadi sebab: orang, cara kerja, alat, bahan, ukuran, dan lingkungan.",
+    "Isi dugaan bersama: Kumpulkan orang dari bagian-bagian terkait, lalu isi dugaan sebab di setiap tulang.",
+    "Cek dengan data: Pilih 2–3 dugaan yang paling kuat, lalu cek dengan data.",
+    "Perbaiki yang terbukti: Perbaiki sebab yang terbukti. Pakai 5 Whys untuk menggali lebih dalam."
    ],
    "case": 55,
    "example": "Produk cacat naik tepat setelah pemasok mengganti batch bahan baku. Di diagram, tulang \"bahan\" adalah dugaan paling kuat. Karena itu, QC dan bagian pembelian mengecek spesifikasi batch itu bersama pemasok.",
    "trap": "Semua tulang diisi tebakan tanpa dicek. Diagram ini adalah daftar dugaan, bukan jawaban.",
    "diagram": "fishbone",
-   "fit": "Masalah antarbagian punya banyak kemungkinan sebab dari sisi yang berbeda, jadi perlu dipetakan bersama orang dari tiap bagian. Untuk masalah satu tim, diagram ini terlalu berat, dan 5 Whys sudah cukup. Untuk tantangan usaha, yang dicari bukan sebab teknis, tapi diagnosis (Strategist)."
+   "fit": "Masalah antarbagian punya banyak kemungkinan sebab dari sisi yang berbeda, jadi perlu dipetakan bersama orang dari tiap bagian. Untuk masalah satu tim, diagram ini terlalu berat, dan 5 Whys sudah cukup. Untuk tantangan usaha, yang dicari bukan sebab teknis, tapi diagnosis (Strategist).",
+   "fitA": "Sebabnya dari banyak sisi",
+   "whenA": "Sebab bisa dari mana saja",
+   "exampleA": "Produk cacat naik",
+   "trapA": "Tebakan tanpa dicek"
   },
   {
    "id": "rocks",
@@ -148,17 +172,21 @@
    "tag": "Sedikit, tapi selesai",
    "when": "Timmu sibuk, tapi hal-hal penting yang besar tidak pernah selesai.",
    "steps": [
-    "Tulis semua hal yang ingin dicapai di kuartal ini.",
-    "Pilih 3–7 yang paling menentukan. Sisanya ditunda ke kuartal depan.",
-    "Tulis setiap prioritas dengan jelas: apa artinya selesai, dan kapan harus selesai.",
-    "Tunjuk satu penanggung jawab untuk setiap prioritas.",
-    "Cek setiap minggu apakah prioritas itu masih sesuai jalur. Di akhir kuartal, hasilnya hanya selesai atau tidak, tanpa \"setengah selesai\"."
+    "Tulis semua keinginan: Tulis semua hal yang ingin dicapai di kuartal ini.",
+    "Pilih 3–7 prioritas: Pilih 3–7 yang paling menentukan. Sisanya ditunda ke kuartal depan.",
+    "Tulis arti selesai: Tulis setiap prioritas dengan jelas: apa artinya selesai, dan kapan harus selesai.",
+    "Tunjuk penanggung jawab: Tunjuk satu penanggung jawab untuk setiap prioritas.",
+    "Cek setiap minggu: Cek setiap minggu apakah prioritas itu masih sesuai jalur. Di akhir kuartal, hasilnya hanya selesai atau tidak, tanpa \"setengah selesai\"."
    ],
    "case": 45,
    "example": "Lembur tim kreatif naik karena klien sering meminta revisi di luar kesepakatan. Salah satu prioritas kuartal ini adalah \"aturan revisi masuk ke kontrak semua klien baru sebelum akhir Juni\", dengan head of accounts sebagai penanggung jawabnya.",
    "trap": "Memasukkan pekerjaan rutin sebagai prioritas, atau punya 15 prioritas sekaligus. Kalau semuanya prioritas, tidak ada yang benar-benar prioritas.",
    "diagram": "rocks",
-   "fit": "Manajer mengatur beberapa orang selama berbulan-bulan, jadi perlu sedikit prioritas yang dikunci per kuartal. Untuk kerjaan harian, cara ini terlalu panjang. Untuk arah usaha, cara ini terlalu pendek."
+   "fit": "Manajer mengatur beberapa orang selama berbulan-bulan, jadi perlu sedikit prioritas yang dikunci per kuartal. Untuk kerjaan harian, cara ini terlalu panjang. Untuk arah usaha, cara ini terlalu pendek.",
+   "fitA": "Dikunci per kuartal",
+   "whenA": "Hal besar tak pernah selesai",
+   "exampleA": "Lembur karena revisi",
+   "trapA": "Terlalu banyak prioritas"
   },
   {
    "id": "raci",
@@ -168,16 +196,20 @@
    "tag": "Jelas siapa yang menanggung",
    "when": "Beberapa bagian saling lempar tanggung jawab, atau pekerjaan antarbagian macet karena tidak jelas siapa yang memutuskan.",
    "steps": [
-    "Tulis daftar tugas atau keputusan yang sering macet.",
-    "Untuk setiap tugas, tentukan siapa yang mengerjakan (R), satu orang yang menanggung hasilnya (A), siapa yang dimintai pendapat (C), dan siapa yang cukup diberi tahu (I).",
-    "Pastikan setiap tugas hanya punya satu A.",
-    "Umumkan hasilnya, lalu pakai setiap kali ada yang saling menyalahkan."
+    "Daftar tugas yang macet: Tulis daftar tugas atau keputusan yang sering macet.",
+    "Tentukan R, A, C, I: Untuk setiap tugas, tentukan siapa yang mengerjakan (R), satu orang yang menanggung hasilnya (A), siapa yang dimintai pendapat (C), dan siapa yang cukup diberi tahu (I).",
+    "Satu A per tugas: Pastikan setiap tugas hanya punya satu A.",
+    "Umumkan dan pakai: Umumkan hasilnya, lalu pakai setiap kali ada yang saling menyalahkan."
    ],
    "case": 192,
    "example": "Kepala QC dan kepala produksi saling menyalahkan soal produk cacat. Setelah memakai RACI, kepala produksi menjadi A (penanggung jawab) untuk angka cacat, sedangkan QC menjadi C yang wajib dimintai data.",
    "trap": "Satu tugas punya dua A. Kalau dua orang sama-sama menanggung, akhirnya tidak ada yang menanggung.",
    "diagram": "raci",
-   "fit": "Pekerjaan antarbagian sering macet karena tidak jelas siapa yang menanggung hasilnya. Di satu tim, checklist sudah cukup. Di level Strategist, yang diatur sudah struktur seluruh usaha lewat Bagan tanggung jawab."
+   "fit": "Pekerjaan antarbagian sering macet karena tidak jelas siapa yang menanggung hasilnya. Di satu tim, checklist sudah cukup. Di level Strategist, yang diatur sudah struktur seluruh usaha lewat Bagan tanggung jawab.",
+   "fitA": "Untuk kerja antarbagian",
+   "whenA": "Saling lempar tanggung jawab",
+   "exampleA": "QC vs produksi",
+   "trapA": "Dua penanggung jawab"
   },
   {
    "id": "rprs",
@@ -190,15 +222,19 @@
    "steps": [
     "Orang tepat: apakah dia sejalan dengan nilai-nilai usahamu? Beri skor untuk setiap nilai: selalu, kadang, atau jarang. Ia harus mendapat \"selalu\" di semua nilai.",
     "Kursi tepat: cek GWC untuk tugas itu. Paham artinya ia tahu betul apa yang diminta. Mau artinya ia benar-benar ingin memegangnya, bukan karena terpaksa. Mampu artinya ia punya kemampuan dan waktunya.",
-    "Kalau orangnya tepat dan ketiga GWC terpenuhi, delegasikan. Seberapa jauh tugasnya dilepas tergantung kesiapannya; yang sudah siap cukup diberi \"your call\".",
-    "Kalau orangnya tepat tapi ada GWC yang belum terpenuhi, pindahkan ia ke kursi lain, atau latih dulu kalau yang kurang hanya kemampuannya.",
-    "Kalau GWC terpenuhi tapi ia tidak sejalan dengan nilai usahamu, bicarakan dengan terus terang. Kalau tidak ada perubahan, jangan serahi ia tugas itu."
+    "Delegasikan: Kalau orangnya tepat dan ketiga GWC terpenuhi, delegasikan. Seberapa jauh tugasnya dilepas tergantung kesiapannya; yang sudah siap cukup diberi \"your call\".",
+    "Pindah kursi atau latih: Kalau orangnya tepat tapi ada GWC yang belum terpenuhi, pindahkan ia ke kursi lain, atau latih dulu kalau yang kurang hanya kemampuannya.",
+    "Bicarakan nilai: Kalau GWC terpenuhi tapi ia tidak sejalan dengan nilai usahamu, bicarakan dengan terus terang. Kalau tidak ada perubahan, jangan serahi ia tugas itu."
    ],
    "case": 134,
    "example": "Seorang account manager cuti 3 bulan, dan kliennya perlu dipegang orang lain. Sebelum membagi klien, cek GWC setiap calon pengganti. Calon yang paham dan mau, tapi belum mampu memegang klien besar, cukup diberi klien kecil dulu.",
    "trap": "Mendelegasikan ke orang yang paling longgar waktunya, bukan yang paling cocok. Punya waktu luang baru separuh dari \"Mampu\"; dia juga harus punya kemampuannya.",
    "fit": "Mendelegasikan dimulai dari memilih orangnya. Di level Managerial, kamu sudah punya tim untuk diserahi tugas, dan salah memilih orang akan terasa berbulan-bulan. Di level Strategist, pertanyaan yang sama dijawab lewat Bagan tanggung jawab untuk seluruh usaha.",
-   "diagram": "rprs"
+   "diagram": "rprs",
+   "fitA": "Pilih orangnya dulu",
+   "whenA": "Ragu siapa yang diserahi",
+   "exampleA": "Account manager cuti",
+   "trapA": "Memilih yang paling longgar"
   },
   {
    "id": "ids",
@@ -208,17 +244,21 @@
    "tag": "Satu masalah, satu keputusan",
    "when": "Rapat mingguan terus membahas masalah yang sama tanpa pernah menghasilkan keputusan.",
    "steps": [
-    "Kumpulkan masalah tim dalam satu daftar, lalu urutkan dari yang paling penting.",
-    "Kenali: tanyakan \"kenapa?\" sampai kamu menemukan sebab aslinya, lalu tulis dalam satu kalimat.",
+    "Buat list masalah: Kumpulkan masalah tim dalam satu daftar, lalu urutkan dari yang paling penting.",
+    "Kenali: Cari akar masalahnya dengan framework, misalnya [[5whys|5 Whys]], atau cek keenam komponen EOS: Vision, People, Data, Issues, Process, dan Traction. Masalahnya ada di komponen mana? Lalu tulis akar masalahnya dalam satu kalimat.",
     "Diskusikan: semua orang memberi masukan, satu masalah dibahas dulu, dan waktunya dibatasi.",
     "Selesaikan: ambil keputusan, lalu tulis siapa melakukan apa, dan kapan.",
-    "Masalah yang belum selesai dibawa ke rapat minggu depan."
+    "Bawa sisanya ke minggu depan: Masalah yang belum selesai dibawa ke rapat minggu depan."
    ],
    "case": 52,
    "example": "Mesin espresso merek murah di 10 outlet rusak kira-kira setiap 2 minggu. Setelah dibahas, sebabnya ternyata standar alat. Keputusannya: ganti merek mesin di 3 outlet dulu, dengan manajer operasional sebagai penanggung jawab dan tenggat di akhir bulan.",
    "trap": "Rapat selesai tanpa nama dan tanggal. Kalau belum ada siapa yang mengerjakan dan kapan, berarti belum ada keputusan.",
    "diagram": "ids",
-   "fit": "Rapat antarbagian butuh jalan cepat dari masalah ke keputusan, lengkap dengan nama dan tanggal. Keputusan harian cukup dicoba dengan PDCA. Keputusan besar usaha perlu pre-mortem dulu."
+   "fit": "Rapat antarbagian butuh jalan cepat dari masalah ke keputusan, lengkap dengan nama dan tanggal. Keputusan harian cukup dicoba dengan PDCA. Keputusan besar usaha perlu pre-mortem dulu.",
+   "fitA": "Dari masalah ke keputusan",
+   "whenA": "Rapat tanpa keputusan",
+   "exampleA": "Espresso rusak di 10 outlet",
+   "trapA": "Tanpa nama dan tanggal"
   },
   {
    "id": "scorecard",
@@ -228,17 +268,21 @@
    "tag": "5–15 angka, tiap minggu",
    "when": "Kamu baru tahu ada masalah dari laporan bulanan, saat semuanya sudah terlambat.",
    "steps": [
-    "Cari angkanya dengan menelusuri mundur dari hasil: apa yang menghasilkan hasil ini, lalu apa yang menghasilkan hal itu. Lihat juga kartu \"Ukuran kerja atau capaian tidak jelas\".",
-    "Pilih 5–15 angka dari rantai itu yang paling cepat memberi tanda bahaya. Utamakan angka kegiatan, bukan hanya hasil akhir.",
-    "Pastikan setiap angka punya satu pemilik dan satu target.",
-    "Isi angkanya setiap minggu, lalu tandai mana yang sesuai target dan mana yang tidak.",
-    "Angka yang meleset masuk ke daftar masalah untuk dibahas. Kalau angkanya bagus tapi hasilnya tetap jelek, berarti angkanya salah pilih, jadi telusuri lagi."
+    "Telusuri mundur: Cari angkanya dengan menelusuri mundur dari hasil: apa yang menghasilkan hasil ini, lalu apa yang menghasilkan hal itu. Lihat juga kartu \"Ukuran kerja atau capaian tidak jelas\".",
+    "Pilih 5–15 angka: Pilih 5–15 angka dari rantai itu yang paling cepat memberi tanda bahaya. Utamakan angka kegiatan, bukan hanya hasil akhir.",
+    "Tetapkan pemilik dan target: Pastikan setiap angka punya satu pemilik dan satu target.",
+    "Isi setiap minggu: Isi angkanya setiap minggu, lalu tandai mana yang sesuai target dan mana yang tidak.",
+    "Bahas yang meleset: Angka yang meleset masuk ke daftar masalah untuk dibahas. Kalau angkanya bagus tapi hasilnya tetap jelek, berarti angkanya salah pilih, jadi telusuri lagi."
    ],
    "case": 8,
    "example": "Di 6 toko sering ada selisih kas kecil. Manajer operasional menambahkan satu baris di scorecard, yaitu \"selisih kas per toko\" dengan target nol, dan mengeceknya setiap Senin. GM cukup melihat tanda merah atau hijaunya.",
    "trap": "Angkanya terlalu banyak, atau ada angka yang tidak punya pemilik. Angka yang tidak dipegang siapa pun tidak akan berubah.",
    "diagram": "scorecard",
-   "fit": "Manajer butuh tanda bahaya mingguan dari beberapa bagian sekaligus. Satu tim cukup mengevaluasi setiap kejadian. Di level usaha, yang dilihat adalah posisi usaha di pasar, bukan angka mingguan."
+   "fit": "Manajer butuh tanda bahaya mingguan dari beberapa bagian sekaligus. Satu tim cukup mengevaluasi setiap kejadian. Di level usaha, yang dilihat adalah posisi usaha di pasar, bukan angka mingguan.",
+   "fitA": "Tanda bahaya mingguan",
+   "whenA": "Masalah ketahuan terlambat",
+   "exampleA": "Selisih kas di 6 toko",
+   "trapA": "Angka tanpa pemilik"
   },
   {
    "id": "kernel",
@@ -257,7 +301,11 @@
    "example": "Sebanyak 91% penjualan lewat reseller, dan di puncaknya hanya ada 2 distributor. Diagnosisnya: penjualan bergantung pada dua pihak. Arahnya: menambah jalur penjualan tanpa merusak reseller. Aksinya: mencari distributor ketiga di wilayah baru, membuat program reseller langsung, dan membuka toko online dengan harga yang sama.",
    "trap": "Langsung menulis target, misalnya \"naik 30%\", tanpa diagnosis. Target bukan strategi.",
    "diagram": "kernel",
-   "fit": "Tantangan di level usaha rumit dan dampaknya bertahun-tahun, jadi butuh diagnosis yang jujur sebelum aksi. Untuk masalah satu tim atau antarbagian, cara ini terlalu berat; cari sebabnya langsung."
+   "fit": "Tantangan di level usaha rumit dan dampaknya bertahun-tahun, jadi butuh diagnosis yang jujur sebelum aksi. Untuk masalah satu tim atau antarbagian, cara ini terlalu berat; cari sebabnya langsung.",
+   "fitA": "Diagnosis sebelum aksi",
+   "whenA": "Ada target, belum ada rencana",
+   "exampleA": "Bergantung pada reseller",
+   "trapA": "Target bukan strategi"
   },
   {
    "id": "canvas",
@@ -267,17 +315,21 @@
    "tag": "Bersaing di tempat yang berbeda",
    "when": "Persaingan makin ketat, semua pemain terlihat sama, dan yang tersisa hanya perang harga.",
    "steps": [
-    "Tulis hal-hal yang biasa menjadi bahan bersaing di industrimu, misalnya harga, rasa, lokasi, dan layanan.",
-    "Beri nilai dari rendah sampai tinggi untuk usahamu dan pesaing, lalu gambar garisnya.",
+    "Tulis bahan bersaing: Tulis hal-hal yang biasa menjadi bahan bersaing di industrimu, misalnya harga, rasa, lokasi, dan layanan.",
+    "Nilai dan gambar garis: Beri nilai dari rendah sampai tinggi untuk usahamu dan pesaing, lalu gambar garisnya.",
     "Hapus: apa yang tidak dipedulikan pembeli? Kurangi: apa yang bisa dibuat jauh di bawah standar industri?",
     "Tingkatkan: apa yang harus jauh di atas standar? Ciptakan: apa yang belum pernah ditawarkan siapa pun?",
-    "Pastikan garis barumu terlihat berbeda, bukan sekadar lebih murah."
+    "Pastikan terlihat beda: Pastikan garis barumu terlihat berbeda, bukan sekadar lebih murah."
    ],
    "case": 54,
    "example": "Mahasiswa pindah ke kopi susu seharga Rp12 ribu. Daripada membuat promo beli 1 gratis 1, kedai itu mengurangi pilihan menu, meningkatkan kecepatan layanan dan tempat yang nyaman untuk belajar, lalu menciptakan paket langganan bulanan.",
    "trap": "Menghapus hal yang ternyata dipedulikan pembeli. Uji dulu ke pelanggan sebelum memangkas.",
    "diagram": "canvas",
-   "fit": "Prioritas di level ini bukan urutan kerjaan, tapi pilihan di mana usaha akan bersaing. Pilihan itu menyangkut pasar dan berlaku bertahun-tahun."
+   "fit": "Prioritas di level ini bukan urutan kerjaan, tapi pilihan di mana usaha akan bersaing. Pilihan itu menyangkut pasar dan berlaku bertahun-tahun.",
+   "fitA": "Memilih tempat bersaing",
+   "whenA": "Semua pemain terlihat sama",
+   "exampleA": "Mahasiswa pindah kedai",
+   "trapA": "Memangkas yang penting"
   },
   {
    "id": "chart",
@@ -287,17 +339,21 @@
    "tag": "Struktur ikut arah usaha",
    "when": "Usaha mau tumbuh, tapi semua keputusan masih menumpuk di owner atau direktur.",
    "steps": [
-    "Mulai dari arah usaha 1–3 tahun ke depan, bukan dari orang yang ada sekarang.",
-    "Gambar fungsi-fungsi utama yang dibutuhkan, misalnya penjualan, operasional, dan keuangan.",
-    "Tulis 3–5 tanggung jawab utama di setiap kotak.",
-    "Baru setelah itu isi nama orangnya. Kalau satu orang memegang banyak kotak, itu tanda bahaya.",
+    "Mulai dari arah usaha: Mulai dari arah usaha 1–3 tahun ke depan, bukan dari orang yang ada sekarang.",
+    "Gambar fungsi utama: Gambar fungsi-fungsi utama yang dibutuhkan, misalnya penjualan, operasional, dan keuangan.",
+    "Tulis tanggung jawab: Tulis 3–5 tanggung jawab utama di setiap kotak.",
+    "Baru isi nama orang: Baru setelah itu isi nama orangnya. Kalau satu orang memegang banyak kotak, itu tanda bahaya.",
     "Cek setiap orang: apakah ia paham perannya, mau memegangnya, dan mampu menjalankannya?"
    ],
    "case": 243,
    "example": "Perusahaan mau membuka 10 cabang baru. Struktur barunya menambah lapisan manajer area, dan setiap area memegang 4–5 cabang. Dengan begitu, direktur utama cukup memegang 3 manajer area dan bagian keuangan.",
    "trap": "Menggambar bagan berdasarkan orang yang sudah ada, bukan berdasarkan fungsi yang dibutuhkan.",
    "diagram": "chart",
-   "fit": "Yang diatur di level ini adalah struktur seluruh usaha, mengikuti arah 1–3 tahun ke depan. Pekerjaan antarbagian cukup diatur dengan RACI, dan satu tim cukup dengan checklist."
+   "fit": "Yang diatur di level ini adalah struktur seluruh usaha, mengikuti arah 1–3 tahun ke depan. Pekerjaan antarbagian cukup diatur dengan RACI, dan satu tim cukup dengan checklist.",
+   "fitA": "Struktur seluruh usaha",
+   "whenA": "Keputusan menumpuk di atas",
+   "exampleA": "Buka 10 cabang baru",
+   "trapA": "Bagan mengikuti orang"
   },
   {
    "id": "doors",
@@ -308,16 +364,20 @@
    "when": "Kamu menghadapi keputusan besar, misalnya kontrak panjang, investasi, atau membuka dan menutup lini usaha.",
    "steps": [
     "Tanyakan: kalau keputusannya salah, apakah keadaannya bisa dikembalikan seperti semula? Kalau bisa, itu two-way door, jadi putuskan dengan cepat. Kalau tidak bisa, itu one-way door, jadi putuskan pelan-pelan.",
-    "Untuk one-way door, lakukan pre-mortem: bayangkan bahwa setahun lagi keputusan ini gagal total.",
-    "Minta setiap orang menulis alasan kegagalannya.",
-    "Pilih alasan yang paling mungkin terjadi, lalu cari cara mencegahnya, atau ubah keputusannya.",
-    "Kalau bisa, ubah one-way door menjadi two-way door, misalnya dengan uji coba dulu, kontrak yang lebih pendek, atau opsi untuk keluar."
+    "Lakukan pre-mortem: Untuk one-way door, lakukan pre-mortem: bayangkan bahwa setahun lagi keputusan ini gagal total.",
+    "Tulis alasan gagal: Minta setiap orang menulis alasan kegagalannya.",
+    "Cegah atau ubah: Pilih alasan yang paling mungkin terjadi, lalu cari cara mencegahnya, atau ubah keputusannya.",
+    "Buat jadi two-way door: Kalau bisa, ubah one-way door menjadi two-way door, misalnya dengan uji coba dulu, kontrak yang lebih pendek, atau opsi untuk keluar."
    ],
    "case": 154,
    "example": "Perusahaan ditawari 10 lokasi baru dengan kontrak 10 tahun. Itu termasuk one-way door. Pre-mortem menemukan risiko kekurangan store manager, jadi perusahaan menegosiasikan 3 lokasi dulu dengan opsi untuk menambah.",
    "trap": "Memperlakukan semua keputusan sebagai one-way door, sampai semua keputusan jadi lambat.",
    "diagram": "doors",
-   "fit": "Keputusan di level ini sering tidak bisa diulang, jadi perlu dibedakan dan diuji sebelum diambil. Di level Technical, keputusannya gampang dibalikin, jadi langsung dicoba saja."
+   "fit": "Keputusan di level ini sering tidak bisa diulang, jadi perlu dibedakan dan diuji sebelum diambil. Di level Technical, keputusannya gampang dibalikin, jadi langsung dicoba saja.",
+   "fitA": "Keputusan sekali jalan",
+   "whenA": "Keputusan besar",
+   "exampleA": "Kontrak 10 tahun",
+   "trapA": "Semua dianggap besar"
   },
   {
    "id": "jtbd",
@@ -329,15 +389,19 @@
    "steps": [
     "Tanyakan ke pelanggan: sebenarnya mereka mau membereskan urusan apa dengan produkmu? Bukan fitur apa yang mereka suka.",
     "Cari empat dorongan: rasa kesal dengan cara lama, rasa tertarik dengan yang baru, rasa takut berubah, dan kebiasaan.",
-    "Cari pesaing yang tidak kelihatan, yaitu apa saja yang bisa membereskan urusan yang sama, walaupun jenis produknya berbeda.",
+    "Cari pesaing tak kelihatan: Cari pesaing yang tidak kelihatan, yaitu apa saja yang bisa membereskan urusan yang sama, walaupun jenis produknya berbeda.",
     "Cek ketergantungan: adakah pelanggan, mitra, atau orang yang membawa lebih dari 20% pendapatan?",
-    "Pantau kedua hal itu setiap kuartal."
+    "Pantau tiap kuartal: Pantau kedua hal itu setiap kuartal."
    ],
    "case": 57,
    "example": "Klien e-commerce mulai mencoba ekspedisi same-day. Yang mereka cari bukan sekadar paket terkirim, tapi pembeli yang puas di hari yang sama. Hal itulah yang harus dikejar, bukan hanya harga.",
    "trap": "Bertanya \"fitur apa yang Anda mau?\". Lebih baik tanyakan apa yang terakhir kali mereka lakukan, dan kenapa.",
    "diagram": "jtbd",
-   "fit": "Ukuran di level ini adalah apakah pelanggan tetap memilihmu, dan seberapa bergantung usahamu pada segelintir pihak. Angka operasional mingguan sudah dipantau manajer lewat Scorecard."
+   "fit": "Ukuran di level ini adalah apakah pelanggan tetap memilihmu, dan seberapa bergantung usahamu pada segelintir pihak. Angka operasional mingguan sudah dipantau manajer lewat Scorecard.",
+   "fitA": "Ukuran posisi usaha",
+   "whenA": "Pelanggan mulai pindah",
+   "exampleA": "Klien coba same-day",
+   "trapA": "Menanyakan fitur"
   }
  ],
  "topics": [
@@ -350,18 +414,22 @@
    "tool": "Otonomi, Penguasaan, Tujuan",
    "when": "Tim bekerja seadanya, padahal gaji dan bonus sudah dinaikkan.",
    "steps": [
-    "Pastikan gaji sudah adil dulu. Kalau belum, langkah-langkah berikutnya tidak akan terasa.",
+    "Pastikan gaji adil: Pastikan gaji sudah adil dulu. Kalau belum, langkah-langkah berikutnya tidak akan terasa.",
     "Otonomi: beri ruang untuk memilih cara, waktu, atau tim, dengan hasil yang jelas.",
     "Penguasaan: beri tantangan yang sedikit di atas kemampuannya, dan beri umpan balik secara rutin.",
     "Tujuan: jelaskan kenapa pekerjaan ini penting, dan untuk siapa.",
-    "Kurangi bonus model \"capai X, dapat Y\" untuk pekerjaan yang butuh kreativitas."
+    "Kurangi bonus target: Kurangi bonus model \"capai X, dapat Y\" untuk pekerjaan yang butuh kreativitas."
    ],
    "case": 185,
    "example": "Skor kepuasan karyawan turun merata di semua bagian. Sebelum menambah bonus, cek dulu apakah orang punya ruang untuk mengambil keputusan dan tahu kenapa pekerjaannya penting.",
    "trap": "Menjawab semua masalah semangat dengan bonus.",
    "diagram": "amp",
    "fit": "Semangat banyak orang selama berbulan-bulan adalah urusan manajer. Kalau semangat turun di seluruh perusahaan karena arah usaha, itu sudah urusan Strategist.",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Semangat banyak orang",
+   "whenA": "Tim bekerja seadanya",
+   "exampleA": "Kepuasan karyawan turun",
+   "trapA": "Semua dijawab bonus"
   },
   {
    "id": "nego",
@@ -373,18 +441,22 @@
    "tool": "Tactical empathy + pertanyaan terbuka",
    "when": "Kamu harus menegosiasikan ulang harga, tarif, atau kontrak, dan tidak mau kehilangan pihak lawan.",
    "steps": [
-    "Sebutkan dulu keadaan mereka, misalnya: \"Sepertinya kenaikan ini memberatkan anggaran Anda.\"",
-    "Ulangi 1–3 kata terakhir mereka supaya mereka terus menjelaskan.",
-    "Pakai pertanyaan \"bagaimana\" dan \"apa\", bukan \"kenapa\".",
-    "Tolak tanpa bilang tidak, dengan balik bertanya: \"Dengan angka segitu, bagaimana caranya kami tetap bisa menjaga kualitas?\"",
-    "Setiap kali mereka bilang \"ya\", lanjutkan dengan \"bagaimana kita menjalankannya?\", supaya kesepakatannya tidak berhenti di janji."
+    "Sebut keadaan mereka: Sebutkan dulu keadaan mereka, misalnya: \"Sepertinya kenaikan ini memberatkan anggaran Anda.\"",
+    "Ulangi kata terakhirnya: Ulangi 1–3 kata terakhir mereka supaya mereka terus menjelaskan.",
+    "Tanya bagaimana dan apa: Pakai pertanyaan \"bagaimana\" dan \"apa\", bukan \"kenapa\".",
+    "Tolak dengan bertanya: Tolak tanpa bilang tidak, dengan balik bertanya: \"Dengan angka segitu, bagaimana caranya kami tetap bisa menjaga kualitas?\"",
+    "Pastikan pelaksanaannya: Setiap kali mereka bilang \"ya\", lanjutkan dengan \"bagaimana kita menjalankannya?\", supaya kesepakatannya tidak berhenti di janji."
    ],
    "case": 50,
    "example": "Harga solar naik 15%, padahal tarif ke klien terkunci setahun. Buka percakapan dengan mengakui kontraknya, lalu tanyakan: \"Bagaimana kami bisa tetap melayani dengan kualitas yang sama kalau biaya naik setinggi ini?\"",
    "trap": "Langsung menyodorkan angka baru tanpa memahami posisi mereka.",
    "diagram": "nego",
    "fit": "Negosiasi dengan klien atau pemasok penting menyangkut kontrak dan hubungan jangka panjang, jadi bukan urusan harian. Kalau pihaknya membawa lebih dari 20% pendapatan, negosiasinya sudah urusan Strategist.",
-   "cat": "keuangan"
+   "cat": "keuangan",
+   "fitA": "Hubungan jangka panjang",
+   "whenA": "Harus nego ulang",
+   "exampleA": "Solar naik, tarif terkunci",
+   "trapA": "Langsung sodorkan angka"
   },
   {
    "id": "profitfirst",
@@ -395,18 +467,22 @@
    "tool": "Profit First + angka sederhana",
    "when": "Omzet naik tapi laba tidak pernah terasa, kas selalu habis di akhir bulan, dan owner baru digaji kalau ada sisa.",
    "steps": [
-    "Hitung pendapatan riil, yaitu omzet dikurangi bahan dan subkon. Semua persentase dihitung dari angka ini.",
-    "Balik rumusnya menjadi Pendapatan − Laba = Biaya. Sisihkan laba lebih dulu, baru sisanya dipakai untuk biaya.",
-    "Pisahkan rekening untuk Laba, Gaji owner, Pajak, dan Operasional. Bagi uang yang masuk dua kali sebulan, misalnya setiap tanggal 10 dan 25.",
-    "Mulai dari angka kecil, misalnya 1–5% untuk laba, lalu naikkan setiap kuartal. Patokan awal untuk usaha kecil adalah laba 5%, gaji owner 50%, pajak 15%, dan operasional 30% dari pendapatan riil. Sesuaikan dengan industrimu.",
-    "Cek kesehatan usaha dengan dua angka. Pertama, laba sebelum pajak minimal 10% setelah owner digaji sesuai harga pasar. Kedua, setiap Rp1 biaya tenaga kerja menghasilkan sekitar Rp2 laba kotor."
+    "Hitung pendapatan riil: Hitung pendapatan riil, yaitu omzet dikurangi bahan dan subkon. Semua persentase dihitung dari angka ini.",
+    "Sisihkan laba dulu: Balik rumusnya menjadi Pendapatan − Laba = Biaya. Sisihkan laba lebih dulu, baru sisanya dipakai untuk biaya.",
+    "Pisahkan rekening: Pisahkan rekening untuk Laba, Gaji owner, Pajak, dan Operasional. Bagi uang yang masuk dua kali sebulan, misalnya setiap tanggal 10 dan 25.",
+    "Mulai dari kecil: Mulai dari angka kecil, misalnya 1–5% untuk laba, lalu naikkan setiap kuartal. Patokan awal untuk usaha kecil adalah laba 5%, gaji owner 50%, pajak 15%, dan operasional 30% dari pendapatan riil. Sesuaikan dengan industrimu.",
+    "Cek dua angka: Cek kesehatan usaha dengan dua angka. Pertama, laba sebelum pajak minimal 10% setelah owner digaji sesuai harga pasar. Kedua, setiap Rp1 biaya tenaga kerja menghasilkan sekitar Rp2 laba kotor."
    ],
    "case": 245,
    "example": "Omzet naik 30%, tapi laba tinggal 2%. Mulai sekarang, sisihkan 2% dari setiap uang masuk ke rekening laba, lalu naikkan 1% setiap kuartal. Biaya yang tidak muat di rekening operasional harus dipotong, termasuk diskon dan iklan yang tidak menghasilkan.",
    "trap": "Menunggu ada sisa di akhir bulan baru menyisihkan laba. Sisanya hampir tidak pernah ada.",
    "fit": "Cara uang usaha dibagi menentukan apakah usaha bisa bertahan bertahun-tahun, dan menyangkut gaji pemilik serta pajak. Itu keputusan pemilik, bukan urusan bagian keuangan sehari-hari.",
    "diagram": "profitfirst",
-   "cat": "keuangan"
+   "cat": "keuangan",
+   "fitA": "Keputusan pemilik",
+   "whenA": "Laba tidak terasa",
+   "exampleA": "Laba tinggal 2%",
+   "trapA": "Menunggu sisa"
   },
   {
    "id": "price",
@@ -417,18 +493,22 @@
    "tool": "Patokan margin kotor 50% + kesediaan membayar",
    "when": "Harga cuma dihitung dari modal ditambah sedikit, atau biaya naik dan kamu ragu apakah harus menaikkan harga.",
    "steps": [
-    "Hitung margin kotor dengan rumus (harga jual − biaya langsung) ÷ harga jual. Biaya langsung adalah bahan, barang, dan subkon untuk satu unit.",
+    "Hitung margin kotor: Hitung margin kotor dengan rumus (harga jual − biaya langsung) ÷ harga jual. Biaya langsung adalah bahan, barang, dan subkon untuk satu unit.",
     "Patokan cepatnya: margin kotor 50% ke atas masih aman. Di bawah itu makin berbahaya, karena sisa uang untuk gaji, sewa, dan laba makin tipis.",
-    "Jangan tertukar dengan markup. Menaikkan harga 50% dari modal hanya memberi margin 33%. Untuk margin 50%, harga jual harus 2 kali modal.",
-    "Kalau margin di bawah patokan, tanya pelanggan dulu sebelum menurunkan harga: harga berapa yang terasa wajar, mahal, dan terlalu mahal? Lalu susun paket untuk kelompok yang mau membayar lebih.",
-    "Hati-hati dengan diskon. Pada margin 50%, diskon 10% memotong 20% laba kotor."
+    "Jangan tertukar markup: Jangan tertukar dengan markup. Menaikkan harga 50% dari modal hanya memberi margin 33%. Untuk margin 50%, harga jual harus 2 kali modal.",
+    "Tanya pelanggan: Kalau margin di bawah patokan, tanya pelanggan dulu sebelum menurunkan harga: harga berapa yang terasa wajar, mahal, dan terlalu mahal? Lalu susun paket untuk kelompok yang mau membayar lebih.",
+    "Hati-hati diskon: Hati-hati dengan diskon. Pada margin 50%, diskon 10% memotong 20% laba kotor."
    ],
    "case": 23,
    "example": "Sebelum harga ayam naik, HPP adalah 45% dari omzet, jadi margin kotornya 55%. Setelah harga ayam naik 25%, margin tinggal sekitar 50% dan pas di batas. Ini tanda bahwa harga jual atau menu harus diubah sekarang, bukan nanti.",
    "trap": "Menghitung margin dari modal, bukan dari harga jual, sehingga merasa untung padahal tipis. Perlu diingat juga: usaha dagang bervolume besar, seperti distributor atau minimarket, wajar punya margin jauh di bawah 50%. Patokan ini paling pas untuk jasa, produk sendiri, dan F&B. Untuk usaha dagang, bandingkan dengan rata-rata industrinya.",
    "fit": "Harga menentukan posisi di pasar dan laba selama bertahun-tahun, dan harga susah diubah tanpa merusak kepercayaan pelanggan.",
    "diagram": "gpm",
-   "cat": "keuangan"
+   "cat": "keuangan",
+   "fitA": "Harga menentukan posisi",
+   "whenA": "Harga dari modal saja",
+   "exampleA": "Harga ayam naik",
+   "trapA": "Margin dari modal"
   },
   {
    "id": "position",
@@ -440,17 +520,21 @@
    "when": "Pesaing makin mirip, dan pelanggan memilih hanya karena harga.",
    "steps": [
     "Tanyakan: kalau usahamu tidak ada, pelanggan akan memakai apa? Itulah pesaingmu yang sebenarnya.",
-    "Tulis daftar hal yang kamu punya dan pesaing tidak punya.",
-    "Terjemahkan setiap keunggulan menjadi manfaat bagi pelanggan.",
-    "Tentukan pelanggan yang paling peduli dengan manfaat itu.",
-    "Tulis satu kalimat yang menjelaskan usahamu sekaligus menonjolkan keunggulan itu."
+    "Daftar keunggulan: Tulis daftar hal yang kamu punya dan pesaing tidak punya.",
+    "Jadikan manfaat: Terjemahkan setiap keunggulan menjadi manfaat bagi pelanggan.",
+    "Pilih pelanggannya: Tentukan pelanggan yang paling peduli dengan manfaat itu.",
+    "Tulis satu kalimat: Tulis satu kalimat yang menjelaskan usahamu sekaligus menonjolkan keunggulan itu."
    ],
    "case": 190,
    "example": "Kemasan produk andalanmu ditiru dan dijual lebih murah. Tonjolkan hal-hal yang tidak bisa ditiru, misalnya bahan, uji klinis, dan layanan, lalu fokus ke pelanggan yang peduli dengan hal itu.",
    "trap": "Menyebut keunggulan yang ternyata juga dimiliki pesaing.",
    "diagram": "position",
    "fit": "Positioning menentukan bagaimana usaha dikenal di pasar, dan berlaku bertahun-tahun.",
-   "cat": "marketing"
+   "cat": "marketing",
+   "fitA": "Cara usaha dikenal",
+   "whenA": "Dipilih cuma karena harga",
+   "exampleA": "Kemasan ditiru",
+   "trapA": "Keunggulan yang umum"
   },
   {
    "id": "process",
@@ -465,14 +549,18 @@
     "Identify: pilih 5–7 proses inti, misalnya rekrutmen, penjualan, layanan pelanggan, pengiriman, dan keuangan. Setiap proses punya satu pemilik.",
     "Document & Simplify: tulis langkah-langkah utamanya saja, sekitar 7–15 langkah dalam 1–2 halaman. Buang langkah yang tidak perlu sebelum ditulis.",
     "Package: kumpulkan semuanya di satu tempat yang gampang dicari, beri nama yang mudah diingat, dan siapkan untuk dilatihkan.",
-    "Followed by All (FBA) berisi empat putaran yang terus berulang:\n- Latih semua orang yang terlibat.\n- Ukur apakah prosesnya benar-benar dijalankan, misalnya lewat cek acak atau angka di scorecard.\n- Kelola: atasan menegur dan membantu orang yang belum menjalankannya.\n- Perbarui prosesnya setiap kuartal, lalu ulangi lagi dari awal."
+    "Jalankan FBA: Followed by All (FBA) berisi empat putaran yang terus berulang:\n- Latih semua orang yang terlibat.\n- Ukur apakah prosesnya benar-benar dijalankan, misalnya lewat cek acak atau angka di scorecard.\n- Kelola: atasan menegur dan membantu orang yang belum menjalankannya.\n- Perbarui prosesnya setiap kuartal, lalu ulangi lagi dari awal."
    ],
    "case": 104,
    "example": "Direktur menandatangani 40 surat pesanan kecil setiap hari. Solusinya: tulis proses pembelian yang berisi batas nilai, siapa yang menyetujui, dan dokumen apa saja yang dibutuhkan. Latih semua admin dengan proses itu, lalu cek acak sebulan sekali.",
    "trap": "Menulis manual tebal yang tidak dibaca, atau menulis prosedur lalu berhenti di situ. Tanpa putaran latih, ukur, kelola, dan perbarui, prosedur yang sudah ditulis tetap tidak akan dijalankan.",
    "fit": "Cara kerja inti biasanya melintasi beberapa bagian dan berlaku berbulan-bulan, jadi ini kerja manajer. Untuk satu tugas di satu tim, Checklist (Technical) sudah cukup. Pimpinan hanya dibutuhkan di langkah pertama, yaitu komitmen.",
    "diagram": "process",
-   "cat": "operasional"
+   "cat": "operasional",
+   "fitA": "Cara kerja antarbagian",
+   "whenA": "Tiap orang beda cara",
+   "exampleA": "Direktur tanda tangan 40 PO",
+   "trapA": "Manual tebal tak dibaca"
   },
   {
    "id": "measurables",
@@ -483,10 +571,10 @@
    "tool": "Leading indicators: telusuri mundur dari hasil",
    "when": "Orang sibuk tapi tidak ada yang tahu siapa yang berhasil, angka yang dipantau hanya hasil akhir, dan masalah baru ketahuan setelah omzet atau laba turun.",
    "steps": [
-    "Mulai dari hasil yang kamu mau, misalnya omzet, pesanan yang tepat waktu, atau pelanggan yang kembali.",
+    "Mulai dari hasil: Mulai dari hasil yang kamu mau, misalnya omzet, pesanan yang tepat waktu, atau pelanggan yang kembali.",
     "Tanyakan: kegiatan apa yang menghasilkan hasil ini? Lalu tanyakan lagi: apa yang menghasilkan kegiatan itu? Terus telusuri mundur sampai kamu menemukan kegiatan paling dasar yang bisa dikerjakan setiap hari.",
-    "Gambar seluruh rantainya, termasuk bagian yang melewati tim lain. Misalnya, tim pemasaran perlu tahu sumber prospek mana yang paling sering menjadi pembeli di tim penjualan.",
-    "Pilih 1–3 langkah yang paling menentukan di rantai itu. Itulah angka untuk scorecard-nya. Setiap angka punya satu pemilik dan target mingguan, dan disusun bersama orangnya.",
+    "Gambar rantainya: Gambar seluruh rantainya, termasuk bagian yang melewati tim lain. Misalnya, tim pemasaran perlu tahu sumber prospek mana yang paling sering menjadi pembeli di tim penjualan.",
+    "Pilih 1–3 angka: Pilih 1–3 langkah yang paling menentukan di rantai itu. Itulah angka untuk scorecard-nya. Setiap angka punya satu pemilik dan target mingguan, dan disusun bersama orangnya.",
     "Cek hubungannya: kalau angka itu naik, apakah hasil akhirnya ikut naik? Kalau tidak, telusuri lagi dan ganti angkanya."
    ],
    "case": 164,
@@ -494,7 +582,11 @@
    "trap": "Memilih angka yang gampang dihitung, bukan angka yang benar-benar mendorong hasil. Kesalahan lainnya adalah hanya mengukur hasil akhir, sehingga saat angkanya jelek, semuanya sudah terlambat untuk diperbaiki.",
    "fit": "Menetapkan angka untuk setiap orang dan tim adalah kerja manajer, karena menyatukan beberapa orang ke target yang sama. Di level Strategist, yang diukur adalah posisi usaha, yaitu pelanggan dan ketergantungan, bukan angka per orang.",
    "diagram": "measurables",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Satu target bersama",
+   "whenA": "Hanya hasil akhir dipantau",
+   "exampleA": "Hub penyumbang komplain",
+   "trapA": "Angka yang gampang"
   },
   {
    "id": "culture",
@@ -505,18 +597,22 @@
    "tool": "Ritual, Makna, Aturan",
    "when": "Nilai perusahaan sudah ditulis, tapi perilaku sehari-hari tidak berubah dan setiap orang punya standar sendiri.",
    "steps": [
-    "Pilih 3–5 nilai yang benar-benar dipegang, bukan slogan, lalu tulis contoh perilakunya.",
+    "Pilih 3–5 nilai: Pilih 3–5 nilai yang benar-benar dipegang, bukan slogan, lalu tulis contoh perilakunya.",
     "Makna: beri setiap nilai cerita dan simbol yang mudah diingat, lalu sampaikan lewat orang yang dihormati tim, bukan hanya lewat poster.",
     "Ritual: buat kebiasaan rutin yang membuat nilai itu terasa wajar, misalnya apresiasi mingguan, cerita pelanggan di awal rapat, atau cara menyambut karyawan baru.",
     "Aturan: masukkan nilai ke keputusan nyata, seperti rekrutmen, penilaian, promosi, dan teguran. Yang melanggar ditegur, dan yang menjalankan diakui.",
-    "Pimpinan menjadi contoh pertama. Satu pelanggaran oleh atasan yang dibiarkan bisa menghapus semua ritual."
+    "Pimpinan jadi contoh: Pimpinan menjadi contoh pertama. Satu pelanggaran oleh atasan yang dibiarkan bisa menghapus semua ritual."
    ],
    "case": 43,
    "example": "Perusahaan baru saja menemukan kepala area yang menggelembungkan harga selama 2 tahun. Maknanya dirumuskan sebagai \"jujur walau rugi\". Ritualnya berupa laporan pengadaan yang dibuka setiap bulan. Aturannya: pelanggaran integritas berarti keluar, siapa pun orangnya.",
    "trap": "Berhenti di poster dan slogan. Tanpa ritual dan aturan yang ditegakkan, nilai hanya jadi hiasan dinding. Lakukan semuanya secara terbuka, karena tujuannya membentuk kebiasaan bersama, bukan menggiring orang diam-diam.",
    "fit": "Kultur terbentuk selama bertahun-tahun dan menyangkut seluruh usaha, jadi dipegang pemilik dan pimpinan. Manajer menjalankan ritualnya di timnya, tapi makna dan aturannya diputuskan di atas.",
    "diagram": "culture",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Dipegang pimpinan",
+   "whenA": "Nilai tidak dijalankan",
+   "exampleA": "Kasus mark-up",
+   "trapA": "Berhenti di poster"
   },
   {
    "id": "vto",
@@ -529,16 +625,20 @@
    "steps": [
     "Core values: tulis 3–7 sifat yang benar-benar dimiliki orang-orang terbaikmu, lengkap dengan contoh perilakunya.",
     "Core focus: tulis kenapa usaha ini ada selain untuk mencari uang, dan apa yang paling kamu kuasai.",
-    "Target jangka panjang (10 tahun) dan Marketing Strategy: tulis satu sasaran besar yang terukur, siapa pelanggan idealmu, dan 3 hal yang membedakanmu.",
-    "Gambaran 3 tahun dan rencana 1 tahun: tulis angkanya, seperti omzet dan laba, dan seperti apa usahanya nanti. Lalu tulis 3–7 sasaran untuk tahun ini.",
-    "Turunkan semuanya ke prioritas 90 hari (Rocks) dan daftar masalah. Tulis semuanya dalam 2 halaman, bagikan ke seluruh tim, tinjau setiap kuartal, dan perbarui setiap tahun."
+    "Target dan Marketing Strategy: Target jangka panjang (10 tahun) dan Marketing Strategy: tulis satu sasaran besar yang terukur, siapa pelanggan idealmu, dan 3 hal yang membedakanmu.",
+    "Rencana 3 dan 1 tahun: Gambaran 3 tahun dan rencana 1 tahun: tulis angkanya, seperti omzet dan laba, dan seperti apa usahanya nanti. Lalu tulis 3–7 sasaran untuk tahun ini.",
+    "Turunkan ke Rocks: Turunkan semuanya ke prioritas 90 hari (Rocks) dan daftar masalah. Tulis semuanya dalam 2 halaman, bagikan ke seluruh tim, tinjau setiap kuartal, dan perbarui setiap tahun."
    ],
    "case": 98,
    "example": "Sebelum mengubah konsep hotel bisnis menjadi hotel keluarga, isi dulu core focus dan target jangka panjangnya. Kalau jawabannya \"tempat keluarga berlibur di dekat kota\", keputusan soal renovasi, harga, dan pemasaran jadi punya arah.",
    "trap": "Menulis visi yang indah tapi tidak mengubah keputusan apa pun. Kalau visinya tidak bisa diturunkan ke prioritas 90 hari, berarti visi itu belum dipakai.",
    "fit": "Visi menentukan arah usaha selama bertahun-tahun dan menjadi dasar semua prioritas di bawahnya. Manajer memakai hasilnya, yaitu rencana 1 tahun dan Rocks, tapi tidak merumuskannya.",
    "diagram": "vto",
-   "cat": "semua"
+   "cat": "semua",
+   "fitA": "Dasar semua prioritas",
+   "whenA": "Arah tiap pimpinan beda",
+   "exampleA": "Hotel bisnis jadi keluarga",
+   "trapA": "Visi tanpa dampak"
   },
   {
    "id": "fives",
@@ -560,7 +660,11 @@
    "example": "Paket salah kirim karena label tertukar. Di meja packing, label yang belum dipakai dipisahkan dari yang sudah dipakai, satu meja dipakai untuk satu pesanan, dan foto kondisi meja yang benar ditempel di sana.",
    "trap": "Bersih-bersih besar sekali, lalu berantakan lagi. Tanpa langkah rawat dan biasakan, 5S hanya jadi kerja bakti.",
    "fit": "Kerapian area kerja adalah urusan harian satu tim dan bisa langsung dikerjakan sendiri. Kalau masalahnya ada di cara kerja antarbagian, pakai kartu Prosedur (Managerial).",
-   "diagram": "chain:Pilah;Tata;Bersihkan;Rawat;*Biasakan"
+   "diagram": "chain:Pilah;Tata;Bersihkan;Rawat;*Biasakan",
+   "fitA": "Urusan harian satu tim",
+   "whenA": "Barang susah dicari",
+   "exampleA": "Meja packing",
+   "trapA": "Sekali bersih lalu berantakan"
   },
   {
    "id": "kanban",
@@ -572,17 +676,21 @@
    "tool": "Kanban sederhana",
    "when": "Banyak pekerjaan setengah jadi, orang sering lupa pekerjaannya sudah sampai mana, dan semuanya terasa dikerjakan sekaligus.",
    "steps": [
-    "Buat papan dengan tiga kolom: Antre, Dikerjakan, dan Selesai. Papannya bisa di papan tulis atau aplikasi sederhana.",
-    "Tulis setiap pekerjaan di satu kartu, lalu taruh di kolom yang sesuai.",
-    "Batasi jumlah kartu di kolom Dikerjakan, misalnya paling banyak 3 kartu per orang. Selesaikan dulu sebelum mengambil pekerjaan baru.",
-    "Lihat papannya setiap pagi selama 10 menit: apa yang macet, dan kenapa?",
-    "Kartu yang lama diam di satu kolom adalah tanda masalah. Bahas langsung saat itu juga."
+    "Buat papan tiga kolom: Buat papan dengan tiga kolom: Antre, Dikerjakan, dan Selesai. Papannya bisa di papan tulis atau aplikasi sederhana.",
+    "Satu kerjaan satu kartu: Tulis setiap pekerjaan di satu kartu, lalu taruh di kolom yang sesuai.",
+    "Batasi yang dikerjakan: Batasi jumlah kartu di kolom Dikerjakan, misalnya paling banyak 3 kartu per orang. Selesaikan dulu sebelum mengambil pekerjaan baru.",
+    "Lihat papan tiap pagi: Lihat papannya setiap pagi selama 10 menit: apa yang macet, dan kenapa?",
+    "Bahas kartu yang diam: Kartu yang lama diam di satu kolom adalah tanda masalah. Bahas langsung saat itu juga."
    ],
    "case": 173,
    "example": "Admin WhatsApp kewalahan dengan 500 chat sehari. Pesanan dipindahkan ke papan Antre–Diproses–Dikirim, dan setiap admin memproses paling banyak 10 pesanan sekaligus.",
    "trap": "Tidak membatasi kolom Dikerjakan. Akibatnya, papannya hanya jadi daftar panjang, bukan alat untuk menyelesaikan pekerjaan.",
    "fit": "Mengatur alur kerja harian satu tim bisa dilakukan sendiri tanpa rapat. Kalau yang menumpuk adalah prioritas antarbagian selama berbulan-bulan, pakai Rocks 90 hari (Managerial).",
-   "diagram": "cols:Antre;Dikerjakan;Selesai"
+   "diagram": "cols:Antre;Dikerjakan;Selesai",
+   "fitA": "Alur kerja satu tim",
+   "whenA": "Banyak kerjaan setengah jadi",
+   "exampleA": "500 chat sehari",
+   "trapA": "Tanpa batas kolom"
   },
   {
    "id": "sdt",
@@ -597,14 +705,18 @@
     "Lihat: orang baru mengamati karyawan berpengalaman mengerjakan tugas itu, sambil dijelaskan alasannya.",
     "Coba: orang baru mengerjakan sendiri, sambil ditemani dan langsung dikoreksi.",
     "Ajarkan: orang baru menjelaskan ulang ke orang lain. Kalau ia bisa mengajarkannya, berarti ia sudah paham.",
-    "Pakai checklist atau SOP yang sama untuk semua orang baru.",
-    "Catat tugas mana yang sudah lulus tahap \"ajarkan\", supaya jelas kapan ia boleh bekerja sendiri."
+    "Pakai SOP yang sama: Pakai checklist atau SOP yang sama untuk semua orang baru.",
+    "Catat yang sudah lulus: Catat tugas mana yang sudah lulus tahap \"ajarkan\", supaya jelas kapan ia boleh bekerja sendiri."
    ],
    "case": 53,
    "example": "Barista baru salah menakar kopi andalan. Pertama, ia melihat barista senior membuat 5 gelas. Lalu ia membuat sendiri dan mencicipinya bersama seniornya. Setelah itu, ia menjelaskan takarannya ke barista baru berikutnya.",
    "trap": "Berhenti di tahap \"lihat\". Orang baru merasa sudah paham karena sudah melihat, padahal belum pernah mencoba.",
    "fit": "Melatih satu orang untuk satu tugas adalah kerja harian ketua tim atau karyawan senior. Program pengembangan pemimpin untuk banyak orang adalah urusan level di atasnya.",
-   "diagram": "chain:Lihat;Coba;*Ajarkan"
+   "diagram": "chain:Lihat;Coba;*Ajarkan",
+   "fitA": "Melatih satu orang",
+   "whenA": "Orang baru lama bisa",
+   "exampleA": "Barista salah takar",
+   "trapA": "Berhenti di melihat"
   },
   {
    "id": "sbi",
@@ -619,14 +731,18 @@
     "Situasi: sebutkan kapan dan di mana, misalnya \"Senin dan Kamis kemarin pagi…\".",
     "Perilaku: sebutkan apa yang terlihat dan terdengar, bukan tebakan soal sifatnya. Katakan \"Kamu datang jam 07.30\", bukan \"kamu malas\".",
     "Dampak: sebutkan akibatnya, misalnya \"Mobil pelanggan pertama jadi mundur sejam.\"",
-    "Tanyakan maksud atau keadaannya, lalu dengarkan.",
-    "Sepakati satu hal yang akan dilakukan secara berbeda lain kali. Pakai cara yang sama untuk memuji."
+    "Tanya dan dengarkan: Tanyakan maksud atau keadaannya, lalu dengarkan.",
+    "Sepakati perubahan: Sepakati satu hal yang akan dilakukan secara berbeda lain kali. Pakai cara yang sama untuk memuji."
    ],
    "case": 205,
    "example": "Seorang mekanik datang terlambat 30 menit selama dua minggu. Atasannya berkata: \"Senin dan Kamis kemarin kamu datang jam 07.30. Mobil pelanggan pertama jadi mundur sejam, dan pelanggannya harus menunggu. Ada apa?\"",
    "trap": "Menilai sifat orang, misalnya \"kamu malas\", bukan perilakunya. Teguran seperti itu langsung memancing pembelaan diri.",
    "fit": "Teguran untuk satu orang di satu tim adalah urusan harian atasan langsung. Kalau gesekannya terjadi antarbagian, pakai RACI atau IDS (Managerial).",
-   "diagram": "chain:Situasi;Perilaku;*Dampak"
+   "diagram": "chain:Situasi;Perilaku;*Dampak",
+   "fitA": "Teguran atasan langsung",
+   "whenA": "Teguran jadi debat",
+   "exampleA": "Mekanik terlambat",
+   "trapA": "Menilai sifat"
   },
   {
    "id": "cashctl",
@@ -638,17 +754,21 @@
    "tool": "Cek berdua + catatan sisa harian",
    "when": "Kas sering selisih sedikit-sedikit, atau bahan cepat habis tanpa jelas ke mana.",
    "steps": [
-    "Minta dua orang menghitung kas dan stok penting setiap akhir shift, lalu menandatanganinya berdua.",
-    "Catat selisih sekecil apa pun di satu buku atau lembar yang sama.",
-    "Catat bahan yang terbuang setiap hari: apa bahannya, berapa banyak, dan kenapa, misalnya basi, salah buat, atau tumpah.",
+    "Hitung berdua: Minta dua orang menghitung kas dan stok penting setiap akhir shift, lalu menandatanganinya berdua.",
+    "Catat setiap selisih: Catat selisih sekecil apa pun di satu buku atau lembar yang sama.",
+    "Catat bahan terbuang: Catat bahan yang terbuang setiap hari: apa bahannya, berapa banyak, dan kenapa, misalnya basi, salah buat, atau tumpah.",
     "Lihat catatannya setiap minggu: di mana dan kapan selisih atau sisa terbesar terjadi?",
-    "Perbaiki sebab terbesarnya dulu, misalnya takaran, cara menyimpan, atau jumlah belanja."
+    "Perbaiki sebab terbesar: Perbaiki sebab terbesarnya dulu, misalnya takaran, cara menyimpan, atau jumlah belanja."
    ],
    "case": 8,
    "example": "Hampir setiap minggu ada selisih kas kecil. Kepala toko dan kasir lalu menghitung kas berdua setiap tutup shift dan mencatat selisihnya. Dalam sebulan, terlihat bahwa selisihnya selalu terjadi di shift malam.",
    "trap": "Hanya mencatat selisih yang besar. Padahal, polanya justru kelihatan dari selisih kecil yang berulang.",
    "fit": "Uang dan bahan harian dipegang satu tim, dan pengecekannya bisa dimulai hari ini juga. Kalau masalahnya terjadi di banyak toko sekaligus, jadikan sistem dan angka di scorecard (Managerial).",
-   "diagram": "chain:Hitung berdua;Catat selisih;Lihat pola;*Perbaiki"
+   "diagram": "chain:Hitung berdua;Catat selisih;Lihat pola;*Perbaiki",
+   "fitA": "Dimulai hari ini",
+   "whenA": "Kas sering selisih",
+   "exampleA": "Selisih di shift malam",
+   "trapA": "Hanya catat yang besar"
   },
   {
    "id": "complaint",
@@ -660,17 +780,21 @@
    "tool": "Dengarkan, Minta maaf, Selesaikan, Terima kasih",
    "when": "Pelanggan marah di tempat, di telepon, atau di chat, dan karyawan bingung atau malah ikut emosi.",
    "steps": [
-    "Dengarkan sampai selesai tanpa memotong. Ulangi intinya supaya pelanggan tahu bahwa ia didengar.",
-    "Minta maaf atas pengalaman buruknya, tanpa mencari siapa yang salah dulu.",
+    "Dengarkan: Dengarkan sampai selesai tanpa memotong. Ulangi intinya supaya pelanggan tahu bahwa ia didengar.",
+    "Minta maaf: Minta maaf atas pengalaman buruknya, tanpa mencari siapa yang salah dulu.",
     "Selesaikan: tawarkan jalan keluar yang konkret, dan sebutkan kapan masalahnya selesai. Kalau di luar wewenangmu, sebutkan siapa yang akan menghubunginya dan kapan.",
-    "Ucapkan terima kasih karena ia sudah menyampaikan keluhannya. Komplain adalah informasi gratis.",
-    "Catat sebabnya. Kalau sebab yang sama muncul lagi, bawa ke atasan untuk dicari akar masalahnya."
+    "Ucapkan terima kasih: Ucapkan terima kasih karena ia sudah menyampaikan keluhannya. Komplain adalah informasi gratis.",
+    "Catat sebabnya: Catat sebabnya. Kalau sebab yang sama muncul lagi, bawa ke atasan untuk dicari akar masalahnya."
    ],
    "case": 93,
    "example": "Seorang pelanggan menemukan rambut di makanannya dan memberi rating 1 di Google. Balas ulasannya dengan mengakui kesalahan dan meminta maaf, tawarkan menu pengganti dan undangan untuk datang lagi, lalu catat kejadiannya untuk mengecek kebersihan dapur.",
    "trap": "Membela diri atau menjelaskan aturan sebelum pelanggan selesai bicara.",
    "fit": "Komplain dari satu pelanggan biasanya bisa diselesaikan di tempat oleh orang yang melayaninya. Kalau komplainnya sama dan berulang, atau sudah viral, levelnya naik.",
-   "diagram": "chain:Dengarkan;Minta maaf;Selesaikan;*Terima kasih"
+   "diagram": "chain:Dengarkan;Minta maaf;Selesaikan;*Terima kasih",
+   "fitA": "Selesai di tempat",
+   "whenA": "Pelanggan marah",
+   "exampleA": "Rambut di makanan",
+   "trapA": "Membela diri"
   },
   {
    "id": "pipeline",
@@ -682,17 +806,21 @@
    "tool": "Proses penjualan bertahap (pipeline)",
    "when": "Promosi dan pertanyaan ramai, tapi yang benar-benar membeli sedikit, dan tidak jelas di mana bocornya.",
    "steps": [
-    "Tulis tahap-tahap penjualanmu, misalnya bertanya → dihubungi balik → penawaran → negosiasi → bayar.",
-    "Hitung berapa orang yang ada di setiap tahap bulan ini, dan berapa persen yang lolos ke tahap berikutnya.",
-    "Cari tahap dengan kebocoran terbesar, lalu perbaiki tahap itu lebih dulu.",
-    "Hitung mundur dari target. Target omzet dibagi rata-rata nilai transaksi adalah jumlah pembeli yang dibutuhkan. Jumlah itu dibagi persentase yang lolos adalah jumlah calon yang harus didapat.",
-    "Pantau kecepatan membalas. Calon pembeli yang dibalas dalam hitungan menit jauh lebih sering menjadi pembeli."
+    "Tulis tahap penjualan: Tulis tahap-tahap penjualanmu, misalnya bertanya → dihubungi balik → penawaran → negosiasi → bayar.",
+    "Hitung tiap tahap: Hitung berapa orang yang ada di setiap tahap bulan ini, dan berapa persen yang lolos ke tahap berikutnya.",
+    "Perbaiki yang paling bocor: Cari tahap dengan kebocoran terbesar, lalu perbaiki tahap itu lebih dulu.",
+    "Hitung mundur dari target: Hitung mundur dari target. Target omzet dibagi rata-rata nilai transaksi adalah jumlah pembeli yang dibutuhkan. Jumlah itu dibagi persentase yang lolos adalah jumlah calon yang harus didapat.",
+    "Balas lebih cepat: Pantau kecepatan membalas. Calon pembeli yang dibalas dalam hitungan menit jauh lebih sering menjadi pembeli."
    ],
    "case": 38,
    "example": "Biaya iklan per pelanggan naik 25%. Sebelum menambah iklan, cek dulu tahap mana yang bocor. Kalau banyak orang bertanya tapi lama dibalas, perbaiki dulu kecepatan balasan admin.",
    "trap": "Menambah iklan untuk menutupi tahap yang bocor. Kalau bocornya ada di tahap penawaran, calon pembeli dari iklan baru juga ikut bocor.",
    "fit": "Proses penjualan melibatkan marketing, admin, dan tim penjualan, dan hasilnya terasa berbulan-bulan, jadi ini urusan manajer. Memilih pasar mana yang dikejar adalah urusan Strategist (Positioning).",
-   "diagram": "funnel"
+   "diagram": "funnel",
+   "fitA": "Melibatkan beberapa tim",
+   "whenA": "Banyak tanya, sedikit beli",
+   "exampleA": "Biaya iklan naik",
+   "trapA": "Menambal dengan iklan"
   },
   {
    "id": "message",
@@ -704,17 +832,21 @@
    "tool": "StoryBrand + cek SUCCESs",
    "when": "Promosinya sudah banyak, tapi orang tidak paham apa yang kamu jual, atau cepat lupa.",
    "steps": [
-    "Jadikan pelanggan sebagai hero, bukan usahamu: apa satu hal yang ia inginkan?",
-    "Sebutkan masalahnya, termasuk perasaan yang mengganggunya, bukan hanya masalah teknisnya.",
+    "Pelanggan jadi hero: Jadikan pelanggan sebagai hero, bukan usahamu: apa satu hal yang ia inginkan?",
+    "Sebut masalahnya: Sebutkan masalahnya, termasuk perasaan yang mengganggunya, bukan hanya masalah teknisnya.",
     "Jadikan usahamu sebagai guide-nya: tunjukkan bahwa kamu paham masalahnya (empati) dan bisa membantu (bukti).",
-    "Berikan rencana 3 langkah yang jelas dan satu ajakan yang tegas, misalnya \"Pesan sekarang\".",
-    "Gambarkan hasil yang sukses dan apa yang bisa dihindari. Lalu cek pesannya dengan SUCCESs: Simple, Unexpected, Concrete, Credible, Emotional, Stories."
+    "Beri rencana dan ajakan: Berikan rencana 3 langkah yang jelas dan satu ajakan yang tegas, misalnya \"Pesan sekarang\".",
+    "Gambarkan hasilnya: Gambarkan hasil yang sukses dan apa yang bisa dihindari. Lalu cek pesannya dengan SUCCESs: Simple, Unexpected, Concrete, Credible, Emotional, Stories."
    ],
    "case": 74,
    "example": "Sebuah konten viral membuat stok habis dalam 2 hari. Pesan lanjutannya bukan \"maaf, stok habis\", tapi cerita pelanggan yang hasilnya terlihat, ditambah satu ajakan: \"Daftar, kami kabari begitu stoknya datang.\"",
    "trap": "Menjadikan usaha sendiri sebagai hero, misalnya \"kami berpengalaman 20 tahun\". Pelanggan peduli pada masalahnya, bukan pada sejarahmu.",
    "fit": "Menyusun pesan untuk semua saluran promosi adalah kerja manajer marketing dan berlaku berbulan-bulan. Memilih siapa pasarnya dan apa pembedanya adalah urusan Strategist (Positioning).",
-   "diagram": "chain:Hero;Masalah;Guide;Rencana;*Ajakan"
+   "diagram": "chain:Hero;Masalah;Guide;Rencana;*Ajakan",
+   "fitA": "Pesan semua saluran",
+   "whenA": "Promosi tidak nyantol",
+   "exampleA": "Stok habis karena viral",
+   "trapA": "Usaha jadi hero"
   },
   {
    "id": "retention",
@@ -730,13 +862,17 @@
     "Motivasi: beri alasan yang nyata untuk kembali, misalnya layanan lanjutan, poin, atau hasil yang belum selesai.",
     "Kemudahan: buat pembelian ulang semudah mungkin, misalnya pesan ulang dengan sekali klik, data pelanggan yang tersimpan, atau langganan.",
     "Pemicu: ingatkan pelanggan di saat yang pas, misalnya kirim pesan saat stok mereka biasanya habis.",
-    "Ubah satu hal, lalu ukur lagi bulan depan. Yang paling sering kurang biasanya kemudahan dan pemicu, bukan motivasi."
+    "Ubah satu, ukur lagi: Ubah satu hal, lalu ukur lagi bulan depan. Yang paling sering kurang biasanya kemudahan dan pemicu, bukan motivasi."
    ],
    "case": 99,
    "example": "Sepuluh akun kecil berhenti berlangganan karena tidak bisa mengekspor data ke Excel. Itu soal kemudahan, bukan harga. Sebelum fiturnya jadi, kirimkan template ekspor manual, dan ingatkan pelanggan lain yang mirip sebelum mereka ikut pergi.",
    "trap": "Menjawab semuanya dengan diskon. Diskon hanya menambah motivasi, padahal yang sering kurang adalah kemudahan atau pengingat.",
    "fit": "Membuat pelanggan kembali melibatkan layanan, marketing, dan produk, dan hasilnya terlihat berbulan-bulan. Kalau pelanggan pergi karena pasarnya berubah, itu urusan Strategist (Jobs to be Done).",
-   "diagram": "tri:Motivasi;Kemudahan;Pemicu;beli lagi"
+   "diagram": "tri:Motivasi;Kemudahan;Pemicu;beli lagi",
+   "fitA": "Melibatkan banyak tim",
+   "whenA": "Jarang yang beli lagi",
+   "exampleA": "Tidak bisa ekspor Excel",
+   "trapA": "Semua dijawab diskon"
   },
   {
    "id": "onepage",
@@ -749,17 +885,21 @@
    "tool": "1-Page Marketing Plan",
    "when": "Promosi berjalan sendiri-sendiri, misalnya iklan di sini dan unggahan di sana, tanpa alur dari orang yang belum kenal sampai menjadi pelanggan setia.",
    "steps": [
-    "Sebelum, yaitu dari orang yang belum kenal menjadi calon pembeli: tentukan pasar sasaran yang spesifik, pesan yang membedakanmu, dan satu saluran iklan yang dikuasai dulu.",
-    "Selama, yaitu dari calon menjadi pembeli: kumpulkan kontak calon pembeli dengan memberi sesuatu yang berguna, rawat mereka dengan informasi rutin, lalu ajak mereka membeli.",
-    "Sesudah, yaitu dari pembeli menjadi pelanggan setia: beri pengalaman yang mengesankan, naikkan customer lifetime value (beli lagi atau paket yang lebih besar), dan minta referral secara aktif.",
-    "Tulis kesembilan kotak itu dalam satu halaman, dengan angka yang bisa diukur di setiap kotak.",
-    "Perbaiki kotak yang paling lemah dulu, bukan menambah saluran baru."
+    "Sebelum: Sebelum, yaitu dari orang yang belum kenal menjadi calon pembeli: tentukan pasar sasaran yang spesifik, pesan yang membedakanmu, dan satu saluran iklan yang dikuasai dulu.",
+    "Selama: Selama, yaitu dari calon menjadi pembeli: kumpulkan kontak calon pembeli dengan memberi sesuatu yang berguna, rawat mereka dengan informasi rutin, lalu ajak mereka membeli.",
+    "Sesudah: Sesudah, yaitu dari pembeli menjadi pelanggan setia: beri pengalaman yang mengesankan, naikkan customer lifetime value (beli lagi atau paket yang lebih besar), dan minta referral secara aktif.",
+    "Tulis di satu halaman: Tulis kesembilan kotak itu dalam satu halaman, dengan angka yang bisa diukur di setiap kotak.",
+    "Perbaiki kotak terlemah: Perbaiki kotak yang paling lemah dulu, bukan menambah saluran baru."
    ],
    "case": 151,
    "example": "Direktur mau mencoba TikTok Shop dengan anggaran Rp50 juta. Isi dulu kesembilan kotaknya. Kalau kotak \"sesudah\" masih kosong, uji coba itu hanya akan menghasilkan pembeli yang membeli sekali lalu hilang.",
    "trap": "Sibuk di kotak iklan dan melupakan kotak 7–9. Padahal, laba terbesar datang dari pembelian kedua dan referral.",
    "fit": "Menyusun sistem marketing dari awal sampai akhir adalah kerja manajer marketing. Di usaha kecil, owner yang memegangnya, karena ini menyangkut pasar mana yang dikejar.",
-   "diagram": "onepage"
+   "diagram": "onepage",
+   "fitA": "Sistem marketing utuh",
+   "whenA": "Promosi jalan sendiri-sendiri",
+   "exampleA": "Mencoba TikTok Shop",
+   "trapA": "Lupa pembelian kedua"
   },
   {
    "id": "toc",
@@ -781,7 +921,11 @@
    "example": "Satu-satunya lini produksi rusak selama 6 minggu. Lini itulah titik macet seluruh usaha. Setelah perbaikan darurat, keputusan jangka panjangnya adalah menambah kapasitas di titik itu, misalnya dengan lini kedua atau maklon cadangan.",
    "trap": "Menambah kapasitas di semua bagian. Kalau titik macet berhenti satu jam, seluruh usaha ikut kehilangan satu jam. Sebaliknya, menghemat waktu di bagian lain tidak menambah hasil apa-apa.",
    "fit": "Investasi kapasitas dan pengaturan alur seluruh usaha menentukan pertumbuhan selama bertahun-tahun, dan mahal kalau salah. Kalau macetnya hanya di satu tim, cukup diatur dengan Kanban (Technical).",
-   "diagram": "chain:Bahan;*Produksi|(macet);Kemas;Kirim"
+   "diagram": "chain:Bahan;*Produksi|(macet);Kemas;Kirim",
+   "fitA": "Menentukan pertumbuhan",
+   "whenA": "Kapasitas tidak cukup",
+   "exampleA": "Satu lini produksi rusak",
+   "trapA": "Menambah di semua bagian"
   },
   {
    "id": "makebuy",
@@ -794,16 +938,20 @@
    "when": "Kamu sedang menimbang apakah akan memproduksi sendiri, memakai maklon, atau menyerahkan pekerjaan ke vendor.",
    "steps": [
     "Tanyakan dulu: apakah pekerjaan ini sumber keunggulan usahamu? Kalau ya, sebaiknya kamu pegang sendiri.",
-    "Bandingkan biaya penuhnya. Kalau membuat sendiri, hitung bahan, orang, mesin, dan waktu untuk mengurusnya. Kalau memakai vendor, hitung harganya ditambah biaya untuk mengawasinya.",
+    "Bandingkan biaya penuh: Bandingkan biaya penuhnya. Kalau membuat sendiri, hitung bahan, orang, mesin, dan waktu untuk mengurusnya. Kalau memakai vendor, hitung harganya ditambah biaya untuk mengawasinya.",
     "Cek kapasitas dan mutu: apakah kamu punya kapasitas yang menganggur dan sanggup menjaga mutu? Atau apakah vendor lebih mampu?",
     "Cek risiko ketergantungan: kalau vendor berhenti atau menaikkan harga, bisakah kamu pindah? Ingat patokan 20% pendapatan.",
-    "Kalau memakai vendor, tulis kesepakatan soal mutu, waktu, dan apa yang terjadi kalau hasilnya di bawah standar."
+    "Tulis kesepakatan: Kalau memakai vendor, tulis kesepakatan soal mutu, waktu, dan apa yang terjadi kalau hasilnya di bawah standar."
    ],
    "case": 109,
    "example": "Satu-satunya pabrik maklon menaikkan jumlah minimum pesanan jadi 3 kali lipat. Ini saatnya menimbang ulang. Produk andalan mungkin perlu maklon kedua atau diproduksi sendiri, sementara produk kecil tetap di maklon.",
    "trap": "Memutuskan hanya berdasarkan harga per unit. Biaya mengawasi vendor, risiko ketergantungan, dan mutu sering lebih mahal dari selisih harganya.",
    "fit": "Keputusan ini mengikat usaha selama bertahun-tahun, menyangkut mitra kunci, dan mahal untuk dibalikin. Memilih vendor untuk barang rutin yang kecil cukup menjadi urusan manajer.",
-   "diagram": "grid2:Kamu lebih mampu;Vendor lebih mampu;Inti;Bukan inti;*Buat sendiri;Bangun|kemampuan;Bandingkan|biaya;Vendor +|kontrak"
+   "diagram": "grid2:Kamu lebih mampu;Vendor lebih mampu;Inti;Bukan inti;*Buat sendiri;Bangun|kemampuan;Bandingkan|biaya;Vendor +|kontrak",
+   "fitA": "Mengikat bertahun-tahun",
+   "whenA": "Buat sendiri atau vendor",
+   "exampleA": "Minimum pesanan naik",
+   "trapA": "Hanya lihat harga"
   },
   {
    "id": "ownership",
@@ -814,18 +962,22 @@
    "tool": "Extreme Ownership",
    "when": "Target timmu meleset, dan penjelasanmu ke atasan selalu soal anak buah, sistem, atau keadaan.",
    "steps": [
-    "Mulai dengan bertanya ke diri sendiri: apa yang bisa saya lakukan secara berbeda?",
+    "Tanya diri sendiri: Mulai dengan bertanya ke diri sendiri: apa yang bisa saya lakukan secara berbeda?",
     "Cek perintahmu: apakah anak buah benar-benar paham apa yang diminta, dan kenapa?",
     "Cek bekal mereka: apakah alat, waktu, dan pelatihannya sudah cukup?",
-    "Akui bagianmu ke tim dan ke atasan, lalu sampaikan rencana perbaikannya.",
-    "Kalau setelah semua itu masih ada orang yang tidak jalan, barulah bicarakan orangnya dengan cara SBI."
+    "Akui bagianmu: Akui bagianmu ke tim dan ke atasan, lalu sampaikan rencana perbaikannya.",
+    "Baru bicarakan orangnya: Kalau setelah semua itu masih ada orang yang tidak jalan, barulah bicarakan orangnya dengan cara SBI."
    ],
    "case": 278,
    "example": "Target penjualan tim meleset tiga minggu dan supervisornya bilang anak buahnya malas. Sebelum menyalahkan, supervisor mengecek apakah targetnya jelas dan bekal timnya cukup, lalu memperbaiki bagiannya sendiri dulu.",
    "trap": "Menanggung semua kesalahan sampai tidak pernah menegur. Ownership berarti memperbaiki, termasuk menegur kalau memang perlu.",
    "diagram": "chain:Akui;Cek perintah|dan bekal;*Perbaiki",
    "fit": "Sikap ini dimulai dari diri sendiri dan tim kecil yang langsung kamu pimpin, jadi bisa dipraktikkan hari ini juga. Di level Managerial, cek dirimu lebih lengkap dengan checklist Great Boss.",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Mulai dari diri sendiri",
+   "whenA": "Selalu menyalahkan",
+   "exampleA": "Anak buah dibilang malas",
+   "trapA": "Tidak pernah menegur"
   },
   {
    "id": "grow",
@@ -840,14 +992,18 @@
     "Reality: tanyakan apa yang sudah terjadi dan apa yang sudah ia coba.",
     "Options: tanyakan pilihan apa saja yang ada. Tahan dirimu untuk tidak langsung memberi jawaban.",
     "Will: tanyakan pilihan mana yang akan ia jalankan, dan kapan.",
-    "Lain kali, minta ia datang membawa usulan, bukan hanya pertanyaan."
+    "Minta bawa usulan: Lain kali, minta ia datang membawa usulan, bukan hanya pertanyaan."
    ],
    "case": 274,
    "example": "Staf CS baru selalu bertanya ke seniornya, termasuk untuk keluhan yang jawabannya ada di panduan. Seniornya balik bertanya dengan empat pertanyaan GROW, sampai staf baru itu menemukan jawabannya sendiri.",
    "trap": "Bertanya seolah-olah sedang coaching, padahal jawabannya sudah kamu siapkan. Orang cepat merasakannya.",
    "diagram": "chain:Goal;Reality;Options;*Will",
    "fit": "Membimbing satu orang dalam pekerjaan hariannya bisa dilakukan langsung oleh atasan atau senior, tanpa rapat. Untuk melatih tugas baru dari nol, pakai Lihat–Coba–Ajarkan.",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Membimbing satu orang",
+   "whenA": "Selalu minta jawaban",
+   "exampleA": "Staf CS baru",
+   "trapA": "Jawaban sudah disiapkan"
   },
   {
    "id": "huddle",
@@ -858,18 +1014,22 @@
    "tool": "Daily huddle 15 menit",
    "when": "Informasi penting tidak sampai ke semua orang, pekerjaan terlewat saat pergantian shift, atau masalah baru ketahuan siang hari.",
    "steps": [
-    "Kumpul sambil berdiri di awal shift, paling lama 15 menit, di jam dan tempat yang sama setiap hari.",
-    "Setiap orang menjawab tiga hal: apa yang kemarin selesai, apa rencana hari ini, dan apa yang menghambat.",
-    "Lihat bersama satu angka harian, misalnya jumlah pesanan, komplain, atau target produksi.",
-    "Hambatan tidak dibahas panjang di situ. Catat dulu, lalu selesaikan setelahnya bersama orang yang terkait.",
-    "Tutup dengan satu pengingat atau satu pujian."
+    "Kumpul 15 menit: Kumpul sambil berdiri di awal shift, paling lama 15 menit, di jam dan tempat yang sama setiap hari.",
+    "Jawab tiga hal: Setiap orang menjawab tiga hal: apa yang kemarin selesai, apa rencana hari ini, dan apa yang menghambat.",
+    "Lihat satu angka: Lihat bersama satu angka harian, misalnya jumlah pesanan, komplain, atau target produksi.",
+    "Catat hambatan: Hambatan tidak dibahas panjang di situ. Catat dulu, lalu selesaikan setelahnya bersama orang yang terkait.",
+    "Tutup dengan pujian: Tutup dengan satu pengingat atau satu pujian."
    ],
    "case": 276,
    "example": "Shift pagi dan shift siang di dapur katering sering salah paham soal pesanan yang belum selesai. Kepala dapur mengadakan huddle singkat di setiap pergantian shift, dan pesanan yang terlewat berhenti terjadi.",
    "trap": "Huddle berubah menjadi rapat panjang atau ceramah atasan. Kalau lebih dari 15 menit, orang mulai menghindarinya.",
    "diagram": "chain:Kemarin;Hari ini;*Hambatan",
    "fit": "Menyamakan informasi harian satu tim cukup dilakukan di tempat kerja, tanpa rapat formal. Kalau yang perlu disamakan adalah beberapa bagian setiap minggu, pakai Scorecard dan IDS (Managerial).",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Cukup di tempat kerja",
+   "whenA": "Info tidak sampai",
+   "exampleA": "Salah paham antarshift",
+   "trapA": "Jadi rapat panjang"
   },
   {
    "id": "greatboss",
@@ -881,18 +1041,22 @@
    "tool": "Checklist Great Boss (LMA): 5 praktik leadership + 5 praktik manajemen",
    "when": "Kamu sudah mendelegasikan, tapi pekerjaan tetap lambat, hasilnya tidak sesuai harapan, atau timmu selalu menunggu kamu.",
    "steps": [
-    "Untuk setiap anak buah langsung, nilai dirimu dengan jujur: apakah kesepuluh praktik di diagram sudah kamu jalankan?",
-    "Leadership, untuk menyentuh hati:\n- Bawahan sangat mengerti visi perusahaan.\n- Bawahan punya bekal yang cukup: orang, alat, pelatihan, dan waktumu.\n- Willing to delegate: kamu melepas pekerjaannya dan memercayai orangnya.\n- Keputusanmu demi tujuan perusahaan, bukan demi kenyamananmu.\n- Kamu punya waktu rutin untuk berpikir, jauh dari kerja harian.",
-    "Management, untuk menjaga ritme kerja:\n- Setiap orang tahu perannya, prioritasnya, dan angka yang harus dia capai.\n- Porsi komunikasimu lebih banyak mendengar. Kamu membuat orang lain mampu memecahkan masalahnya sendiri lewat pertanyaan-pertanyaan yang menggugah mereka untuk berpikir.\n- Ada rapat rutin dengan ritme yang tetap.\n- Ada obrolan empat mata setiap 90 hari.\n- Pujian dan teguran diberikan secepatnya.",
-    "Pilih 1–2 praktik yang paling lemah, lalu perbaiki dalam 90 hari ke depan.",
-    "Kalau kesepuluh praktik sudah kamu jalankan tapi orangnya tetap tidak jalan, masalahnya mungkin ada di orang dan kursinya. Cek dengan framework [[rprs|Orang tepat di kursi tepat (GWC)]]."
+    "Nilai dirimu: Untuk setiap anak buah langsung, nilai dirimu dengan jujur: apakah kesepuluh praktik di diagram sudah kamu jalankan?",
+    "Leadership: Untuk menyentuh hati:\n- Bawahan sangat mengerti visi perusahaan.\n- Bawahan punya bekal yang cukup: orang, alat, pelatihan, dan waktumu.\n- Willing to delegate: kamu melepas pekerjaannya dan memercayai orangnya.\n- Keputusanmu demi tujuan perusahaan, bukan demi kenyamananmu.\n- Kamu punya waktu rutin untuk berpikir, jauh dari kerja harian.",
+    "Management: Untuk menjaga ritme kerja:\n- Setiap orang tahu perannya, prioritasnya, dan angka yang harus dia capai.\n- Porsi komunikasimu lebih banyak mendengar. Kamu membuat orang lain mampu memecahkan masalahnya sendiri lewat pertanyaan-pertanyaan yang menggugah mereka untuk berpikir.\n- Ada rapat rutin dengan ritme yang tetap.\n- Ada obrolan empat mata setiap 90 hari.\n- Pujian dan teguran diberikan secepatnya.",
+    "Perbaiki 1–2 praktik: Pilih 1–2 praktik yang paling lemah, lalu perbaiki dalam 90 hari ke depan.",
+    "Cek orang dan kursinya: Kalau kesepuluh praktik sudah kamu jalankan tapi orangnya tetap tidak jalan, masalahnya mungkin ada di orang dan kursinya. Cek dengan framework [[rprs|Orang tepat di kursi tepat (GWC)]]."
    ],
    "case": 266,
    "example": "Kepala cabang sudah membagi tugas ke 4 supervisor, tapi target selalu meleset saat ia cuti. Dari checklist, ia melihat dua praktik yang lemah: harapan untuk tiap supervisor belum jelas, dan belum ada rapat rutin. Dua hal itu ia perbaiki dulu.",
    "trap": "Menuntut tanggung jawab sebelum memberi arah dan alat. Akuntabilitas muncul kalau leadership dan manajemen sudah dijalankan, bukan karena diperintah.",
    "diagram": "lma",
    "fit": "Checklist ini untuk orang yang memimpin anak buah langsung, dan hasilnya terasa dalam hitungan bulan, jadi pas di level Managerial. Di level Strategist, pimpinan puncak memakai checklist yang sama untuk tim intinya.",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Untuk atasan langsung",
+   "whenA": "Tim menunggu kamu",
+   "exampleA": "Target meleset saat cuti",
+   "trapA": "Menuntut tanpa memberi"
   },
   {
    "id": "situational",
@@ -903,9 +1067,9 @@
    "tool": "Situational Leadership",
    "when": "Ada anak buah yang merasa terlalu diawasi, dan ada juga yang merasa dibiarkan.",
    "steps": [
-    "Nilai kesiapan orang itu untuk satu tugas tertentu, bukan untuk semua tugas: seberapa mampu, dan seberapa mau.",
+    "Nilai kesiapannya: Nilai kesiapan orang itu untuk satu tugas tertentu, bukan untuk semua tugas: seberapa mampu, dan seberapa mau.",
     "Belum mampu tapi semangat: arahkan. Beri instruksi yang jelas, contohkan, dan cek sering.",
-    "Mulai mampu tapi semangatnya turun: latih. Tetap beri arahan, sambil menambah penjelasan dan dukungan.",
+    "Latih: Mulai mampu tapi semangatnya turun: latih. Tetap beri arahan, sambil menambah penjelasan dan dukungan.",
     "Mampu tapi masih ragu: dukung. Ajak ia memutuskan, dengarkan pendapatnya, dan beri semangat.",
     "Mampu dan mau: delegasikan. Sepakati hasil yang diharapkan, lalu biarkan ia memilih caranya."
    ],
@@ -914,7 +1078,11 @@
    "trap": "Menilai orang sekali untuk semua tugas. Orang yang sudah bisa dilepas di satu tugas mungkin masih perlu diarahkan di tugas baru.",
    "diagram": "chain:Arahkan;Latih;Dukung;*Delegasikan",
    "fit": "Mengatur gaya memimpin untuk beberapa orang selama berbulan-bulan adalah kerja manajer. Tabel kesiapan penerima delegasi di tab Kerangka adalah versi singkatnya.",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Gaya per orang",
+   "whenA": "Ada yang merasa diawasi",
+   "exampleA": "Semua laporan dicek",
+   "trapA": "Menilai sekali untuk semua"
   },
   {
    "id": "hardtalk",
@@ -929,14 +1097,18 @@
     "Share your facts: sebutkan fakta yang bisa dilihat, bukan kesimpulanmu.",
     "Tell your story: sampaikan kesimpulanmu sebagai dugaan, misalnya \"Saya jadi berpikir bahwa…\".",
     "Ask for others' paths: tanyakan bagaimana ia melihat masalah ini, lalu dengarkan sampai selesai.",
-    "Talk tentatively dan Encourage testing: bicara tanpa memaksa, persilakan ia membantah, lalu sepakati siapa melakukan apa dan kapan."
+    "Sepakati langkahnya: Talk tentatively dan Encourage testing: bicara tanpa memaksa, persilakan ia membantah, lalu sepakati siapa melakukan apa dan kapan."
    ],
    "case": 280,
    "example": "Kepala gudang dan kepala sales sudah berbulan-bulan saling kesal soal pesanan mendadak. Kepala gudang mengajak bicara langsung, menyebut faktanya, menyampaikan dugaannya, lalu mendengarkan. Hasilnya, mereka menyepakati batas waktu untuk pesanan mendadak.",
    "trap": "Diam karena takut ribut, lalu meledak setelah kesalnya menumpuk.",
    "diagram": "chain:Fakta;Dugaan;Tanya;*Sepakati",
    "fit": "Di level Managerial, gesekan biasanya terjadi antarbagian atau antarorang yang setara, jadi tidak bisa diselesaikan dengan perintah. Untuk menegur satu anak buah, kartu SBI (Technical) sudah cukup.",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Untuk orang yang setara",
+   "whenA": "Masalah tak dibicarakan",
+   "exampleA": "Gudang vs sales",
+   "trapA": "Diam lalu meledak"
   },
   {
    "id": "safety",
@@ -947,18 +1119,22 @@
    "tool": "Psychological safety",
    "when": "Kesalahan sering disembunyikan, rapat sepi tanpa masukan, dan kabar buruk baru sampai ke atas saat sudah terlambat.",
    "steps": [
-    "Jelaskan bahwa pekerjaan ini penuh ketidakpastian, jadi masalah pasti muncul. Yang dicari adalah laporan yang cepat, bukan orang yang tidak pernah salah.",
-    "Akui kesalahanmu sendiri di depan tim lebih dulu.",
-    "Ajukan pertanyaan terbuka, misalnya \"Apa yang belum kita lihat?\" atau \"Apa yang membuatmu khawatir?\"",
-    "Tanggapi kabar buruk dengan ucapan terima kasih, lalu fokus pada perbaikan. Satu reaksi marah bisa membuat tim diam selama berbulan-bulan.",
-    "Bedakan kesalahan yang jujur dari pelanggaran aturan. Yang pertama dibahas untuk belajar, sedangkan yang kedua tetap ditegur."
+    "Jelaskan masalah itu wajar: Jelaskan bahwa pekerjaan ini penuh ketidakpastian, jadi masalah pasti muncul. Yang dicari adalah laporan yang cepat, bukan orang yang tidak pernah salah.",
+    "Akui kesalahanmu dulu: Akui kesalahanmu sendiri di depan tim lebih dulu.",
+    "Ajukan pertanyaan terbuka: Ajukan pertanyaan terbuka, misalnya \"Apa yang belum kita lihat?\" atau \"Apa yang membuatmu khawatir?\"",
+    "Terima kasih atas kabar buruk: Tanggapi kabar buruk dengan ucapan terima kasih, lalu fokus pada perbaikan. Satu reaksi marah bisa membuat tim diam selama berbulan-bulan.",
+    "Bedakan jujur dan melanggar: Bedakan kesalahan yang jujur dari pelanggaran aturan. Yang pertama dibahas untuk belajar, sedangkan yang kedua tetap ditegur."
    ],
    "case": 270,
    "example": "Di sebuah pabrik, kerusakan mesin selalu baru dilaporkan setelah produksi berhenti, sejak ada operator yang dimarahi karena jujur. Plant manager mulai berterima kasih atas setiap laporan dini, dan laporan pun datang lebih cepat.",
    "trap": "Mengira rasa aman berarti semuanya boleh. Standarnya tetap tinggi; yang dihilangkan hanyalah rasa takut untuk melapor.",
    "diagram": "chain:Atasan|mengaku salah;Tim berani|melapor;*Masalah|ketahuan dini",
    "fit": "Rasa aman di tim terbentuk dari kebiasaan atasan selama berbulan-bulan dan menyangkut beberapa bagian, jadi ini kerja manajer. Kalau masalahnya ada di budaya seluruh perusahaan, pakai kartu Kultur (Strategist).",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Dari kebiasaan atasan",
+   "whenA": "Masalah disembunyikan",
+   "exampleA": "Operator takut melapor",
+   "trapA": "Aman bukan serba boleh"
   },
   {
    "id": "leadpipe",
@@ -970,18 +1146,22 @@
    "tool": "Leadership Pipeline",
    "when": "Orang terbaikmu dipromosikan, tapi ia masih mengerjakan pekerjaan lamanya, timnya tidak berkembang, atau ia kewalahan.",
    "steps": [
-    "Tulis level kepemimpinan di usahamu, misalnya memimpin diri sendiri, memimpin orang, memimpin manajer, dan memimpin usaha.",
-    "Untuk setiap kenaikan level, tulis tiga hal yang berubah: keterampilan yang dibutuhkan, cara membagi waktu, dan pekerjaan apa yang dianggap penting.",
-    "Sebelum dan sesudah promosi, bahas tiga hal itu dengan orangnya. Sebutkan juga pekerjaan apa yang harus ia lepaskan.",
-    "Dampingi ia selama 3–6 bulan pertama: cek waktunya habis untuk apa, dan pekerjaan lama apa yang masih ia pegang.",
-    "Siapkan calon untuk setiap level sebelum dibutuhkan, supaya promosi tidak terburu-buru."
+    "Tulis level pemimpin: Tulis level kepemimpinan di usahamu, misalnya memimpin diri sendiri, memimpin orang, memimpin manajer, dan memimpin usaha.",
+    "Tulis yang berubah: Untuk setiap kenaikan level, tulis tiga hal yang berubah: keterampilan yang dibutuhkan, cara membagi waktu, dan pekerjaan apa yang dianggap penting.",
+    "Bahas saat promosi: Sebelum dan sesudah promosi, bahas tiga hal itu dengan orangnya. Sebutkan juga pekerjaan apa yang harus ia lepaskan.",
+    "Dampingi 3–6 bulan: Dampingi ia selama 3–6 bulan pertama: cek waktunya habis untuk apa, dan pekerjaan lama apa yang masih ia pegang.",
+    "Siapkan calon lebih awal: Siapkan calon untuk setiap level sebelum dibutuhkan, supaya promosi tidak terburu-buru."
    ],
    "case": 158,
    "example": "Perusahaan dengan 300 karyawan mau tumbuh tiga kali lipat, tapi HR hanya merencanakan pelatihan kepemimpinan sehari. Pimpinan mengganti rencananya dengan leadership pipeline: setiap level punya bekal yang jelas, dan calon pemimpin disiapkan sebelum cabang baru dibuka.",
    "trap": "Mempromosikan orang karena ia paling jago di pekerjaan lamanya, lalu membiarkannya belajar sendiri.",
    "diagram": "chain:Memimpin diri;Memimpin orang;Memimpin manajer;*Memimpin usaha",
    "fit": "Merancang leadership pipeline untuk seluruh usaha menentukan apakah usaha bisa tumbuh selama bertahun-tahun, jadi ini urusan pimpinan. Manajer memakainya untuk menyiapkan anak buah yang akan naik level.",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Jalur seluruh usaha",
+   "whenA": "Masih kerja di level lama",
+   "exampleA": "Mau tumbuh 3 kali lipat",
+   "trapA": "Promosi lalu dibiarkan"
   },
   {
    "id": "kotter",
@@ -993,17 +1173,21 @@
    "when": "Keputusan besarnya sudah diambil, misalnya sistem baru, struktur baru, atau konsep baru, tapi orang tetap bekerja dengan cara lama.",
    "steps": [
     "Bangun rasa perlu: tunjukkan dengan data kenapa cara lama tidak bisa dipertahankan. Lalu kumpulkan tim inti yang dihormati dari beberapa bagian.",
-    "Rumuskan gambaran perubahannya dalam satu atau dua kalimat yang mudah diulang, lalu sampaikan terus lewat banyak saluran.",
-    "Singkirkan penghalang, misalnya aturan, sistem, atau atasan yang masih memakai cara lama.",
-    "Cari kemenangan kecil dalam 3–6 bulan pertama, lalu umumkan dan beri penghargaan.",
-    "Jangan terburu-buru menyatakan selesai. Masukkan cara baru ke rekrutmen, penilaian, dan promosi sampai menjadi kebiasaan."
+    "Rumuskan gambarannya: Rumuskan gambaran perubahannya dalam satu atau dua kalimat yang mudah diulang, lalu sampaikan terus lewat banyak saluran.",
+    "Singkirkan penghalang: Singkirkan penghalang, misalnya aturan, sistem, atau atasan yang masih memakai cara lama.",
+    "Rayakan kemenangan kecil: Cari kemenangan kecil dalam 3–6 bulan pertama, lalu umumkan dan beri penghargaan.",
+    "Jadikan kebiasaan: Jangan terburu-buru menyatakan selesai. Masukkan cara baru ke rekrutmen, penilaian, dan promosi sampai menjadi kebiasaan."
    ],
    "case": 272,
    "example": "Enam bulan setelah sistem stok baru diwajibkan di 60 toko, sebagian besar kepala toko kembali ke buku catatan. Direksi berhenti mengulang pelatihan. Mereka menunjukkan angka kerugian dari cara lama, memamerkan toko yang berhasil, dan memasukkan pemakaian sistem ke penilaian kepala toko.",
    "trap": "Mengumumkan perubahan sekali lewat email, lalu menganggap semua orang sudah ikut.",
    "diagram": "chain:Rasa perlu;Gambaran;Singkirkan penghalang;Kemenangan kecil;*Jadi kebiasaan",
    "fit": "Perubahan yang menyangkut seluruh perusahaan dan berlaku bertahun-tahun harus dipimpin dari atas. Untuk perubahan di satu bagian, cukup pakai Rocks 90 hari dan Process (Managerial).",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Dipimpin dari atas",
+   "whenA": "Orang tetap cara lama",
+   "exampleA": "Sistem stok baru",
+   "trapA": "Diumumkan sekali saja"
   },
   {
    "id": "crisis",
@@ -1014,18 +1198,22 @@
    "tool": "Komunikasi krisis: akui, bertindak, kabari rutin",
    "when": "Ada kejadian serius, misalnya pelanggan dirawat, kecelakaan kerja, kebocoran data, atau video viral, dan publik menunggu sikap perusahaan.",
    "steps": [
-    "Dalam beberapa jam pertama, bentuk tim kecil: satu pengambil keputusan, satu juru bicara, serta perwakilan operasional dan legal.",
-    "Utamakan keselamatan orang, lalu kumpulkan fakta. Pisahkan yang sudah pasti dari yang masih dugaan.",
-    "Sampaikan pernyataan pertama dengan cepat: akui kejadiannya, tunjukkan kepedulian, sebutkan langkah yang sedang diambil, dan kapan kabar berikutnya.",
-    "Kabari karyawan sebelum atau bersamaan dengan publik, supaya mereka tidak tahu dari media sosial.",
-    "Beri kabar rutin sesuai janji sampai masalahnya selesai, lalu umumkan perbaikan supaya kejadian yang sama tidak terulang."
+    "Bentuk tim kecil: Dalam beberapa jam pertama, bentuk tim kecil: satu pengambil keputusan, satu juru bicara, serta perwakilan operasional dan legal.",
+    "Utamakan keselamatan: Utamakan keselamatan orang, lalu kumpulkan fakta. Pisahkan yang sudah pasti dari yang masih dugaan.",
+    "Sampaikan pernyataan cepat: Sampaikan pernyataan pertama dengan cepat: akui kejadiannya, tunjukkan kepedulian, sebutkan langkah yang sedang diambil, dan kapan kabar berikutnya.",
+    "Kabari karyawan dulu: Kabari karyawan sebelum atau bersamaan dengan publik, supaya mereka tidak tahu dari media sosial.",
+    "Beri kabar rutin: Beri kabar rutin sesuai janji sampai masalahnya selesai, lalu umumkan perbaikan supaya kejadian yang sama tidak terulang."
    ],
    "case": 94,
    "example": "Dua puluh pelanggan dirawat karena keracunan makanan, dan media lokal memberitakannya. Hari itu juga direksi menyatakan bertanggung jawab, menutup outlet itu untuk diperiksa, menanggung biaya pengobatan, dan berjanji memberi kabar setiap hari.",
    "trap": "Diam menunggu semua fakta lengkap, atau langsung membantah. Kalau perusahaan diam, orang lain yang akan mengisi ceritanya.",
    "diagram": "chain:Tim kecil;Fakta;Pernyataan pertama;*Kabar rutin",
    "fit": "Krisis yang disorot publik menyangkut nama baik, hukum, dan kepercayaan, dan kata-kata yang sudah diucapkan tidak bisa ditarik. Komplain dari satu pelanggan cukup ditangani di tempat dengan kartu Komplain (Technical).",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Kata tak bisa ditarik",
+   "whenA": "Krisis disorot publik",
+   "exampleA": "Pelanggan keracunan",
+   "trapA": "Diam atau membantah"
   },
   {
    "id": "succession",
@@ -1036,18 +1224,22 @@
    "tool": "Succession planning",
    "when": "Kalau satu orang kunci, termasuk owner, tiba-tiba tidak ada, usaha akan goyah.",
    "steps": [
-    "Daftar posisi dan orang yang kalau hilang membuat usaha berhenti atau kehilangan pelanggan besar.",
-    "Untuk setiap posisi, tulis calon penerusnya dan seberapa siap ia: siap sekarang, siap 1–2 tahun lagi, atau belum ada.",
-    "Pindahkan hubungan penting dari nama pribadi ke nama perusahaan, misalnya kontrak, rekening, dan kontak dengan mitra.",
-    "Beri calon penerus tugas nyata secara bertahap, dan perkenalkan ia ke mitra dan pelanggan utama.",
-    "Tinjau rencananya setiap tahun, dan siapkan pengganti sementara untuk keadaan darurat."
+    "Daftar posisi kunci: Daftar posisi dan orang yang kalau hilang membuat usaha berhenti atau kehilangan pelanggan besar.",
+    "Tulis calon penerus: Untuk setiap posisi, tulis calon penerusnya dan seberapa siap ia: siap sekarang, siap 1–2 tahun lagi, atau belum ada.",
+    "Pindahkan hubungan penting: Pindahkan hubungan penting dari nama pribadi ke nama perusahaan, misalnya kontrak, rekening, dan kontak dengan mitra.",
+    "Beri tugas bertahap: Beri calon penerus tugas nyata secara bertahap, dan perkenalkan ia ke mitra dan pelanggan utama.",
+    "Tinjau setiap tahun: Tinjau rencananya setiap tahun, dan siapkan pengganti sementara untuk keadaan darurat."
    ],
    "case": 200,
    "example": "Owner distributor berusia 65 tahun, dan semua hubungan dengan prinsipal atas nama pribadinya. Ia mulai memindahkan kontrak ke nama perusahaan, menunjuk calon penerus, dan mengajaknya ke setiap pertemuan dengan prinsipal.",
    "trap": "Menunda karena merasa masih sehat dan semuanya masih berjalan. Penerus butuh bertahun-tahun untuk siap.",
    "diagram": "chain:Posisi kunci;Calon penerus;Pindahkan hubungan;*Tugas bertahap",
    "fit": "Siapa yang memimpin dan memegang hubungan penting menentukan nasib usaha selama bertahun-tahun. Untuk mengganti sementara satu orang yang cuti, cukup pakai kartu GWC atau RACI (Managerial).",
-   "cat": "sdm"
+   "cat": "sdm",
+   "fitA": "Menentukan nasib usaha",
+   "whenA": "Belum ada penerus",
+   "exampleA": "Owner 65 tahun",
+   "trapA": "Menunda karena masih sehat"
   },
   {
    "id": "fiveways",
@@ -1064,14 +1256,18 @@
     "Buy more: bagaimana caranya membuat orang yang sudah membeli mau membeli lebih banyak, misalnya dengan paket bundling atau produk tambahan?",
     "Buy often: bagaimana caranya membuat orang lebih sering membeli, misalnya dengan membership, kartu stempel, atau langganan?",
     "Affiliate: bagaimana caranya membuat orang lain ikut menjualkan produkmu, misalnya dengan komisi untuk reseller, affiliate, atau pelanggan yang merekomendasikan?",
-    "Tulis 2–3 ide untuk tiap jalur, lalu mulai dari jalur yang paling murah dan paling cepat dicoba."
+    "Mulai dari yang termudah: Tulis 2–3 ide untuk tiap jalur, lalu mulai dari jalur yang paling murah dan paling cepat dicoba."
    ],
    "case": 281,
    "example": "Kedai bakso dengan 3 outlet ingin omzet naik 30%, padahal selama ini hanya mengandalkan diskon. Manajer marketing menulis ide untuk kelima jalur, lalu memulai dari dua yang paling murah: kartu stempel untuk pelanggan tetap dan paket makan siang untuk kantor di sekitar outlet.",
    "trap": "Hanya mengejar pembeli baru lewat iklan, padahal pembeli yang sudah ada lebih murah untuk diajak membeli lagi dan lebih sering.",
    "diagram": "fiveways",
    "fit": "Di level Managerial, kelima jalur dipakai untuk menyusun rencana marketing beberapa bulan ke depan. Di level Strategist, pilihan jalur mana yang dikejar menentukan arah pertumbuhan usaha bertahun-tahun; di usaha kecil, owner yang memegangnya.",
-   "cat": "marketing"
+   "cat": "marketing",
+   "fitA": "Rencana atau arah tumbuh",
+   "whenA": "Bingung mulai dari mana",
+   "exampleA": "Kedai bakso 3 outlet",
+   "trapA": "Hanya cari pembeli baru"
   }
  ],
  "levels": [

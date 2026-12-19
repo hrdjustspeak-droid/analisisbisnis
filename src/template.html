@@ -71,22 +71,22 @@ h2{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:0 0 6px} h3{fo
 .nw{white-space:nowrap}
 .lvlist{margin:0;padding-left:1.1rem}.lvlist li{margin:0 0 4px}
 .tabintro{margin:0 0 12px;color:var(--muted)}
-.jx{margin:12px 0}.jx ul{margin:6px 0 0;padding-left:1.1rem}.jx li{margin:0 0 8px}.jx .okm{color:var(--ok)}.jx .nom{color:var(--no);font-size:.875rem}
+.jx{margin:12px 0}.jx ul{margin:6px 0 0;padding-left:1.1rem}.jx li{margin:0 0 18px}.jx .okm{color:var(--ok)}.jx .nom{color:var(--no);font-size:.875rem}
 .fwbody li .linkbtn{display:inline;min-height:0;padding:0;vertical-align:baseline}
 .fwsub{font-size:var(--gr-sub);color:var(--muted);line-height:1.45;margin:6px 0 0;padding-left:1.1rem}.fwsub li{margin:0 0 4px}
 .ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
 .fsh{display:flex;align-items:center;gap:8px;margin:0 0 4px;color:var(--brand-ink)}.fsh b{color:var(--ink)}
-.fwbody .fsec{margin:14px 0}.fwbody .fsec p,.fwbody .trap p{margin:0}
+.fwbody .fsec{margin:24px 0}.fwbody .fsec p,.fwbody .trap p{margin:0}
 .fwbody .anc{margin:0;font-weight:700}.fwbody .sub,.jx .sub,.howgrid .sub,.lvlist .sub{display:block;font-size:.875rem;color:var(--muted);margin-top:2px;line-height:1.45}
-.stps{margin:4px 0 0;padding-left:1.3rem}.stps>li{margin:0 0 10px}.stps .sl{display:block}
+.stps{margin:6px 0 0;padding-left:1.3rem}.stps>li{margin:0 0 20px}.stps>li:last-child{margin-bottom:0}.stps .sl{display:block}
 .fwarn .fsh{color:var(--no)}
 .fwpick{grid-template-columns:auto minmax(0,1fr) auto}.fwpick .fpi{grid-column:1;grid-row:1/span 2;width:40px;height:40px;border-radius:12px;background:var(--brand-soft);color:var(--brand-ink);display:grid;place-items:center}
 .fwpick .fpi{grid-row:1/3}.fwpick .fpq{grid-column:2;grid-row:1}.fwpick .fpn{grid-column:2;grid-row:2}.fwpick .chev{grid-column:3;grid-row:1/3}
 .vbox .vic{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--card);color:var(--brand-ink);margin:0 0 6px}
 @media(max-width:520px){.vbox{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:start}.vbox .vic{grid-row:1/span 2;margin:0}.vbox b{display:block;margin:0}}
-.howgrid{list-style:none;padding:0;margin:8px 0 14px}.howgrid li{display:grid;grid-template-columns:36px 1fr;gap:10px;align-items:start;margin:0 0 12px}
+.howgrid{list-style:none;padding:0;margin:8px 0 14px}.howgrid li{display:grid;grid-template-columns:36px 1fr;gap:10px;align-items:start;margin:0 0 20px}
 .howgrid .hic,.lvlist .lvdot{width:36px;height:36px;border-radius:10px;background:var(--brand-soft);color:var(--brand-ink);display:grid;place-items:center}
-.lvlist{list-style:none;padding:0}.lvlist li{display:grid;grid-template-columns:16px 1fr;gap:10px;align-items:start;margin:0 0 8px}.lvlist .lvdot{width:12px;height:12px;border-radius:4px;margin-top:5px}
+.lvlist{list-style:none;padding:0}.lvlist li{display:grid;grid-template-columns:16px 1fr;gap:10px;align-items:start;margin:0 0 18px}.lvlist .lvdot{width:12px;height:12px;border-radius:4px;margin-top:5px}
 .lvlist .lvdot.l0{background:var(--op)}.lvlist .lvdot.l1{background:var(--man)}.lvlist .lvdot.l2{background:var(--str)}
 /* golden ratio: frasa utama = 1,618 × teks kecilnya */
 :root{--gr-sub:.8125rem;--gr-anc:calc(var(--gr-sub)*1.618)}
@@ -1275,12 +1275,12 @@ function fwStep(s){ const [head,...items]=String(s).split('\n- ');
   return `<b class="sl">${fwInline(esc(a))}</b>${b?`<span class="sub">${fwInline(esc(b))}</span>`:''}`+(items.length?`<ul class="fwsub">${items.map(i=>`<li>${fwInline(esc(i))}</li>`).join('')}</ul>`:''); }
 function fwBody(c){
   const [f1,f2]=splitFirst(c.fit);
-  const ap=t=>{ const [x,y]=splitFirst(t); return `<p class="anc">${esc(x)}</p>${y?`<p class="sub">${esc(y)}</p>`:''}`; };
-  return `<div class="fwbody"><div class="fwfit"><div class="fsh">${ic('layers')}<b>Kenapa di level ini?</b></div><p class="anc">${esc(f1)}</p>${f2?`<p class="sub">${esc(f2)}</p>`:''}</div>${fwSvg(c.diagram)}
-    <div class="fsec"><div class="fsh">${ic('pin')}<b>Pakai kalau</b></div>${ap(c.when)}</div>
+  const ap=(t,h)=>{ if(h) return `<p class="anc">${esc(h)}</p><p class="sub">${esc(t)}</p>`; const [x,y]=splitFirst(t); return `<p class="anc">${esc(x)}</p>${y?`<p class="sub">${esc(y)}</p>`:''}`; };
+  return `<div class="fwbody"><div class="fwfit"><div class="fsh">${ic('layers')}<b>Kenapa di level ini?</b></div>${ap(c.fit,c.fitA)}</div>${fwSvg(c.diagram)}
+    <div class="fsec"><div class="fsh">${ic('pin')}<b>Pakai kalau</b></div>${ap(c.when,c.whenA)}</div>
     <div class="fsec"><div class="fsh">${ic('steps')}<b>Langkahnya</b></div><ol class="stps">${c.steps.map(s=>`<li>${fwStep(s)}</li>`).join('')}</ol></div>
-    <div class="trap"><div class="fsh">${ic('bulb')}<b>Contoh</b></div>${ap(c.example)}<button class="linkbtn" data-case="${c.case}">Lihat kasus #${c.case} →</button></div>
-    <div class="fsec fwarn"><div class="fsh">${ic('alert')}<b>Biasa terjadi, tapi kurang tepat</b></div>${ap(c.trap)}</div></div>`;
+    <div class="trap"><div class="fsh">${ic('bulb')}<b>Contoh</b></div>${ap(c.example,c.exampleA)}<button class="linkbtn" data-case="${c.case}">Lihat kasus #${c.case} →</button></div>
+    <div class="fsec fwarn"><div class="fsh">${ic('alert')}<b>Biasa terjadi, tapi kurang tepat</b></div>${ap(c.trap,c.trapA)}</div></div>`;
 }
 let fwLvl=null; try{ const v=localStorage.getItem('plm-fw-lvl'); if(v!==null) fwLvl=+v; }catch(e){}
 if(![0,1,2].includes(fwLvl)) fwLvl = [0,1,2].includes(audit.my) ? audit.my : 1;
