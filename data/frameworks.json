@@ -33,7 +33,7 @@
     "Tulis masalahnya: Tulis masalahnya dalam satu kalimat yang spesifik.",
     "Tanya kenapa: Tanyakan kenapa masalah itu terjadi, lalu tulis jawabannya.",
     "Ulangi sampai 5 kali: Tanyakan lagi \"kenapa?\" untuk jawaban itu. Ulangi sampai kira-kira 5 kali.",
-    "Berhenti di sebab nyata: Berhenti saat kamu menemukan sebab yang bisa kamu perbaiki sendiri.",
+    "Temukan akar masalahnya: Berhenti saat kamu menemukan sebab yang bisa kamu perbaiki sendiri.",
     "Perbaiki sebabnya: Perbaiki sebab itu, bukan hanya gejalanya."
    ],
    "case": 56,
@@ -600,7 +600,7 @@
     "Pilih 3–5 nilai: Pilih 3–5 nilai yang benar-benar dipegang, bukan slogan, lalu tulis contoh perilakunya.",
     "Makna: beri setiap nilai cerita dan simbol yang mudah diingat, lalu sampaikan lewat orang yang dihormati tim, bukan hanya lewat poster.",
     "Ritual: buat kebiasaan rutin yang membuat nilai itu terasa wajar, misalnya apresiasi mingguan, cerita pelanggan di awal rapat, atau cara menyambut karyawan baru.",
-    "Aturan: masukkan nilai ke keputusan nyata, seperti rekrutmen, penilaian, promosi, dan teguran. Yang melanggar ditegur, dan yang menjalankan diakui.",
+    "Aturan: masukkan nilai ke keputusan sehari-hari, seperti rekrutmen, penilaian, promosi, dan teguran. Yang melanggar ditegur, dan yang menjalankan diakui.",
     "Pimpinan jadi contoh: Pimpinan menjadi contoh pertama. Satu pelanggaran oleh atasan yang dibiarkan bisa menghapus semua ritual."
    ],
    "case": 43,
@@ -859,7 +859,7 @@
    "when": "Pelanggan baru terus dicari, tapi hanya sedikit yang membeli lagi.",
    "steps": [
     "Hitung dulu: dari pelanggan bulan lalu, berapa yang membeli lagi bulan ini?",
-    "Motivasi: beri alasan yang nyata untuk kembali, misalnya layanan lanjutan, poin, atau hasil yang belum selesai.",
+    "Motivasi: beri alasan yang jelas untuk kembali, misalnya layanan lanjutan, poin, atau hasil yang belum selesai.",
     "Kemudahan: buat pembelian ulang semudah mungkin, misalnya pesan ulang dengan sekali klik, data pelanggan yang tersimpan, atau langganan.",
     "Pemicu: ingatkan pelanggan di saat yang pas, misalnya kirim pesan saat stok mereka biasanya habis.",
     "Ubah satu, ukur lagi: Ubah satu hal, lalu ukur lagi bulan depan. Yang paling sering kurang biasanya kemudahan dan pemicu, bukan motivasi."
@@ -1227,7 +1227,7 @@
     "Daftar posisi kunci: Daftar posisi dan orang yang kalau hilang membuat usaha berhenti atau kehilangan pelanggan besar.",
     "Tulis calon penerus: Untuk setiap posisi, tulis calon penerusnya dan seberapa siap ia: siap sekarang, siap 1–2 tahun lagi, atau belum ada.",
     "Pindahkan hubungan penting: Pindahkan hubungan penting dari nama pribadi ke nama perusahaan, misalnya kontrak, rekening, dan kontak dengan mitra.",
-    "Beri tugas bertahap: Beri calon penerus tugas nyata secara bertahap, dan perkenalkan ia ke mitra dan pelanggan utama.",
+    "Beri tugas bertahap: Beri calon penerus tugas sungguhan secara bertahap, dan perkenalkan ia ke mitra dan pelanggan utama.",
     "Tinjau setiap tahun: Tinjau rencananya setiap tahun, dan siapkan pengganti sementara untuk keadaan darurat."
    ],
    "case": 200,
