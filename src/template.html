@@ -1075,6 +1075,16 @@ function fwSvg(kind){
       st.forEach(([t,n],i)=>{ const w=220-i*46, x=128-w/2, y=14+i*36; g+=`<rect x="${x}" y="${y}" width="${w}" height="30" rx="6" class="${i===3?'bxa':'bx'}"/>`+T(x+w/2,y+20,t,i===3?'ft fb':'ft')+T(282,y+20,String(n),'ft','end'); });
       g+=T(300,166,'mana yang paling bocor?','fts','end')+T(282,8,'orang','fts','end');
       break; }
+    case 'fiveways': {
+      H=212;
+      const cx=160, cy=106, R=78, lab=['Leads','Offer','Buy more','Buy often','Affiliate'];
+      const pt=i=>{ const a=(-90+i*72)*Math.PI/180; return [cx+R*Math.cos(a), cy+R*Math.sin(a)]; };
+      g+=`<circle cx="${cx}" cy="${cy}" r="${R}" class="ring"/>`;
+      for(let i=0;i<5;i++){ const a1=(-90+i*72+25)*Math.PI/180, a2=(-90+i*72+47)*Math.PI/180;
+        g+=P(`M${(cx+R*Math.cos(a1)).toFixed(1)} ${(cy+R*Math.sin(a1)).toFixed(1)}A${R} ${R} 0 0 1 ${(cx+R*Math.cos(a2)).toFixed(1)} ${(cy+R*Math.sin(a2)).toFixed(1)}`); }
+      lab.forEach((t,i)=>{ const [x,y]=pt(i); g+=B(x-38,y-15,76,30,t,false); });
+      g+=`<circle cx="${cx}" cy="${cy}" r="30" class="bxa"/>`+T(cx,cy+4,'Omzet|tumbuh','ft fb');
+      break; }
     case 'lma': {
       H=272;
       [['Leadership|menyentuh hati',['Give clear|direction','Provide the|necessary tools','Willing to|delegate','Act with the|greater good','Take Clarity|Breaks']],['Management|menjaga ritme kerja',['Keep expectations|clear','Communicate|well','Right meeting|pulse','Quarterly|Conversations','Reward and|recognize']]].forEach(([h,cs],c)=>{
