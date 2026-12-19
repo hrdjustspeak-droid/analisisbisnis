@@ -252,6 +252,15 @@ footer{text-align:center;font-size:0.75rem;color:var(--muted);padding:20px}
 @media (pointer:coarse){.editchip{min-height:44px}}
 .editchip[aria-pressed=true]{background:var(--brand-soft);border-color:var(--brand-ink);color:var(--brand-ink);font-weight:600}
 #fwCat{margin:4px 0 4px}
+.fwh{margin:20px 0 8px;font-size:1rem}
+.fwpicks{display:flex;flex-direction:column;gap:8px}
+.fwpick{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 12px;width:100%;min-height:56px;padding:12px 16px;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:var(--sh-1);font:inherit;color:var(--ink);cursor:pointer;transition:transform 100ms ease-out}
+.fwpick:active{transform:scale(.98)}
+.fwpick .fpq{font-weight:700}
+.fwpick .fpn{grid-column:1;font-size:.8125rem;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fwpick .chev{grid-column:2;grid-row:1/span 2;font-size:1.4rem;color:var(--muted)}
+.fwback{margin-top:16px}
+@media (prefers-reduced-motion:reduce){.fwpick:active{transform:none}}
 .filters{flex:1 1 auto}
 .filters>summary{list-style:none;display:inline-flex;align-items:center;gap:6px}
 .filters>summary::-webkit-details-marker{display:none}
@@ -470,17 +479,12 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 <section id="framework">
   <div class="card">
     <h2>Mikirnya pakai apa?</h2>
-    <p class="muted" style="margin:0 0 12px">Sudah tahu levelnya? Pilih levelnya, lalu buka pertanyaan yang sedang kamu hadapi.</p>
+    <p class="muted" style="margin:0 0 12px">Pilih levelnya, lalu pilih pertanyaan atau jenis masalah yang sedang kamu hadapi.</p>
     <div class="seg sm" id="fwLvl" aria-label="Level"><button data-v="0">Technical</button><button data-v="1">Managerial</button><button data-v="2">Strategist</button></div>
     <p class="callout" id="fwIntro" style="margin:12px 0 0" aria-live="polite"></p>
   </div>
-  <h3 style="margin:22px 0 8px">Lima pertanyaan umum</h3>
-  <div id="fwList"></div>
-  <h3 style="margin:26px 0 2px">Masalah khusus per kaki meja</h3>
-  <p class="small muted" style="margin:0 0 6px">Dikelompokkan ke empat kaki meja usaha: Operasional, SDM, Keuangan, Marketing.</p>
-  <div class="chips" id="fwCat" role="group" aria-label="Kaki meja"></div>
-  <div id="fwTopics"></div>
-  <details class="card" style="margin-top:16px"><summary><b>Lihat semua dalam satu tabel</b></summary><div class="scroll" id="fwTable"></div></details>
+  <div id="fwMain"></div>
+  <details class="card" id="fwTableBox" style="margin-top:16px"><summary><b>Lihat semua dalam satu tabel</b></summary><div class="scroll" id="fwTable"></div></details>
 </section>
 
 <!-- REKAP -->
@@ -1179,29 +1183,49 @@ function fwBody(c){
 }
 let fwLvl=null; try{ const v=localStorage.getItem('plm-fw-lvl'); if(v!==null) fwLvl=+v; }catch(e){}
 if(![0,1,2].includes(fwLvl)) fwLvl = [0,1,2].includes(audit.my) ? audit.my : 1;
-let fwCatSel='';
+// menu dulu, kartu setelah dipilih: satu pilihan per layar
+let fwView=null; // null = menu; {type:'q'|'cat', key}
+function fwCardHTML(c,q){ return `<details class="fwcard" id="fw-${c.id}"><summary><div><div class="fq">${esc(q.label)}${c.deleg?' · untuk delegasi':''}</div><div class="fn">${esc(c.name)}</div><div class="fg">${esc(c.tag)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(c)}</details>`; }
+function fwTopicHTML(t){ const other=t.lvls.filter(l=>l!==fwLvl).map(l=>L[l]); return `<details class="fwcard" id="fw-${t.id}"><summary><div>${other.length?`<div class="fq">Juga di level ${other.join(', ')}</div>`:''}<div class="fn">${esc(t.name)}</div><div class="fg">Alat: ${esc(t.tool)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(t)}</details>`; }
+const fwTopicsAt=(cat,l)=>FW.topics.filter(t=>t.cat===cat&&t.lvls.includes(l));
 function fwRender(){
   document.querySelectorAll('#fwLvl button').forEach(b=>{ const on=+b.dataset.v===fwLvl; b.classList.toggle('sel', on); b.classList.toggle('vb', on); });
-  document.getElementById('fwTopics').innerHTML = FW.categories.map(cat=>{
-    const ts=FW.topics.filter(t=>t.cat===cat.key && t.lvls.includes(fwLvl));
-    if(!ts.length && cat.key==='semua') return '';
-    if(fwCatSel && fwCatSel!==cat.key) return '';
-    return `<div class="fwgroup"><h4>${esc(cat.label)}</h4>${ts.length ? ts.map(t=>{ const other=t.lvls.filter(l=>l!==fwLvl).map(l=>L[l]); return `<details class="fwcard" id="fw-${t.id}"><summary><div>${other.length?`<div class="fq">Juga di level ${other.join(', ')}</div>`:''}<div class="fn">${esc(t.name)}</div><div class="fg">Alat: ${esc(t.tool)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(t)}</details>`; }).join('') : `<p class="fwempty">Belum ada kartu untuk ${esc(cat.label)} di level ${L[fwLvl]}.</p>`}</div>`;
-  }).join('');
-  const cats=FW.categories.filter(c=>c.key!=='semua'||FW.topics.some(t=>t.cat==='semua'&&t.lvls.includes(fwLvl)));
-  document.getElementById('fwCat').innerHTML = [`<button class="editchip" data-cat="" aria-pressed="${!fwCatSel}">Semua</button>`].concat(cats.map(c=>{ const n=FW.topics.filter(t=>t.cat===c.key&&t.lvls.includes(fwLvl)).length; return `<button class="editchip" data-cat="${c.key}" aria-pressed="${fwCatSel===c.key}">${esc(c.key==='semua'?'Lintas':c.label)} · ${n}</button>`; })).join('');
   document.getElementById('fwIntro').innerHTML = `<b>${L[fwLvl]}:</b> ${esc(FW.levels[fwLvl])}`;
-  document.getElementById('fwList').innerHTML = FW.questions.flatMap(q=>FW.cards.filter(c=>c.lvl===fwLvl&&c.q===q.key).map(c=>({q,c}))).map(({q,c})=>{ return `<details class="fwcard" id="fw-${c.id}"><summary><div><div class="fq">${esc(q.label)}${c.deleg?' · untuk delegasi':''}</div><div class="fn">${esc(c.name)}</div><div class="fg">${esc(c.tag)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(c)}</details>`; }).join('');
+  const main=document.getElementById('fwMain');
+  document.getElementById('fwTableBox').style.display = fwView ? 'none' : '';
+  if(!fwView){
+    const qs=FW.questions.map(q=>{ const cs=FW.cards.filter(c=>c.lvl===fwLvl&&c.q===q.key); return `<button class="fwpick" data-pick-q="${q.key}"><span class="fpq">${esc(q.label)}</span><span class="fpn">${cs.map(c=>esc(c.name)).join(' · ')}</span><span class="chev" aria-hidden="true">›</span></button>`; }).join('');
+    const cs=FW.categories.map(c=>({c,ts:fwTopicsAt(c.key,fwLvl)})).filter(o=>o.ts.length).map(({c,ts})=>`<button class="fwpick" data-pick-cat="${c.key}"><span class="fpq">${esc(c.label)} <span class="muted small">· ${ts.length}</span></span><span class="fpn">${ts.map(t=>esc(t.name)).join(' · ')}</span><span class="chev" aria-hidden="true">›</span></button>`).join('');
+    main.innerHTML=`<h3 class="fwh">Pertanyaan yang sedang kamu hadapi</h3><div class="fwpicks">${qs}</div><h3 class="fwh">Atau jenis masalahnya</h3><div class="fwpicks">${cs}</div>`;
+    return;
+  }
+  let title, items;
+  if(fwView.type==='q'){ const q=FW.questions.find(x=>x.key===fwView.key); title=q.label; items=FW.cards.filter(c=>c.lvl===fwLvl&&c.q===q.key).map(c=>fwCardHTML(c,q)); }
+  else { const cat=FW.categories.find(x=>x.key===fwView.key); title=cat.label; items=fwTopicsAt(cat.key,fwLvl).map(fwTopicHTML); }
+  main.innerHTML=`<button class="btn fwback" id="fwBack">← Semua pilihan</button><h3 class="fwh" id="fwViewTitle" tabindex="-1">${esc(title)} <span class="muted small">· ${L[fwLvl]}</span></h3>${items.join('')||`<p class="fwempty">Belum ada kartu untuk ini di level ${L[fwLvl]}.</p>`}`;
+  if(items.length===1) main.querySelector('details.fwcard').open=true;
 }
+function fwGo(view){
+  fwView=view; fwRender();
+  const top=document.getElementById('framework').getBoundingClientRect().top+scrollY-8;
+  window.scrollTo({top, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+  const f = view ? document.getElementById('fwViewTitle') : document.querySelector('#fwMain .fwpick');
+  if(f) f.focus({preventScroll:true});
+}
+document.getElementById('fwMain').addEventListener('click',e=>{
+  const q=e.target.closest('[data-pick-q]'), c=e.target.closest('[data-pick-cat]');
+  if(q) fwGo({type:'q', key:q.dataset.pickQ});
+  else if(c) fwGo({type:'cat', key:c.dataset.pickCat});
+  else if(e.target.closest('#fwBack')) fwGo(null);
+});
 document.getElementById('fwTable').innerHTML = `<p class="small"><b>Lima pertanyaan umum</b></p><table class="fwtable"><tr><th></th>${L.map(l=>`<th>${l}</th>`).join('')}</tr>${FW.questions.map(q=>`<tr><td><b>${esc(q.label)}</b></td>${[0,1,2].map(l=>`<td>${FW.cards.filter(c=>c.lvl===l&&c.q===q.key).map(c=>`<button class="linkbtn" data-fw="${c.id}">${esc(c.name)}</button>`).join('<br>')}</td>`).join('')}</tr>`).join('')}</table>`+`<p class="small" style="margin-top:14px"><b>Masalah khusus per kaki meja</b></p><table class="fwtable"><tr><th></th>${L.map(l=>`<th>${l}</th>`).join('')}</tr>${FW.categories.map(cat=>`<tr><td><b>${esc(cat.label)}</b></td>${[0,1,2].map(l=>{ const ts=FW.topics.filter(t=>t.cat===cat.key&&t.lvls.includes(l)); return `<td>${ts.length?ts.map(t=>`<button class="linkbtn" data-fw="${t.id}" data-lvl="${l}">${esc(t.name)}</button>`).join('<br>'):'<span class="muted">–</span>'}</td>`; }).join('')}</tr>`).join('')}</table>`;
 document.querySelectorAll('#fwLvl button').forEach(b=>b.onclick=()=>{ fwLvl=+b.dataset.v; try{ localStorage.setItem('plm-fw-lvl', fwLvl); }catch(e){} fwRender(); });
 fwRender();
-document.getElementById('fwCat').addEventListener('click',e=>{ const b=e.target.closest('[data-cat]'); if(!b) return; fwCatSel=b.dataset.cat; fwRender(); });
 function openFw(id){
   const c=FW.cards.find(x=>x.id===id), t=FW.topics.find(x=>x.id===id);
-  if(c && c.lvl!==fwLvl){ fwLvl=c.lvl; fwRender(); }
-  if(t && !t.lvls.includes(fwLvl)){ fwLvl=t.lvls[0]; fwRender(); }
-  if(t && fwCatSel && fwCatSel!==t.cat){ fwCatSel=''; fwRender(); }
+  if(c){ fwLvl=c.lvl; fwView={type:'q', key:c.q}; }
+  if(t){ if(!t.lvls.includes(fwLvl)) fwLvl=t.lvls[0]; fwView={type:'cat', key:t.cat}; }
+  fwRender();
   show('framework');
   const d=document.getElementById('fw-'+id); if(!d) return;
   d.open=true;
