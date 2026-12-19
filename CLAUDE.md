@@ -54,6 +54,8 @@ Jalankan `python3 scripts/build.py` setiap kali data atau template berubah. Kasu
 
 - Revisi dari komentar pemilik (Des 2026): label "Jebakan" di kartu Framework diganti "Biasa terjadi, tapi kurang tepat" (di Latihan tetap "Jebakan", karena artinya petunjuk yang menipu); "Alat:" diganti "Framework:"; Great Boss memakai header "Leadership: menyentuh hati" dan "Management: menjaga ritme kerja", poin "Willing to delegate", dan langkahnya berupa butir (langkah dengan baris "\n- " ditampilkan sebagai sub-butir oleh `fwStep`; token `[[id|teks]]` menjadi tautan ke kartu lain lewat `fwInline`); V/TO memakai Core values, Core focus, Target jangka panjang, Marketing Strategy, dan Disiplin eksekusi; Pre-mortem diberi penjelasan dalam kurung di judul kartu; diagram JTBD diganti menjadi dorongan pindah vs penahan; Strategy Canvas memakai label "Nyaman" (bukan "Nugas"). Kartu baru 5 Ways (Leads, Offer, Buy more, Buy often, Affiliate; rumusan pemilik) di Marketing, Managerial dan Strategist, dengan kasus #281–282.
 
+- Aturan tetap dari pemilik (Des 2026): framework yang masuk ke tab Framework harus doable dan tangible, yaitu punya langkah yang bisa langsung dijalankan dan hasil yang bisa dilihat. Prinsip yang hanya normatif tidak dimasukkan, contohnya 21 Irrefutable Laws of Leadership (Maxwell). Kalau sebuah buku berisi prinsip, ambil hanya bagian yang bisa dijadikan langkah, dan jangan menambah kartu yang tumpang tindih dengan kartu yang sudah ada.
+
 ## Ide lanjutan
 
 - Tahap 2 tab Framework: lembar kerja interaktif (isi 5 Whys, RACI, Scorecard langsung di halaman lalu salin).
