@@ -73,11 +73,11 @@ h2{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:0 0 6px} h3{fo
 .tabintro{margin:0 0 12px;color:var(--muted)}
 .jx{margin:12px 0}.jx ul{margin:6px 0 0;padding-left:1.1rem}.jx li{margin:0 0 8px}.jx .okm{color:var(--ok)}.jx .nom{color:var(--no);font-size:.875rem}
 .fwbody li .linkbtn{display:inline;min-height:0;padding:0;vertical-align:baseline}
-.fwsub{margin:6px 0 0;padding-left:1.1rem}.fwsub li{margin:0 0 4px}
+.fwsub{font-size:var(--gr-sub);color:var(--muted);line-height:1.45;margin:6px 0 0;padding-left:1.1rem}.fwsub li{margin:0 0 4px}
 .ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
 .fsh{display:flex;align-items:center;gap:8px;margin:0 0 4px;color:var(--brand-ink)}.fsh b{color:var(--ink)}
 .fwbody .fsec{margin:14px 0}.fwbody .fsec p,.fwbody .trap p{margin:0}
-.fwbody .anc{margin:0;font-weight:600}.fwbody .sub,.jx .sub,.howgrid .sub,.lvlist .sub{display:block;font-size:.875rem;color:var(--muted);margin-top:2px;line-height:1.45}
+.fwbody .anc{margin:0;font-weight:700}.fwbody .sub,.jx .sub,.howgrid .sub,.lvlist .sub{display:block;font-size:.875rem;color:var(--muted);margin-top:2px;line-height:1.45}
 .stps{margin:4px 0 0;padding-left:1.3rem}.stps>li{margin:0 0 10px}.stps .sl{display:block}
 .fwarn .fsh{color:var(--no)}
 .fwpick{grid-template-columns:auto minmax(0,1fr) auto}.fwpick .fpi{grid-column:1;grid-row:1/span 2;width:40px;height:40px;border-radius:12px;background:var(--brand-soft);color:var(--brand-ink);display:grid;place-items:center}
@@ -91,7 +91,7 @@ h2{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:0 0 6px} h3{fo
 /* golden ratio: frasa utama = 1,618 × teks kecilnya */
 :root{--gr-sub:.8125rem;--gr-anc:calc(var(--gr-sub)*1.618)}
 .fwbody .sub,.jx .sub,.howgrid .sub,.lvlist .sub,.vbox .small{font-size:var(--gr-sub)!important;line-height:1.45}
-.fwbody .anc,.stps .sl,.howgrid li b,.lvlist li b,.jx li>b,.vbox b{font-size:var(--gr-anc);line-height:1.3;letter-spacing:-.01em}
+.fwbody .anc,.stps .sl,.howgrid li b,.lvlist li b,.jx li>b,.vbox b{font-size:var(--gr-anc);line-height:1.3;letter-spacing:-.01em;font-weight:700}
 .hero-sub{font-size:1.0625rem}.hero-h{font-size:calc(1.0625rem*1.618)}
 @media(max-width:520px){.card{padding:22px 20px}}
 .stepn{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-ink);font-size:.875rem;font-weight:700;margin-right:10px;vertical-align:2px}
@@ -1268,16 +1268,16 @@ function fwFor(lvl,key){ return FW.cards.find(c=>c.lvl===lvl&&c.q===key&&!c.dele
 function fwDeleg(lvl){ return FW.cards.find(c=>c.lvl===lvl&&c.deleg) || fwFor(lvl,'peran'); }
 const fwInline=t=>t.replace(/\[\[(\w+)\|([^\]]+)\]\]/g,(m,id,lab)=>{ const x=fwItem(id); const l=x?(x.lvl!=null?x.lvl:x.lvls[0]):''; return `<button class="linkbtn" data-fw="${id}" data-lvl="${l}">${lab}</button>`; });
 function fwStep(s){ const [head,...items]=String(s).split('\n- ');
-  let h; const m=head.match(/^([^:]{2,48}):\s+(.+)$/s);
-  if(m && m[1].split(' ').length<=6) h=`<b class="sl">${fwInline(esc(m[1]))}</b><span class="sub">${fwInline(esc(m[2].charAt(0).toUpperCase()+m[2].slice(1)))}</span>`;
-  else if(head.length>110){ const [a,b]=splitFirst(head); h=`<b class="sl">${fwInline(esc(a))}</b>${b?`<span class="sub">${fwInline(esc(b))}</span>`:''}`; }
-  else h=fwInline(esc(head));
-  return h+(items.length?`<ul class="fwsub">${items.map(i=>`<li>${fwInline(esc(i))}</li>`).join('')}</ul>`:''); }
+  const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
+  let a=head, b=''; const m=head.match(/^([^:]{2,48}):\s+(.+)$/s);
+  if(m && m[1].split(' ').length<=6){ a=m[1]; b=cap(m[2]); }
+  else { const [x,y]=splitFirst(head); if(y){ a=x; b=y; } }
+  return `<b class="sl">${fwInline(esc(a))}</b>${b?`<span class="sub">${fwInline(esc(b))}</span>`:''}`+(items.length?`<ul class="fwsub">${items.map(i=>`<li>${fwInline(esc(i))}</li>`).join('')}</ul>`:''); }
 function fwBody(c){
   const [f1,f2]=splitFirst(c.fit);
   const ap=t=>{ const [x,y]=splitFirst(t); return `<p class="anc">${esc(x)}</p>${y?`<p class="sub">${esc(y)}</p>`:''}`; };
   return `<div class="fwbody"><div class="fwfit"><div class="fsh">${ic('layers')}<b>Kenapa di level ini?</b></div><p class="anc">${esc(f1)}</p>${f2?`<p class="sub">${esc(f2)}</p>`:''}</div>${fwSvg(c.diagram)}
-    <div class="fsec"><div class="fsh">${ic('pin')}<b>Pakai kalau</b></div><p>${esc(c.when)}</p></div>
+    <div class="fsec"><div class="fsh">${ic('pin')}<b>Pakai kalau</b></div>${ap(c.when)}</div>
     <div class="fsec"><div class="fsh">${ic('steps')}<b>Langkahnya</b></div><ol class="stps">${c.steps.map(s=>`<li>${fwStep(s)}</li>`).join('')}</ol></div>
     <div class="trap"><div class="fsh">${ic('bulb')}<b>Contoh</b></div>${ap(c.example)}<button class="linkbtn" data-case="${c.case}">Lihat kasus #${c.case} →</button></div>
     <div class="fsec fwarn"><div class="fsh">${ic('alert')}<b>Biasa terjadi, tapi kurang tepat</b></div>${ap(c.trap)}</div></div>`;
