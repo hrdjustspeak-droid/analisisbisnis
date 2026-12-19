@@ -666,7 +666,7 @@ function check(){
     ['h','b','r'].map(k=>pill(res[k], `${PN[k]}: ${OPT[k][cur[k]]}`)).join('');
   document.getElementById('trap').textContent=cur.trap;
   document.getElementById('why').textContent=cur.why;
-  { const fc=fwFor(cur.lvl, cur.rep?'sebab':'putuskan'); document.getElementById('fwHint').innerHTML = fc ? `<div class="small" style="margin-top:8px">Alat untuk menyelesaikannya: <button class="linkbtn" data-fw="${fc.id}">${esc(fc.name)}</button></div>` : ''; }
+  { const fc=(cur.fw && fwItem(cur.fw)) || fwFor(cur.lvl, cur.rep?'sebab':'putuskan'); document.getElementById('fwHint').innerHTML = fc ? `<div class="small" style="margin-top:8px">Alat untuk menyelesaikannya: <button class="linkbtn" data-fw="${fc.id}" data-lvl="${cur.lvl}">${esc(fc.tool||fc.name)}</button></div>` : ''; }
   document.getElementById('repNote').textContent = cur.rep ? 'Masalah ini muncul terus. Pikirkan juga: aturan apa yang bisa dibikin supaya tidak terulang?' : '';
   document.getElementById('reveal').classList.add('on');
   document.getElementById('check').style.display='none'; document.getElementById('next').style.display='';
@@ -1176,6 +1176,7 @@ function fwSvg(kind){
   }
   return `<svg class="fwd" viewBox="0 0 320 ${H}" aria-hidden="true">${mk}${g}</svg>`;
 }
+const fwItem=id=>FW.cards.find(x=>x.id===id)||FW.topics.find(x=>x.id===id);
 function fwFor(lvl,key){ return FW.cards.find(c=>c.lvl===lvl&&c.q===key&&!c.deleg); }
 function fwDeleg(lvl){ return FW.cards.find(c=>c.lvl===lvl&&c.deleg) || fwFor(lvl,'peran'); }
 function fwBody(c){

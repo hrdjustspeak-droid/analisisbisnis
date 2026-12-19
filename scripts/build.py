@@ -10,6 +10,12 @@ for i, c in enumerate(cases, 1):
 (root/'data/cases.json').write_text(json.dumps(cases, ensure_ascii=False, indent=1), encoding='utf-8')
 fw = json.loads((root/'data/frameworks.json').read_text(encoding='utf-8'))
 ids = {c['id'] for c in cases}
+fwlv = {c['id']: [c['lvl']] for c in fw['cards']}
+fwlv.update({t['id']: t['lvls'] for t in fw['topics']})
+for c in cases:
+    if 'fw' in c:
+        assert c['fw'] in fwlv, f"kasus #{c['id']}: framework {c['fw']} tidak ada"
+        assert max(c['h'], c['b'], c['r']) in fwlv[c['fw']], f"kasus #{c['id']}: framework {c['fw']} tidak untuk level kasus ini"
 for c in fw['cards'] + fw['topics']:
     assert c['case'] in ids, f"framework {c['id']}: kasus #{c['case']} tidak ada"
 html = (root/'src/template.html').read_text(encoding='utf-8').replace('/*__DATA__*/[]', json.dumps(cases, ensure_ascii=False)).replace('/*__FW__*/{}', json.dumps(fw, ensure_ascii=False))
