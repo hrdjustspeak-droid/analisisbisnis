@@ -97,6 +97,7 @@ h2{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:0 0 6px} h3{fo
 .fwbody .anc,.stps .sl,.howgrid li b,.lvlist li b,.jx li>b,.vbox b{font-size:var(--gr-anc);line-height:1.3;letter-spacing:-.01em;font-weight:700}
 .hero-sub{font-size:1.0625rem}.hero-h{font-size:calc(1.0625rem*1.618)}
 @media(max-width:520px){.card{padding:22px 20px}}
+.note{font-size:var(--gr-sub);font-style:italic;color:var(--muted);line-height:1.5}
 .stepn{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-ink);font-size:.875rem;font-weight:700;margin-right:10px;vertical-align:2px}
 .qgrid{display:grid;gap:6px}
 .krow{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:6px;align-items:stretch}
@@ -151,7 +152,7 @@ select{-webkit-appearance:none;appearance:none;padding-right:42px;background-ima
 .qrow{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
 @media(max-width:600px){.qrow{grid-template-columns:1fr}}
 .qrow .lab b{display:block}
-.qrow .lab span{font-size:0.8125rem;color:var(--muted)}
+.qrow .lab span{font-size:var(--gr-sub);font-style:italic;color:var(--muted);line-height:1.45}
 .seg{display:flex;gap:6px;flex-wrap:wrap}
 .seg button{flex:1;min-width:92px;font:600 0.875rem var(--font);color:var(--ink);padding:9px 8px;border-radius:12px;border:1.5px solid var(--ctl-line);background:var(--card);cursor:pointer;min-height:44px}
 .seg button.sel.v0,.seg button.sel[data-v="0"]{background:var(--op-soft);border-color:var(--op)}
@@ -375,7 +376,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
       <div class="krow" role="row"><span role="rowheader" class="qq">Siapa saja yang terdampak?</span><span role="cell" class="c0">Satu tim saja</span><span role="cell" class="c1">Beberapa bagian</span><span role="cell" class="c2">Seluruh perusahaan &amp; pihak luar</span></div>
       <div class="krow" role="row"><span role="rowheader" class="qq">Kalau keputusannya salah, bisa dibalikin?</span><span role="cell" class="c0">Bisa, gampang</span><span role="cell" class="c1">Bisa, tapi repot</span><span role="cell" class="c2">Susah atau mahal</span></div>
     </div>
-    <p class="small muted" style="margin:12px 0 0">Pihak luar = pelanggan besar, mitra, investor, atau pemerintah. Termasuk juga kalau nasib usaha ikut dipertaruhkan. Susah = mahal, butuh waktu lama, atau jadi patokan untuk keputusan berikutnya.</p>
+    <p class="note" style="margin:12px 0 0">Pihak luar = pelanggan besar, mitra, investor, atau pemerintah. Termasuk juga kalau nasib usaha ikut dipertaruhkan. Susah = mahal, butuh waktu lama, atau jadi patokan untuk keputusan berikutnya.</p>
     <p class="small" style="margin:8px 0 0"><b>Patokan cepat:</b> kalau usahamu bergantung pada satu pelanggan, mitra, atau orang yang membawa lebih dari 20% pendapatan, masalah itu sudah urusan Strategist.</p>
   </div>
 
@@ -385,7 +386,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div class="mapwrap" id="mapKerangka"></div>
     <p style="margin:0"><span class="dot num" style="width:1.4rem;height:1.4rem">A</span>Ada barang retur biasa. Cukup satu tim yang mengurus, dan cepat beres. Levelnya Technical.</p>
     <p style="margin:6px 0 0"><span class="dot num" style="width:1.4rem;height:1.4rem">B</span>Produknya ternyata cacat, dan videonya mulai viral. Yang terdampak sudah pihak luar, jadi masalah yang sama pindah ke Strategist.</p>
-    <p class="small muted" style="margin:8px 0 0">Sumbu tegak memakai jawaban yang lebih tinggi antara pertanyaan 1 dan pertanyaan 3.</p>
+    <p class="note" style="margin:8px 0 0">Sumbu tegak memakai jawaban yang lebih tinggi antara pertanyaan 1 dan pertanyaan 3.</p>
   </div>
 
   <div class="card">
