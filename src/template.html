@@ -61,6 +61,15 @@ h2{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:0 0 6px} h3{fo
 .principle{font-size:1.3125rem;line-height:1.3;font-weight:600;letter-spacing:-.015em}
 .principle em{font-style:normal;color:var(--brand-ink);background:var(--brand-soft);padding:0 4px;border-radius:4px}
 /* parameter grid */
+.hero-h{font-size:1.625rem;line-height:1.2;letter-spacing:-.02em;margin:0 0 10px}
+.hero-sub{font-size:1.0625rem;line-height:1.5;margin:0 0 8px}
+.howto{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}
+.howto>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:6px}
+.howto ol{margin:6px 0 14px;padding-left:1.3rem}.howto ol li{margin:0 0 8px}
+.howto .linkbtn{display:inline;min-height:0;padding:0;margin:0;font:inherit;vertical-align:baseline}
+.nw{white-space:nowrap}
+.lvlist{margin:0;padding-left:1.1rem}.lvlist li{margin:0 0 4px}
+.tabintro{margin:0 0 12px;color:var(--muted)}
 .stepn{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-ink);font-size:.875rem;font-weight:700;margin-right:10px;vertical-align:2px}
 .qgrid{display:grid;gap:6px}
 .krow{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:6px;align-items:stretch}
@@ -300,10 +309,33 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 <main class="wrap">
 <!-- KERANGKA -->
 <section id="kerangka" class="on">
+  <div class="card hero">
+    <h2 class="hero-h">Selesaikan masalah di level yang tepat.</h2>
+    <p class="hero-sub">Alat ini membantumu menilai level sebuah masalah dengan 3 pertanyaan. Dari situ kamu tahu siapa yang seharusnya menyelesaikannya: kamu sendiri, anak buahmu, atau atasanmu.</p>
+    <p class="muted small" style="margin:0">Dibuat untuk owner, direktur, manajer, dan supervisor yang ingin waktunya habis untuk pekerjaan yang memang tugasnya.</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><button class="btn primary" data-go="latihan">Mulai latihan →</button><button class="btn" data-go="audit">Cek masalahku sendiri</button></div>
+    <details class="howto" id="howTo">
+      <summary><b>Cara pakai</b> <span class="muted small">· baca 1 menit</span></summary>
+      <ol>
+        <li><b>Pahami caranya di bawah ini.</b> Jawab 3 pertanyaan tentang masalahmu, ambil jawaban yang paling tinggi, lalu bandingkan dengan posisimu.</li>
+        <li><b>Latih matamu di tab <span class="nw"><button class="linkbtn" data-go="latihan">Latihan</button>.</span></b> Ada 280 kasus dari berbagai industri. Kamu menebak level dan tindakannya, lalu melihat kunci jawaban, jebakannya, dan alasannya.</li>
+        <li><b>Terapkan di tab <span class="nw"><button class="linkbtn" data-go="audit">Cek Diri</button>.</span></b> Tulis masalah yang paling menyita waktumu minggu ini, nilai satu per satu, lalu lihat berapa banyak waktumu yang terpakai di level yang salah.</li>
+        <li><b>Selesaikan dengan tab <span class="nw"><button class="linkbtn" data-go="framework">Framework</button>.</span></b> Setelah tahu levelnya, pilih alat berpikir yang cocok untuk menyelesaikan masalah itu.</li>
+        <li><b>Pantau kemajuanmu di tab <span class="nw"><button class="linkbtn" data-go="rekap">Rekap</button>.</span></b> Lihat seberapa tepat penilaianmu dan kebiasaanmu saat menilai.</li>
+      </ol>
+      <p class="small" style="margin:0 0 6px"><b>Tiga level masalah:</b></p>
+      <ul class="small lvlist">
+        <li><b>Technical</b>: urusan harian satu tim. Dampaknya hitungan hari atau minggu, dan gampang dibalikin.</li>
+        <li><b>Managerial</b>: urusan yang melibatkan beberapa bagian. Dampaknya terasa berbulan-bulan.</li>
+        <li><b>Strategist</b>: urusan arah usaha. Dampaknya bertahun-tahun, menyangkut pihak luar atau nasib usaha, dan susah dibalikin.</li>
+      </ul>
+      <p class="small muted" style="margin:8px 0 0">Tidak perlu akun. Jawaban dan catatanmu hanya tersimpan di browser yang sedang kamu pakai.</p>
+    </details>
+  </div>
+
   <div class="card">
     <p class="principle">Delegasikan masalah ke orang <em>paling bawah</em> yang paham akibatnya dan sanggup menanggungnya kalau salah.</p>
-    <p class="muted" style="margin:0">Yang menentukan bukan topiknya, tapi seberapa besar akibatnya. Karyawan resign bisa urusan kecil, bisa juga urusan owner.</p>
-    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><button class="btn primary" data-go="latihan">Mulai latihan →</button><button class="btn" data-go="audit">Cek masalahku sendiri</button></div>
+    <p class="muted" style="margin:0">Yang menentukan level bukan topiknya, tapi seberapa besar akibatnya. Karyawan yang resign bisa jadi urusan kecil, tapi bisa juga jadi urusan owner.</p>
   </div>
 
   <div class="card">
@@ -358,6 +390,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 
 <!-- LATIHAN -->
 <section id="latihan">
+  <p class="tabintro small">Baca kasusnya, jawab 4 pertanyaan, lalu cek. Kamu akan melihat kunci jawaban, jebakannya, dan framework yang cocok.</p>
   <div class="toolbar">
     <details class="filters" id="fBox"><summary class="btn" id="fSum">Filter kasus</summary>
       <div class="fbody">
@@ -410,7 +443,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 <section id="audit">
   <div class="card">
     <h2>Tugas di level mana yang paling makan waktumu?</h2>
-    <p class="muted" style="margin:0">Tulis 5–10 hal yang paling makan waktumu minggu ini, lalu nilai satu per satu.</p>
+    <p class="muted" style="margin:0">Tulis 5–10 masalah yang paling menyita waktumu minggu ini, lalu nilai satu per satu. Hasilnya menunjukkan berapa banyak waktumu yang terpakai untuk masalah di bawah levelmu, sesuai levelmu, atau di atas levelmu.</p>
   </div>
 
   <div class="card" id="aMyCard">
@@ -482,8 +515,8 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
 <!-- FRAMEWORK -->
 <section id="framework">
   <div class="card">
-    <h2>Mikirnya pakai apa?</h2>
-    <p class="muted" style="margin:0 0 12px">Pilih levelnya, lalu pilih pertanyaan atau jenis masalah yang sedang kamu hadapi.</p>
+    <h2>Alat berpikir untuk setiap level</h2>
+    <p class="muted" style="margin:0 0 12px">Setiap level butuh cara berpikir yang berbeda. Pilih level masalahnya dulu, lalu pilih pertanyaan atau jenis masalah yang sedang kamu hadapi.</p>
     <div class="seg sm" id="fwLvl" aria-label="Level"><button data-v="0">Technical</button><button data-v="1">Managerial</button><button data-v="2">Strategist</button></div>
     <p class="callout" id="fwIntro" style="margin:12px 0 0" aria-live="polite"></p>
   </div>
@@ -576,7 +609,7 @@ function nextCase(){
   document.getElementById('check').disabled=true;
   const done = Object.keys(hist).length;
   const TGT = 10;
-  document.getElementById('prog').textContent = `${done} kasus dikerjakan · target kecil ${Math.min(done,TGT)}/${TGT}${done>=TGT?' ✓':''} · sisa ${queue.length} kasus`;
+  document.getElementById('prog').textContent = `Sudah ${done} kasus dikerjakan · target awal ${Math.min(done,TGT)} dari ${TGT} kasus${done>=TGT?' ✓':''} · tersisa ${queue.length} kasus`;
   const fill = document.getElementById('hprogFill'); if(fill) fill.style.width = Math.min(done/TGT,1)*100 + '%';
   cur = queue.shift();
   const card=document.getElementById('caseCard');
@@ -600,7 +633,7 @@ function nextCase(){
   editK=null; stepUpdate(false);
   document.getElementById('derived').style.display='';
   document.getElementById('chips').innerHTML =
-    `<span class="chip">#${cur.id}</span><span class="chip">${cur.ind}</span><span class="chip">${cur.size}</span><span class="chip ask">Di kasus ini, kamu berperan sebagai ${cur.asker} (level ${L[cur.al]})</span>`;
+    `<span class="chip">#${cur.id}</span><span class="chip">${cur.ind}</span><span class="chip">${cur.size}</span><span class="chip ask">Di kasus ini, kamu berperan sebagai ${cur.asker}, di level ${L[cur.al]}</span>`;
   document.getElementById('scen').textContent = cur.q;
   document.getElementById('askLab').textContent = `Posisimu sebagai ${cur.asker}`;
   updateDerived();
@@ -1183,6 +1216,7 @@ function fwSvg(kind){
   }
   return `<svg class="fwd" viewBox="0 0 320 ${H}" aria-hidden="true">${mk}${g}</svg>`;
 }
+{ const h=document.getElementById('howTo'); try{ if(!localStorage.getItem('plm-seen-v1')){ h.open=true; localStorage.setItem('plm-seen-v1','1'); } }catch(e){} }
 const fwItem=id=>FW.cards.find(x=>x.id===id)||FW.topics.find(x=>x.id===id);
 function fwFor(lvl,key){ return FW.cards.find(c=>c.lvl===lvl&&c.q===key&&!c.deleg); }
 function fwDeleg(lvl){ return FW.cards.find(c=>c.lvl===lvl&&c.deleg) || fwFor(lvl,'peran'); }
