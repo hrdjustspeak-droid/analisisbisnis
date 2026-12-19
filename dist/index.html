@@ -148,7 +148,7 @@ select{-webkit-appearance:none;appearance:none;padding-right:42px;background-ima
 .chip{font-size:0.75rem;background:var(--chip);border-radius:999px;padding:3px 10px;color:var(--ink)}
 .chip.ask{background:var(--brand-soft);color:var(--brand-ink);font-weight:600}
 .scenario{font-size:1.0625rem;line-height:1.55;margin:4px 0 16px}
-.qrow{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.qrow{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
 @media(max-width:600px){.qrow{grid-template-columns:1fr}}
 .qrow .lab b{display:block}
 .qrow .lab span{font-size:0.8125rem;color:var(--muted)}
@@ -182,8 +182,8 @@ select{-webkit-appearance:none;appearance:none;padding-right:42px;background-ima
 .hbar .fill{height:100%;background:var(--brand-ink)}
 .bias{font-size:0.875rem;margin:4px 0}
 /* audit diri */
-.form-grid{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center}
-@media(max-width:600px){.form-grid{grid-template-columns:1fr}}
+.form-grid{display:grid;grid-template-columns:150px 1fr;gap:10px 14px;align-items:center;margin-bottom:20px}
+@media(max-width:600px){.form-grid{grid-template-columns:1fr;row-gap:8px}.form-grid>div:nth-child(odd):not(:first-child){margin-top:12px}}
 textarea,input[type=number],input[type=text]{font:inherit;font-size:1rem;min-height:44px;border:1px solid var(--ctl-line);border-radius:10px;padding:8px 10px;width:100%;background:var(--card);color:var(--ink)}
 textarea{min-height:64px;resize:vertical}
 .seg.sm button{min-width:70px;padding:7px 6px;font-size:0.8125rem}
