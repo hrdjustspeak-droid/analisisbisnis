@@ -53,6 +53,10 @@ nav{flex-wrap:wrap}
 nav button{background:transparent;border:0;color:var(--on-dark);opacity:.75;font:600 0.9375rem var(--font);padding:11px 16px;min-height:44px;border-radius:12px 12px 0 0;cursor:pointer}
 nav button:hover{opacity:1}
 nav button.on{background:var(--bg);color:var(--brand-ink);opacity:1}
+nav button.on{position:relative;border-radius:14px 14px 0 0}
+nav button.on::before,nav button.on::after{content:"";position:absolute;bottom:0;width:14px;height:14px;pointer-events:none}
+nav button.on::before{left:-14px;background:radial-gradient(circle at 0 0,transparent 13.5px,var(--bg) 14px)}
+nav button.on::after{right:-14px;background:radial-gradient(circle at 100% 0,transparent 13.5px,var(--bg) 14px)}
 main{padding:22px 16px 60px}
 section{display:none} section.on{display:block}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;margin-bottom:16px;box-shadow:var(--sh-1)}
