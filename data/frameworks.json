@@ -1269,6 +1269,34 @@
    "whenA": "Bingung mulai dari mana",
    "exampleA": "Kedai bakso 3 outlet",
    "trapA": "Hanya cari pembeli baru"
+  },
+  {
+   "id": "ceiling",
+   "lvls": [
+    1,
+    2
+   ],
+   "name": "Usaha atau tim berhenti tumbuh",
+   "tool": "Hitting the Ceiling (EOS): Simplify, Delegate, Predict, Systemize, Structure",
+   "when": "Usaha atau timmu sudah bertahun-tahun jalan di tempat, kerja makin sibuk tapi hasilnya tidak naik, dan semua hal masih harus lewat kamu.",
+   "steps": [
+    "Simplify: Pangkas aturan, langkah kerja, dan pesan yang terlalu rumit, sampai semua orang bisa menjelaskannya dengan kalimat sederhana.",
+    "Delegate: Tulis semua pekerjaanmu, lalu lepaskan yang tidak kamu kuasai atau tidak kamu sukai ke [[rprs|orang yang tepat]], supaya waktumu habis untuk pekerjaan yang paling berdampak.",
+    "Predict: Tentukan target jangka panjang dan [[rocks|Rocks]] 90 hari, lalu selesaikan masalah minggu ini dengan [[ids|IDS]] sebelum masalah itu membesar.",
+    "Systemize: Tulis cara kerja inti dengan [[process|Process]], supaya hasilnya sama walaupun kamu tidak ikut mengerjakan.",
+    "Structure: Susun [[chart|bagan tanggung jawab]] untuk ukuran usaha yang ingin kamu capai, bukan untuk ukuran usaha hari ini.",
+    "Cek tiap 90 hari: Pilih satu kemampuan yang paling lemah, perbaiki selama 90 hari, lalu cek lagi kelimanya."
+   ],
+   "case": 284,
+   "example": "Toko bangunan dengan omzet Rp10 miliar tidak tumbuh selama 3 tahun karena semua harga, kredit, dan pembelian masih diputuskan sendiri oleh owner. Owner menyederhanakan aturan diskon, menyerahkan pembelian kepada kepala gudang, menetapkan Rocks per kuartal, menulis prosedur kredit, dan menyusun bagan tanggung jawab untuk 3 cabang.",
+   "trap": "Bekerja makin keras dan makin lama, padahal yang menahan pertumbuhan adalah cara memimpinnya, bukan kurangnya jam kerja.",
+   "diagram": "ceiling",
+   "fit": "Di level Managerial, kelima kemampuan dipakai supaya tim yang dipimpin bisa tumbuh tanpa semuanya lewat manajer. Di level Strategist, owner atau direktur memakainya supaya seluruh usaha bisa melewati batas pertumbuhannya. Di level Technical, masalah kerja harian cukup diselesaikan dengan checklist atau 5 Whys.",
+   "cat": "semua",
+   "fitA": "Tim atau usaha mentok",
+   "whenA": "Sibuk, tapi tidak tumbuh",
+   "exampleA": "Toko bangunan Rp10 miliar",
+   "trapA": "Bekerja makin keras"
   }
  ],
  "levels": [

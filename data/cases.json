@@ -6202,5 +6202,49 @@
   "fw": "fiveways",
   "lvl": 2,
   "verdict": "Pegang"
+ },
+ {
+  "id": 283,
+  "ind": "Katering",
+  "size": "Menengah",
+  "asker": "Manajer",
+  "al": 1,
+  "q": "Manajer operasional sebuah katering memimpin dapur, pengiriman, dan gudang. Selama setahun terakhir, pesanan tidak bisa naik dari 2.000 porsi per hari karena semua perubahan menu, jadwal kirim, dan pembelian bahan masih harus menunggu persetujuannya.",
+  "h": 1,
+  "b": 1,
+  "r": 1,
+  "rep": 1,
+  "trap": "Kelihatannya solusinya adalah manajer bekerja lebih lama supaya persetujuan lebih cepat keluar.",
+  "why": "Masalahnya ada di cara manajer memimpin tiga bagian, bukan di jam kerjanya. Manajer perlu menyederhanakan aturan, mendelegasikan persetujuan rutin, dan menulis cara kerja inti supaya tim bisa jalan tanpa menunggu dia.",
+  "jx": [
+   "Pesanan sudah tertahan selama setahun, dan perbaikannya butuh beberapa bulan, bukan hitungan minggu. Belum sampai bertahun-tahun karena arah usahanya tidak berubah.",
+   "Dapur, pengiriman, dan gudang ikut tertahan, jadi yang terdampak beberapa bagian. Pelanggan belum dirugikan, jadi belum sampai pihak luar.",
+   "Cara memimpin bisa diubah lagi, tapi repot karena kebiasaan tim dan alur persetujuan harus disusun ulang."
+  ],
+  "fw": "ceiling",
+  "lvl": 1,
+  "verdict": "Pegang"
+ },
+ {
+  "id": 284,
+  "ind": "Toko Bangunan",
+  "size": "Menengah",
+  "asker": "Owner",
+  "al": 2,
+  "q": "Sebuah toko bangunan dengan omzet Rp10 miliar per tahun tidak tumbuh selama 3 tahun. Owner masih memutuskan sendiri semua harga, kredit pelanggan, dan pembelian barang, padahal dia ingin membuka 2 cabang baru.",
+  "h": 2,
+  "b": 2,
+  "r": 1,
+  "rep": 1,
+  "trap": "Kelihatannya usaha akan tumbuh kalau cabang baru langsung dibuka.",
+  "why": "Usaha ini mentok karena semua keputusan masih ada di tangan owner. Kalau cabang dibuka sebelum owner menyederhanakan aturan, mendelegasikan, dan menulis cara kerja inti, masalahnya akan ikut pindah ke cabang baru.",
+  "jx": [
+   "Usaha sudah tidak tumbuh selama 3 tahun, dan rencana cabang baru menentukan arahnya bertahun-tahun ke depan.",
+   "Seluruh perusahaan ikut tertahan, termasuk pelanggan dan pemasok sebagai pihak luar yang menunggu keputusan owner.",
+   "Cara memimpin bisa diubah lagi, tapi repot. Yang mahal kalau salah adalah membuka cabang sebelum usahanya siap."
+  ],
+  "fw": "ceiling",
+  "lvl": 2,
+  "verdict": "Pegang"
  }
 ]

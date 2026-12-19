@@ -355,7 +355,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
       <summary><b>Cara pakai</b> <span class="muted small">· baca 1 menit</span></summary>
       <ol class="howgrid">
         <li><span class="hic" data-ic="book"></span><div><b>Pahami caranya di bawah ini.</b><span class="sub">Jawab 3 pertanyaan tentang masalahmu, ambil jawaban yang paling tinggi, lalu bandingkan dengan posisimu.</span></div></li>
-        <li><span class="hic" data-ic="target"></span><div><b>Latih kepekaanmu di tab <span class="nw"><button class="linkbtn" data-go="latihan">Latihan</button>.</span></b><span class="sub">Ada 280 kasus dari berbagai industri. Kamu menebak level dan tindakannya, lalu melihat kunci jawaban, jebakannya, dan alasannya.</span></div></li>
+        <li><span class="hic" data-ic="target"></span><div><b>Latih kepekaanmu di tab <span class="nw"><button class="linkbtn" data-go="latihan">Latihan</button>.</span></b><span class="sub">Ada 284 kasus dari berbagai industri. Kamu menebak level dan tindakannya, lalu melihat kunci jawaban, jebakannya, dan alasannya.</span></div></li>
         <li><span class="hic" data-ic="clip"></span><div><b>Nilai sendiri penggunaan waktumu di tab <span class="nw"><button class="linkbtn" data-go="audit">Cek Diri</button>.</span></b><span class="sub">Tulis masalah yang paling menyita waktumu minggu ini, nilai satu per satu, lalu lihat berapa banyak waktumu yang terpakai di level yang salah.</span></div></li>
         <li><span class="hic" data-ic="tool"></span><div><b>Temukan berbagai solusi di tab <span class="nw"><button class="linkbtn" data-go="framework">Framework</button>.</span></b><span class="sub">Setelah tahu levelnya, pilih framework yang cocok untuk menyelesaikan masalah itu.</span></div></li>
         <li><span class="hic" data-ic="chart"></span><div><b>Pantau kemajuanmu di tab <span class="nw"><button class="linkbtn" data-go="rekap">Rekap</button>.</span></b><span class="sub">Lihat seberapa tepat penilaianmu dan kebiasaanmu saat menilai.</span></div></li>
@@ -1117,6 +1117,13 @@ function fwSvg(kind){
         g+=P(`M${(cx+R*Math.cos(a1)).toFixed(1)} ${(cy+R*Math.sin(a1)).toFixed(1)}A${R} ${R} 0 0 1 ${(cx+R*Math.cos(a2)).toFixed(1)} ${(cy+R*Math.sin(a2)).toFixed(1)}`); }
       lab.forEach((t,i)=>{ const [x,y]=pt(i); g+=B(x-38,y-15,76,30,t,false); });
       g+=`<circle cx="${cx}" cy="${cy}" r="30" class="bxa"/>`+T(cx,cy+4,'Omzet|tumbuh','ft fb');
+      break; }
+    case 'ceiling': {
+      H=196;
+      const lab=['Simplify','Delegate','Predict','Systemize','Structure'];
+      g+=`<line x1="4" y1="86" x2="316" y2="86" class="fl" stroke-dasharray="5 4"/>`+T(8,78,'Ceiling','ft fb','start');
+      lab.forEach((t,i)=>{ const x=4+i*63, y=150-i*30; g+=`<rect x="${x}" y="${y+26}" width="62" height="${170-y-26}" rx="4" class="dotm"/>`+`<rect x="${x}" y="${y}" width="62" height="26" rx="8" class="${i>=3?'bxa':'bx'}"/>`+T(x+31,y+17,t,'ftm'); });
+      g+=A(285,28,285,6)+T(270,18,'tumbuh lagi','fts','end');
       break; }
     case 'lma': {
       H=272;
