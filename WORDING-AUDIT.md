@@ -1,5 +1,7 @@
 # Pola bahasa "AI" yang terasa janggal
 
+> Status (Des 2026): bagian B, C, dan D sudah diperbaiki. Bagian A dibiarkan atas keputusan pemilik: tidak masalah selama terjemahannya natural.
+
 Daftar ini untuk kamu ganti sendiri. Lokasi ditulis sebagai tab + bagian, atau nama field di `data/frameworks.json` / `data/cases.json`. Angka dalam kurung = berapa kali pola itu muncul.
 
 Yang dibaca: semua teks di tab Kerangka, Latihan, Cek Diri, Rekap; 16 kartu + 21 topik Framework; 249 kasus (skenario, Jebakan, Kenapa); kalimat yang dibuat kode (saran Cek Diri, Rekap).

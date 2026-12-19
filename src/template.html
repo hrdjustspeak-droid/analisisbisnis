@@ -324,14 +324,14 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div class="mapwrap" id="mapKerangka"></div>
     <p style="margin:0"><span class="dot num" style="width:1.4rem;height:1.4rem">A</span>Barang retur biasa: satu tim, cepat beres. Technical.</p>
     <p style="margin:6px 0 0"><span class="dot num" style="width:1.4rem;height:1.4rem">B</span>Produk cacat dan mulai viral: yang kena sudah pasar. Pindah ke Strategist.</p>
-    <p class="small muted" style="margin:8px 0 0">Sumbu atas = yang lebih tinggi dari pertanyaan 1 dan 3.</p>
+    <p class="small muted" style="margin:8px 0 0">Sumbu atas memakai jawaban yang lebih tinggi dari pertanyaan 1 dan 3.</p>
   </div>
 
   <div class="card">
     <h2><span class="stepn">3</span>Bandingkan dengan posisimu</h2>
     <div class="verdicts">
       <div class="vbox" style="background:var(--op-soft)"><b>Delegasikan</b><span class="small">Di bawah levelmu. Kenapa masih kamu yang pegang?</span></div>
-      <div class="vbox" style="background:var(--brand-soft)"><b>Selesaikan sendiri</b><span class="small">Pas dengan levelmu. Kasih waktu terbaikmu.</span></div>
+      <div class="vbox" style="background:var(--brand-soft)"><b>Selesaikan sendiri</b><span class="small">Pas dengan levelmu. Ini memang tugasmu, jadi prioritaskan.</span></div>
       <div class="vbox" style="background:var(--str-soft)"><b>Naikkan ke atasan</b><span class="small">Di atas levelmu. Lapor ke atas, bagianmu tetap dikerjakan.</span></div>
     </div>
   </div>
@@ -377,12 +377,12 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div class="stepbar" id="stepBar"><span id="stepInfo" class="small muted"></span><span id="stepDots" class="dots" aria-hidden="true"></span></div>
     <div class="chips" id="ansSum"></div>
 
-    <div class="qrow"><div class="lab"><b>Kalau dibiarkan, dampaknya terasa sampai kapan?</b></div>
-      <div class="seg stack-sm" data-k="h"><button data-v="0">Hari–minggu</button><button data-v="1">Beberapa bulan</button><button data-v="2">Bertahun-tahun</button></div></div>
-    <div class="qrow"><div class="lab"><b>Siapa yang kena dampaknya?</b></div>
-      <div class="seg stack-sm" data-k="b"><button data-v="0">Satu tim</button><button data-v="1">Beberapa bagian</button><button data-v="2">Seluruh grup, pasar, mitra, kelangsungan usaha</button></div></div>
-    <div class="qrow"><div class="lab"><b>Kalau keputusannya salah, bisa dibalikin?</b></div>
-      <div class="seg stack-sm" data-k="r"><button data-v="0">Gampang dibalikin</button><button data-v="1">Lumayan susah</button><button data-v="2">Susah dibalikin</button></div></div>
+    <div class="qrow"><div class="lab"><b>Dampaknya terasa sampai kapan?</b></div>
+      <div class="seg stack-sm" data-k="h"><button data-v="0">Mingguan</button><button data-v="1">Bulanan</button><button data-v="2">Tahunan</button></div></div>
+    <div class="qrow"><div class="lab"><b>Siapa yang kena?</b><span>Grup &amp; pasar = seluruh grup, pelanggan besar, mitra, investor, nasib usaha</span></div>
+      <div class="seg stack-sm" data-k="b"><button data-v="0">Satu tim</button><button data-v="1">Antarbagian</button><button data-v="2">Grup &amp; pasar</button></div></div>
+    <div class="qrow"><div class="lab"><b>Kalau salah, bisa dibalikin?</b><span>Susah = mahal, atau jadi patokan ke depan</span></div>
+      <div class="seg stack-sm" data-k="r"><button data-v="0">Gampang</button><button data-v="1">Repot</button><button data-v="2">Susah</button></div></div>
     <div class="qrow"><div class="lab"><b>Harus diapakan?</b><span id="askLab"></span></div>
       <div class="seg stack-sm" data-k="v"><button data-v="Delegasikan">Delegasikan</button><button data-v="Pegang">Selesaikan sendiri</button><button data-v="Eskalasikan">Naikkan ke atasan</button></div></div>
     <div class="derived" id="derived"></div>
@@ -403,7 +403,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
       </div>
     </div>
   </div>
-  <p class="small muted kbdhint">Pintasan: tombol <kbd>1</kbd>–<kbd>3</kbd> mengisi baris pertama yang belum dijawab, <kbd>Enter</kbd> untuk cek atau lanjut.</p>
+  <p class="small muted kbdhint">Pintasan: tombol <kbd>1</kbd>–<kbd>3</kbd> memilih jawaban, <kbd>Enter</kbd> untuk cek atau lanjut.</p>
 </section>
 
 <!-- AUDIT DIRI -->
@@ -431,14 +431,14 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
       <div><b>Jam per minggu</b></div>
       <div><input type="number" id="aHours" min="0" max="80" step="0.5" aria-label="Jam per minggu" placeholder="mis. 3" style="max-width:140px"></div>
     </div>
-    <div class="qrow"><div class="lab"><b>Kalau dibiarkan, usaha ikut kena?</b><span>Omzet, laba, atau kelangsungan usaha</span></div>
+    <div class="qrow"><div class="lab"><b>Kalau dibiarkan, usaha ikut kena?</b><span>Omzet, laba, atau nasib usaha</span></div>
       <div><div class="seg sm" data-a="imp"><button data-v="1">Ya, berdampak</button><button data-v="0">Tidak</button></div></div></div>
-    <div class="qrow aParam"><div class="lab"><b>Kalau dibiarkan, dampaknya terasa sampai kapan?</b></div>
-      <div><div class="seg stack-sm" data-a="h"><button data-v="0">Hari–minggu</button><button data-v="1">Beberapa bulan</button><button data-v="2">Bertahun-tahun</button></div></div></div>
-    <div class="qrow aParam"><div class="lab"><b>Siapa yang kena dampaknya?</b></div>
-      <div><div class="seg stack-sm" data-a="b"><button data-v="0">Satu tim</button><button data-v="1">Beberapa bagian</button><button data-v="2">Seluruh grup, pasar, mitra, kelangsungan usaha</button></div></div></div>
-    <div class="qrow aParam"><div class="lab"><b>Kalau keputusannya salah, bisa dibalikin?</b></div>
-      <div><div class="seg stack-sm" data-a="r"><button data-v="0">Gampang dibalikin</button><button data-v="1">Lumayan susah</button><button data-v="2">Susah dibalikin</button></div></div></div>
+    <div class="qrow aParam"><div class="lab"><b>Dampaknya terasa sampai kapan?</b></div>
+      <div><div class="seg stack-sm" data-a="h"><button data-v="0">Mingguan</button><button data-v="1">Bulanan</button><button data-v="2">Tahunan</button></div></div></div>
+    <div class="qrow aParam"><div class="lab"><b>Siapa yang kena?</b><span>Grup &amp; pasar = seluruh grup, pelanggan besar, mitra, investor, nasib usaha</span></div>
+      <div><div class="seg stack-sm" data-a="b"><button data-v="0">Satu tim</button><button data-v="1">Antarbagian</button><button data-v="2">Grup &amp; pasar</button></div></div></div>
+    <div class="qrow aParam"><div class="lab"><b>Kalau salah, bisa dibalikin?</b><span>Susah = mahal, atau jadi patokan ke depan</span></div>
+      <div><div class="seg stack-sm" data-a="r"><button data-v="0">Gampang</button><button data-v="1">Repot</button><button data-v="2">Susah</button></div></div></div>
     <div class="qrow aParam"><div class="lab"><b>Muncul terus?</b></div>
       <div><div class="seg sm stack-sm" data-a="rep"><button data-v="0">Tidak</button><button data-v="1">Ya, dari dalam usaha (aturan, cara kerja)</button><button data-v="2">Ya, dari luar (pasar, pelanggan, mitra)</button></div></div></div>
     <div class="qrow" id="aTrmRow" style="display:none"><div class="lab"><b>Orang yang akan menerima delegasi, seberapa siap?</b></div>
@@ -521,8 +521,8 @@ const FW = /*__FW__*/{};
 const L = ['Technical','Managerial','Strategist'];
 const LC = ['var(--op)','var(--man)','var(--str)'];
 const LCI = ['var(--op-ink)','var(--man-ink)','var(--str-ink)'];
-const PN = {h:'Jika dibiarkan',b:'Siapa yang kena dampaknya',r:'Bisa dibalikin'};
-const OPT = {h:['Hari–minggu','Beberapa bulan','Bertahun-tahun'], b:['Satu tim','Beberapa bagian','Seluruh grup, pasar, mitra, kelangsungan usaha'], r:['Gampang dibalikin','Lumayan susah','Susah dibalikin']};
+const PN = {h:'Sampai kapan',b:'Siapa yang kena',r:'Bisa dibalikin'};
+const OPT = {h:['Mingguan','Bulanan','Tahunan'], b:['Satu tim','Antarbagian','Grup & pasar'], r:['Gampang','Repot','Susah']};
 const VL = {Delegasikan:'Delegasikan', Pegang:'Selesaikan sendiri', Eskalasikan:'Naikkan ke atasan', Lepaskan:'Lepaskan'};
 const KEY = 'plm-history-v1';
 
@@ -600,7 +600,7 @@ function nextCase(){
   editK=null; stepUpdate(false);
   document.getElementById('derived').style.display='';
   document.getElementById('chips').innerHTML =
-    `<span class="chip">#${cur.id}</span><span class="chip">${cur.ind}</span><span class="chip">${cur.size}</span><span class="chip ask">Kamu di kasus ini sebagai: ${cur.asker} (posisi ${L[cur.al].toLowerCase()})</span>`;
+    `<span class="chip">#${cur.id}</span><span class="chip">${cur.ind}</span><span class="chip">${cur.size}</span><span class="chip ask">Kamu di kasus ini sebagai: ${cur.asker} (posisi ${L[cur.al]})</span>`;
   document.getElementById('scen').textContent = cur.q;
   document.getElementById('askLab').textContent = `Kalau kamu ${cur.asker}`;
   updateDerived();
@@ -618,7 +618,7 @@ document.querySelectorAll('#caseCard .seg').forEach(seg=>{
   });
 });
 // satu pertanyaan per langkah; jawaban sebelumnya jadi chip yang bisa diubah
-const STEPS=['h','b','r','v'], STEP_LAB={h:'Lama dampak',b:'Yang kena',r:'Bisa dibalikin',v:'Tindakan'};
+const STEPS=['h','b','r','v'], STEP_LAB={h:'Sampai kapan',b:'Siapa yang kena',r:'Bisa dibalikin',v:'Tindakan'};
 let editK=null;
 function curStep(){ return editK || STEPS.find(k=>!(k in ans)) || 'v'; }
 function stepUpdate(focus){
@@ -810,7 +810,7 @@ let aForm={}, aEdit=null;
 
 const isDrop=it=>it.imp===0;
 function assess(it,my){
-  if(isDrop(it)) return {lvl:0, drivers:[], verdict:'Lepaskan', adv:['Kalau dibiarkan usaha tidak kena apa-apa, tidak usah dipikirkan. Tanya diri: kenapa aku peduli?']};
+  if(isDrop(it)) return {lvl:0, drivers:[], verdict:'Lepaskan', adv:['Kalau dibiarkan usaha tidak kena apa-apa, tidak usah dipikirkan. Coba tanya ke diri sendiri: kenapa kamu masih memikirkannya?']};
   const lvl=Math.max(it.h,it.b,it.r);
   const drivers=['h','b','r'].filter(k=>it[k]===lvl).map(k=>PN[k]);
   const verdict = my==null ? null : (lvl===my?'Pegang':(lvl<my?'Delegasikan':'Eskalasikan'));
@@ -821,13 +821,13 @@ function assess(it,my){
     if(it.trm===0) adv.push('Dia belum siap: kasih arahan jelas, cek sering, putuskan bareng dulu.');
     else if(it.trm===1) adv.push(it.r>=1 ? 'Dia lumayan siap: biar dia usul, kamu cek sebelum jalan.' : 'Dia lumayan siap: bilang "your call". Toh gampang dibalikin.');
     else if(it.trm===2) adv.push(it.r>=1 ? 'Dia sudah siap: bilang "your call", lihat hasilnya. Minta dikabari kalau ada keputusan yang susah dibalikin.' : 'Dia sudah siap: bilang "your call", lalu lihat hasilnya.');
-    else if(it.trm===-1) adv.push('Belum ada orangnya? Itu masalah yang sebenarnya. Menyiapkan orang itu adalah tugasmu.');
+    else if(it.trm===-1) adv.push('Belum ada orangnya? Berarti tugasmu sekarang menyiapkan orang itu.');
   } else if(verdict==='Pegang'){
-    adv.push('Ini memang tugasmu. Kasih waktu terbaikmu.');
+    adv.push('Ini memang tugasmu, jadi prioritaskan.');
     if(it.rep===1) adv.push('Karena muncul terus, tetap bikin aturannya supaya tidak makan waktu lagi.');
   } else if(verdict==='Eskalasikan'){
     adv.push(`Lapor ke atasan (level ${L[lvl].toLowerCase()}). Bagianmu tetap dikerjakan.`);
-    adv.push('Minta ikut waktu keputusannya diambil. Bagus buat belajar.');
+    adv.push('Minta diajak saat keputusannya diambil, supaya kamu ikut belajar.');
   }
   if(it.rep===2){
     if(lvl<2) adv.push('Muncul terus karena pasar biasanya tanda arah usaha perlu dicek. Yakin yang kena cuma orang dalam?');
@@ -1036,7 +1036,7 @@ function fwSvg(kind){
       break; }
     case 'onepage': {
       H=196;
-      [['Sebelum',['1. Sasaran','2. Pesan','3. Media']],['Selama',['4. Kumpulkan|kontak','5. Rawat','6. Jual']],['Sesudah',['7. Pengalaman','8. Nilai|seumur','9. Rujukan']]].forEach(([h,cs],c)=>{
+      [['Sebelum',['1. Sasaran','2. Pesan','3. Media']],['Selama',['4. Kumpulkan|kontak','5. Rawat','6. Jual']],['Sesudah',['7. Pengalaman','8. Lifetime|value','9. Referral']]].forEach(([h,cs],c)=>{
         const x=8+c*104; g+=T(x+48,16,h,'ft fb'); cs.forEach((t,r)=>{ g+=B(x,26+r*56,96,48,t,false); }); if(c<2) g+=A(x+96,106,x+106,106);
       });
       break; }
@@ -1085,8 +1085,8 @@ function fwSvg(kind){
     case 'process': {
       H=192;
       g+=T(178,12,'dokumentasi 3 langkah','fts');
-      g+=`<circle cx="28" cy="40" r="22" class="bx"/>`+T(28,44,'Komit','ft')+A(50,40,62,40);
-      g+=B(64,20,70,40,'1. Kenali')+A(134,40,142,40)+B(144,20,90,40,'2. Tulis &|sederhanakan')+A(234,40,242,40)+B(244,20,68,40,'3. Kemas');
+      g+=`<circle cx="28" cy="40" r="22" class="bx"/>`+T(28,43,'Commit','fts')+A(50,40,62,40);
+      g+=B(64,20,70,40,'1. Identify')+A(134,40,142,40)+B(144,20,90,40,'2. Document|& Simplify')+A(234,40,242,40)+B(244,20,68,40,'3. Package');
       g+=P('M278 60V92H204');
       const r=30, cx=160, cy=136, pt=a=>[cx+r*Math.cos(a*Math.PI/180), cy+r*Math.sin(a*Math.PI/180)];
       g+=`<circle cx="${cx}" cy="${cy}" r="${r}" class="ring"/>`+`<circle cx="${cx}" cy="${cy}" r="19" class="bxa"/>`+T(cx,cy+4,'FBA','ft fb');
@@ -1140,8 +1140,8 @@ function fwSvg(kind){
       g+=`<path d="M160 94V108M122 108H198M122 108V120M198 108V120" class="fl"/>`+B(88,120,68,28,'Area 1')+B(164,120,68,28,'Area 2');
       break; }
     case 'doors': {
-      g+=T(80,18,'Dua arah','ft fb')+`<rect x="45" y="26" width="70" height="112" rx="6" class="bx"/><circle cx="104" cy="84" r="3.5" class="dotm"/>`+A(58,74,96,74)+A(96,92,58,92)+T(80,158,'putuskan cepat','fts');
-      g+=T(240,18,'Satu arah','ft fb')+`<rect x="205" y="26" width="70" height="112" rx="6" class="bxa"/><circle cx="264" cy="84" r="3.5" class="dotm"/>`+A(218,84,258,84)+T(240,158,'pre-mortem dulu','fts');
+      g+=T(80,18,'Two-way door','ft fb')+`<rect x="45" y="26" width="70" height="112" rx="6" class="bx"/><circle cx="104" cy="84" r="3.5" class="dotm"/>`+A(58,74,96,74)+A(96,92,58,92)+T(80,158,'putuskan cepat','fts');
+      g+=T(240,18,'One-way door','ft fb')+`<rect x="205" y="26" width="70" height="112" rx="6" class="bxa"/><circle cx="264" cy="84" r="3.5" class="dotm"/>`+A(218,84,258,84)+T(240,158,'pre-mortem dulu','fts');
       break; }
     case 'jtbd': {
       g+=`<line x1="160" y1="10" x2="160" y2="160" class="lnm"/>`+T(160,8,'pindah?','fts');
