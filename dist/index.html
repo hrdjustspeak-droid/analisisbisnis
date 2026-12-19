@@ -74,6 +74,20 @@ h2{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:0 0 6px} h3{fo
 .jx{margin:12px 0}.jx ul{margin:6px 0 0;padding-left:1.1rem}.jx li{margin:0 0 8px}.jx .okm{color:var(--ok)}.jx .nom{color:var(--no);font-size:.875rem}
 .fwbody li .linkbtn{display:inline;min-height:0;padding:0;vertical-align:baseline}
 .fwsub{margin:6px 0 0;padding-left:1.1rem}.fwsub li{margin:0 0 4px}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+.fsh{display:flex;align-items:center;gap:8px;margin:0 0 4px;color:var(--brand-ink)}.fsh b{color:var(--ink)}
+.fwbody .fsec{margin:14px 0}.fwbody .fsec p,.fwbody .trap p{margin:0}
+.fwbody .anc{margin:0;font-weight:600}.fwbody .sub,.jx .sub,.howgrid .sub,.lvlist .sub{display:block;font-size:.875rem;color:var(--muted);margin-top:2px;line-height:1.45}
+.stps{margin:4px 0 0;padding-left:1.3rem}.stps>li{margin:0 0 10px}.stps .sl{display:block}
+.fwarn .fsh{color:var(--no)}
+.fwpick{grid-template-columns:auto minmax(0,1fr) auto}.fwpick .fpi{grid-column:1;grid-row:1/span 2;width:40px;height:40px;border-radius:12px;background:var(--brand-soft);color:var(--brand-ink);display:grid;place-items:center}
+.fwpick .fpi{grid-row:1/3}.fwpick .fpq{grid-column:2;grid-row:1}.fwpick .fpn{grid-column:2;grid-row:2}.fwpick .chev{grid-column:3;grid-row:1/3}
+.vbox .vic{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--card);color:var(--brand-ink);margin:0 0 6px}
+@media(max-width:520px){.vbox{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:start}.vbox .vic{grid-row:1/span 2;margin:0}.vbox b{display:block;margin:0}}
+.howgrid{list-style:none;padding:0;margin:8px 0 14px}.howgrid li{display:grid;grid-template-columns:36px 1fr;gap:10px;align-items:start;margin:0 0 12px}
+.howgrid .hic,.lvlist .lvdot{width:36px;height:36px;border-radius:10px;background:var(--brand-soft);color:var(--brand-ink);display:grid;place-items:center}
+.lvlist{list-style:none;padding:0}.lvlist li{display:grid;grid-template-columns:16px 1fr;gap:10px;align-items:start;margin:0 0 8px}.lvlist .lvdot{width:12px;height:12px;border-radius:4px;margin-top:5px}
+.lvlist .lvdot.l0{background:var(--op)}.lvlist .lvdot.l1{background:var(--man)}.lvlist .lvdot.l2{background:var(--str)}
 .stepn{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-ink);font-size:.875rem;font-weight:700;margin-right:10px;vertical-align:2px}
 .qgrid{display:grid;gap:6px}
 .krow{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:6px;align-items:stretch}
@@ -112,10 +126,11 @@ th{font-size:0.8125rem;color:var(--muted);font-weight:600}
 @media(max-width:700px){.verdicts{grid-template-columns:1fr}}
 .vbox{border-radius:12px;padding:12px;border:1px solid var(--line)}
 .vbox b{display:block;margin-bottom:2px}
-@media(max-width:520px){.vbox{padding:10px 12px}.vbox b{display:inline;margin-right:6px}}
+@media(max-width:520px){.vbox{padding:10px 12px}}
 /* practice */
 .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 select,.btn{font:inherit;font-size:0.875rem;min-height:44px;border:1px solid var(--ctl-line);background:var(--card);color:var(--ink);border-radius:12px;padding:9px 14px}
+select{-webkit-appearance:none;appearance:none;padding-right:42px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a94a6' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:16px}
 .btn{cursor:pointer;font-weight:600}
 .btn.primary{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
 .btn.primary:hover{background:var(--brand-h)}
@@ -279,11 +294,11 @@ footer{text-align:center;font-size:0.75rem;color:var(--muted);padding:20px}
 #fwCat{margin:4px 0 4px}
 .fwh{margin:20px 0 8px;font-size:1rem}
 .fwpicks{display:flex;flex-direction:column;gap:8px}
-.fwpick{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 12px;width:100%;min-height:56px;padding:12px 16px;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:var(--sh-1);font:inherit;color:var(--ink);cursor:pointer;transition:transform 100ms ease-out}
+.fwpick{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:2px 12px;width:100%;min-height:56px;padding:12px 16px;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:var(--sh-1);font:inherit;color:var(--ink);cursor:pointer;transition:transform 100ms ease-out}
 .fwpick:active{transform:scale(.98)}
-.fwpick .fpq{font-weight:700}
-.fwpick .fpn{grid-column:1;font-size:.8125rem;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.fwpick .chev{grid-column:2;grid-row:1/span 2;font-size:1.4rem;color:var(--muted)}
+.fwpick .fpq{font-weight:700;grid-column:2;grid-row:1}
+.fwpick .fpn{grid-column:2;grid-row:2;font-size:.8125rem;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fwpick .chev{grid-column:3;grid-row:1/span 2;font-size:1.4rem;color:var(--muted)}
 .fwback{margin-top:16px}
 @media (prefers-reduced-motion:reduce){.fwpick:active{transform:none}}
 .filters{flex:1 1 auto}
@@ -320,18 +335,18 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><button class="btn primary" data-go="latihan">Mulai latihan →</button><button class="btn" data-go="audit">Cek masalahku sendiri</button></div>
     <details class="howto" id="howTo">
       <summary><b>Cara pakai</b> <span class="muted small">· baca 1 menit</span></summary>
-      <ol>
-        <li><b>Pahami caranya di bawah ini.</b> Jawab 3 pertanyaan tentang masalahmu, ambil jawaban yang paling tinggi, lalu bandingkan dengan posisimu.</li>
-        <li><b>Latih matamu di tab <span class="nw"><button class="linkbtn" data-go="latihan">Latihan</button>.</span></b> Ada 280 kasus dari berbagai industri. Kamu menebak level dan tindakannya, lalu melihat kunci jawaban, jebakannya, dan alasannya.</li>
-        <li><b>Terapkan di tab <span class="nw"><button class="linkbtn" data-go="audit">Cek Diri</button>.</span></b> Tulis masalah yang paling menyita waktumu minggu ini, nilai satu per satu, lalu lihat berapa banyak waktumu yang terpakai di level yang salah.</li>
-        <li><b>Selesaikan dengan tab <span class="nw"><button class="linkbtn" data-go="framework">Framework</button>.</span></b> Setelah tahu levelnya, pilih alat berpikir yang cocok untuk menyelesaikan masalah itu.</li>
-        <li><b>Pantau kemajuanmu di tab <span class="nw"><button class="linkbtn" data-go="rekap">Rekap</button>.</span></b> Lihat seberapa tepat penilaianmu dan kebiasaanmu saat menilai.</li>
+      <ol class="howgrid">
+        <li><span class="hic" data-ic="book"></span><div><b>Pahami caranya di bawah ini.</b><span class="sub">Jawab 3 pertanyaan tentang masalahmu, ambil jawaban yang paling tinggi, lalu bandingkan dengan posisimu.</span></div></li>
+        <li><span class="hic" data-ic="target"></span><div><b>Latih matamu di tab <span class="nw"><button class="linkbtn" data-go="latihan">Latihan</button>.</span></b><span class="sub">Ada 280 kasus dari berbagai industri. Kamu menebak level dan tindakannya, lalu melihat kunci jawaban, jebakannya, dan alasannya.</span></div></li>
+        <li><span class="hic" data-ic="clip"></span><div><b>Terapkan di tab <span class="nw"><button class="linkbtn" data-go="audit">Cek Diri</button>.</span></b><span class="sub">Tulis masalah yang paling menyita waktumu minggu ini, nilai satu per satu, lalu lihat berapa banyak waktumu yang terpakai di level yang salah.</span></div></li>
+        <li><span class="hic" data-ic="tool"></span><div><b>Selesaikan dengan tab <span class="nw"><button class="linkbtn" data-go="framework">Framework</button>.</span></b><span class="sub">Setelah tahu levelnya, pilih alat berpikir yang cocok untuk menyelesaikan masalah itu.</span></div></li>
+        <li><span class="hic" data-ic="chart"></span><div><b>Pantau kemajuanmu di tab <span class="nw"><button class="linkbtn" data-go="rekap">Rekap</button>.</span></b><span class="sub">Lihat seberapa tepat penilaianmu dan kebiasaanmu saat menilai.</span></div></li>
       </ol>
       <p class="small" style="margin:0 0 6px"><b>Tiga level masalah:</b></p>
       <ul class="small lvlist">
-        <li><b>Technical</b>: urusan harian satu tim. Dampaknya hitungan hari atau minggu, dan gampang dibalikin.</li>
-        <li><b>Managerial</b>: urusan yang melibatkan beberapa bagian. Dampaknya terasa berbulan-bulan.</li>
-        <li><b>Strategist</b>: urusan arah usaha. Dampaknya bertahun-tahun, menyangkut pihak luar atau nasib usaha, dan susah dibalikin.</li>
+        <li><span class="lvdot l0"></span><div><b>Technical</b><span class="sub">Urusan harian satu tim. Dampaknya hitungan hari atau minggu, dan gampang dibalikin.</span></div></li>
+        <li><span class="lvdot l1"></span><div><b>Managerial</b><span class="sub">Urusan yang melibatkan beberapa bagian. Dampaknya terasa berbulan-bulan.</span></div></li>
+        <li><span class="lvdot l2"></span><div><b>Strategist</b><span class="sub">Urusan arah usaha. Dampaknya bertahun-tahun, menyangkut pihak luar atau nasib usaha, dan susah dibalikin.</span></div></li>
       </ul>
       <p class="small muted" style="margin:8px 0 0">Tidak perlu akun. Jawaban dan catatanmu hanya tersimpan di browser yang sedang kamu pakai.</p>
     </details>
@@ -367,9 +382,9 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
   <div class="card">
     <h2><span class="stepn">3</span>Bandingkan dengan posisimu</h2>
     <div class="verdicts">
-      <div class="vbox" style="background:var(--op-soft)"><b>Delegasikan</b><span class="small">Masalahnya di bawah levelmu. Kenapa masih kamu yang mengerjakan?</span></div>
-      <div class="vbox" style="background:var(--brand-soft)"><b>Selesaikan sendiri</b><span class="small">Masalahnya sesuai dengan levelmu. Ini memang tugasmu, jadi prioritaskan.</span></div>
-      <div class="vbox" style="background:var(--str-soft)"><b>Naikkan ke atasan</b><span class="small">Masalahnya di atas levelmu. Laporkan ke atasan, tapi bagianmu tetap kamu kerjakan.</span></div>
+      <div class="vbox" style="background:var(--op-soft)"><span class="vic" data-ic="down"></span><b>Delegasikan</b><span class="small">Masalahnya di bawah levelmu. Kenapa masih kamu yang mengerjakan?</span></div>
+      <div class="vbox" style="background:var(--brand-soft)"><span class="vic" data-ic="check"></span><b>Selesaikan sendiri</b><span class="small">Masalahnya sesuai dengan levelmu. Ini memang tugasmu, jadi prioritaskan.</span></div>
+      <div class="vbox" style="background:var(--str-soft)"><span class="vic" data-ic="up"></span><b>Naikkan ke atasan</b><span class="small">Masalahnya di atas levelmu. Laporkan ke atasan, tapi bagianmu tetap kamu kerjakan.</span></div>
     </div>
   </div>
 
@@ -428,8 +443,8 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div class="reveal" id="reveal">
       <div class="res" id="res" role="status" aria-live="polite"></div>
       <div class="jx" id="jx"></div>
-      <div class="trap"><b>Jebakan:</b> <span id="trap"></span></div>
-      <div class="why"><b>Kenapa:</b> <span id="why"></span></div>
+      <div class="trap"><div class="fsh"><span data-ic="alert"></span><b>Jebakan</b></div><span id="trap"></span></div>
+      <div class="why"><div class="fsh"><span data-ic="bulb"></span><b>Kenapa</b></div><span id="why"></span></div>
       <div class="small muted" id="repNote" style="margin-top:8px"></div>
       <div id="fwHint"></div>
     </div>
@@ -703,7 +718,7 @@ function check(){
     `<span class="pill" style="background:var(--chip)">Jawaban: <b style="color:${LCI[cur.lvl]}">${L[cur.lvl]}</b> → ${VL[cur.verdict]}</span>` +
     pill(res.lvl,'Level') + pill(res.v,'Tindakan') +
     ['h','b','r'].map(k=>pill(res[k], `${PN[k]}: ${OPT[k][cur[k]]}`)).join('');
-  document.getElementById('jx').innerHTML = cur.jx ? `<b>Kenapa kuncinya begitu?</b><ul>${['h','b','r'].map((k,i)=>`<li><b>${PN[k]}: ${OPT[k][cur[k]]}</b>${res[k]?' <span class="okm">✓</span>':` <span class="nom">✗ kamu jawab: ${OPT[k][ans[k]]}</span>`}<br>${esc(cur.jx[i])}</li>`).join('')}</ul>` : '';
+  document.getElementById('jx').innerHTML = cur.jx ? `<div class="fsh">${ic('search')}<b>Kenapa kuncinya begitu?</b></div><ul>${['h','b','r'].map((k,i)=>`<li><b>${PN[k]}: ${OPT[k][cur[k]]}</b>${res[k]?' <span class="okm">✓</span>':` <span class="nom">✗ kamu jawab: ${OPT[k][ans[k]]}</span>`}<span class="sub">${esc(cur.jx[i])}</span></li>`).join('')}</ul>` : '';
   document.getElementById('trap').textContent=cur.trap;
   document.getElementById('why').textContent=cur.why;
   { const fc=(cur.fw && fwItem(cur.fw)) || fwFor(cur.lvl, cur.rep?'sebab':'putuskan'); document.getElementById('fwHint').innerHTML = fc ? `<div class="small" style="margin-top:8px">Framework untuk menyelesaikannya: <button class="linkbtn" data-fw="${fc.id}" data-lvl="${cur.lvl}">${esc(fc.tool||fc.name)}</button></div>` : ''; }
@@ -1237,17 +1252,29 @@ function fwSvg(kind){
   return `<svg class="fwd" viewBox="0 0 320 ${H}" aria-hidden="true">${mk}${g}</svg>`;
 }
 { const h=document.getElementById('howTo'); try{ if(!localStorage.getItem('plm-seen-v1')){ h.open=true; localStorage.setItem('plm-seen-v1','1'); } }catch(e){} }
+const ICONS={"search": "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-4-4\"/>", "list": "<path d=\"M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1\"/>", "users": "<circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5\"/><path d=\"M16 4.5a3.2 3.2 0 010 6.4M18 14.6c2 .7 3.2 2.5 3.6 5.4\"/>", "sign": "<path d=\"M12 3v18\"/><path d=\"M5 5h11l3 2.5-3 2.5H5z\"/><path d=\"M19 13H8l-3 2.5L8 18h11z\"/>", "gauge": "<path d=\"M4 17a8 8 0 1116 0\"/><path d=\"M12 17l4-6\"/><circle cx=\"12\" cy=\"17\" r=\"1\"/>", "gear": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v3M12 19v3M4.9 4.9L7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1\"/>", "coin": "<ellipse cx=\"12\" cy=\"6.5\" rx=\"7\" ry=\"3\"/><path d=\"M5 6.5v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5\"/><path d=\"M5 11.5v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5\"/>", "mega": "<path d=\"M3 10v4h4l8 5V5L7 10H3z\"/><path d=\"M18 9a4 4 0 010 6\"/>", "grid": "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"/>", "book": "<path d=\"M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z\"/><path d=\"M4 19V5\"/>", "target": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/>", "clip": "<rect x=\"5\" y=\"3\" width=\"14\" height=\"18\" rx=\"2\"/><path d=\"M9 9.5l1.5 1.5L14 7.5M9 15h6\"/>", "tool": "<path d=\"M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z\"/>", "chart": "<path d=\"M5 20V11M11 20V5M17 20v-7M3 20h18\"/>", "down": "<path d=\"M12 4v15M6 13l6 6 6-6\"/>", "check": "<path d=\"M5 12.5l4.5 4.5L19 7\"/>", "up": "<path d=\"M12 20V5M6 11l6-6 6 6\"/>", "bulb": "<path d=\"M9 18h6M10 21h4\"/><path d=\"M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z\"/>", "alert": "<path d=\"M12 3.5l9.5 16.5h-19z\"/><path d=\"M12 10v4M12 17v.5\"/>", "pin": "<path d=\"M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/>", "layers": "<path d=\"M12 3l9 5-9 5-9-5z\"/><path d=\"M3 13l9 5 9-5\"/>", "steps": "<path d=\"M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M11 6h9M11 12h9M11 18h9\"/>"};
+const ic=(n,c="")=>`<svg class="ic ${c}" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]||""}</svg>`;
+const FW_QIC={sebab:"search",prioritas:"list",peran:"users",putuskan:"sign",ukur:"gauge"}, FW_CIC={operasional:"gear",sdm:"users",keuangan:"coin",marketing:"mega",semua:"grid"};
+const splitFirst=t=>{ const m=String(t).match(/^(.+?[.?!])\s+(.+)$/s); return m?[m[1],m[2]]:[String(t),""]; };
+document.querySelectorAll('[data-ic]').forEach(e=>{ e.innerHTML=ic(e.dataset.ic); });
 const fwItem=id=>FW.cards.find(x=>x.id===id)||FW.topics.find(x=>x.id===id);
 function fwFor(lvl,key){ return FW.cards.find(c=>c.lvl===lvl&&c.q===key&&!c.deleg); }
 function fwDeleg(lvl){ return FW.cards.find(c=>c.lvl===lvl&&c.deleg) || fwFor(lvl,'peran'); }
 const fwInline=t=>t.replace(/\[\[(\w+)\|([^\]]+)\]\]/g,(m,id,lab)=>{ const x=fwItem(id); const l=x?(x.lvl!=null?x.lvl:x.lvls[0]):''; return `<button class="linkbtn" data-fw="${id}" data-lvl="${l}">${lab}</button>`; });
-function fwStep(s){ const [head,...items]=String(s).split('\n- '); return fwInline(esc(head))+(items.length?`<ul class="fwsub">${items.map(i=>`<li>${fwInline(esc(i))}</li>`).join('')}</ul>`:''); }
+function fwStep(s){ const [head,...items]=String(s).split('\n- ');
+  let h; const m=head.match(/^([^:]{2,48}):\s+(.+)$/s);
+  if(m && m[1].split(' ').length<=6) h=`<b class="sl">${fwInline(esc(m[1]))}</b><span class="sub">${fwInline(esc(m[2].charAt(0).toUpperCase()+m[2].slice(1)))}</span>`;
+  else if(head.length>110){ const [a,b]=splitFirst(head); h=`<b class="sl">${fwInline(esc(a))}</b>${b?`<span class="sub">${fwInline(esc(b))}</span>`:''}`; }
+  else h=fwInline(esc(head));
+  return h+(items.length?`<ul class="fwsub">${items.map(i=>`<li>${fwInline(esc(i))}</li>`).join('')}</ul>`:''); }
 function fwBody(c){
-  return `<div class="fwbody"><div class="fwfit"><b>Kenapa di level ini?</b> ${esc(c.fit)}</div>${fwSvg(c.diagram)}
-    <p><b>Pakai kalau:</b> ${esc(c.when)}</p>
-    <p style="margin-bottom:0"><b>Langkahnya:</b></p><ol>${c.steps.map(s=>`<li>${fwStep(s)}</li>`).join('')}</ol>
-    <div class="trap"><b>Contoh:</b> ${esc(c.example)} <button class="linkbtn" data-case="${c.case}">Lihat kasus #${c.case} →</button></div>
-    <p class="small"><b>Biasa terjadi, tapi kurang tepat:</b> ${esc(c.trap)}</p></div>`;
+  const [f1,f2]=splitFirst(c.fit);
+  const ap=t=>{ const [x,y]=splitFirst(t); return `<p class="anc">${esc(x)}</p>${y?`<p class="sub">${esc(y)}</p>`:''}`; };
+  return `<div class="fwbody"><div class="fwfit"><div class="fsh">${ic('layers')}<b>Kenapa di level ini?</b></div><p class="anc">${esc(f1)}</p>${f2?`<p class="sub">${esc(f2)}</p>`:''}</div>${fwSvg(c.diagram)}
+    <div class="fsec"><div class="fsh">${ic('pin')}<b>Pakai kalau</b></div><p>${esc(c.when)}</p></div>
+    <div class="fsec"><div class="fsh">${ic('steps')}<b>Langkahnya</b></div><ol class="stps">${c.steps.map(s=>`<li>${fwStep(s)}</li>`).join('')}</ol></div>
+    <div class="trap"><div class="fsh">${ic('bulb')}<b>Contoh</b></div>${ap(c.example)}<button class="linkbtn" data-case="${c.case}">Lihat kasus #${c.case} →</button></div>
+    <div class="fsec fwarn"><div class="fsh">${ic('alert')}<b>Biasa terjadi, tapi kurang tepat</b></div>${ap(c.trap)}</div></div>`;
 }
 let fwLvl=null; try{ const v=localStorage.getItem('plm-fw-lvl'); if(v!==null) fwLvl=+v; }catch(e){}
 if(![0,1,2].includes(fwLvl)) fwLvl = [0,1,2].includes(audit.my) ? audit.my : 1;
@@ -1262,8 +1289,8 @@ function fwRender(){
   const main=document.getElementById('fwMain');
   document.getElementById('fwTableBox').style.display = fwView ? 'none' : '';
   if(!fwView){
-    const qs=FW.questions.map(q=>{ const cs=FW.cards.filter(c=>c.lvl===fwLvl&&c.q===q.key); return `<button class="fwpick" data-pick-q="${q.key}"><span class="fpq">${esc(q.label)}</span><span class="fpn">${cs.map(c=>esc(c.name)).join(' · ')}</span><span class="chev" aria-hidden="true">›</span></button>`; }).join('');
-    const cs=FW.categories.map(c=>({c,ts:fwTopicsAt(c.key,fwLvl)})).filter(o=>o.ts.length).map(({c,ts})=>`<button class="fwpick" data-pick-cat="${c.key}"><span class="fpq">${esc(c.label)} <span class="muted small">· ${ts.length}</span></span><span class="fpn">${ts.map(t=>esc(t.name)).join(' · ')}</span><span class="chev" aria-hidden="true">›</span></button>`).join('');
+    const qs=FW.questions.map(q=>{ const cs=FW.cards.filter(c=>c.lvl===fwLvl&&c.q===q.key); return `<button class="fwpick" data-pick-q="${q.key}"><span class="fpi">${ic(FW_QIC[q.key]||"search")}</span><span class="fpq">${esc(q.label)}</span><span class="fpn">${cs.map(c=>esc(c.name)).join(' · ')}</span><span class="chev" aria-hidden="true">›</span></button>`; }).join('');
+    const cs=FW.categories.map(c=>({c,ts:fwTopicsAt(c.key,fwLvl)})).filter(o=>o.ts.length).map(({c,ts})=>`<button class="fwpick" data-pick-cat="${c.key}"><span class="fpi">${ic(FW_CIC[c.key]||"grid")}</span><span class="fpq">${esc(c.label)} <span class="muted small">· ${ts.length}</span></span><span class="fpn">${ts.map(t=>esc(t.name)).join(' · ')}</span><span class="chev" aria-hidden="true">›</span></button>`).join('');
     main.innerHTML=`<h3 class="fwh">Pertanyaan yang sedang kamu hadapi</h3><div class="fwpicks">${qs}</div><h3 class="fwh">Atau jenis masalahnya</h3><div class="fwpicks">${cs}</div>`;
     return;
   }

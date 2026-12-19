@@ -56,6 +56,8 @@ Jalankan `python3 scripts/build.py` setiap kali data atau template berubah. Kasu
 
 - Aturan tetap dari pemilik (Des 2026): framework yang masuk ke tab Framework harus doable dan tangible, yaitu punya langkah yang bisa langsung dijalankan dan hasil yang bisa dilihat. Prinsip yang hanya normatif tidak dimasukkan, contohnya 21 Irrefutable Laws of Leadership (Maxwell). Kalau sebuah buku berisi prinsip, ambil hanya bagian yang bisa dijadikan langkah, dan jangan menambah kartu yang tumpang tindih dengan kartu yang sudah ada.
 
+- Tampilan ringan teks (Des 2026, permintaan pemilik): pakai frasa utama sebagai anchor lalu penjelasan kecil di bawahnya (`.anc` + `.sub`; di kartu Framework, langkah "Label: isi" otomatis jadi label tebal + teks kecil lewat `fwStep`, dan "Kenapa di level ini?", Contoh, serta "Biasa terjadi" memakai kalimat pertama sebagai anchor lewat `splitFirst`). Ikon SVG garis (`ICONS`, `ic(nama)`, atau `<span data-ic="nama">` di HTML statis) dipakai di menu Framework (pertanyaan dan kaki meja), judul bagian kartu, tiga tindakan di Kerangka, langkah "Cara pakai", dan Jebakan/Kenapa di Latihan. Gambar dulu, lalu sedikit kata penjelas.
+
 ## Ide lanjutan
 
 - Tahap 2 tab Framework: lembar kerja interaktif (isi 5 Whys, RACI, Scorecard langsung di halaman lalu salin).
