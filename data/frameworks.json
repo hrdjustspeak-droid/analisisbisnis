@@ -1276,27 +1276,27 @@
     1,
     2
    ],
-   "name": "Usaha atau tim berhenti tumbuh",
-   "tool": "Hitting the Ceiling (EOS): Simplify, Delegate, Predict, Systemize, Structure",
-   "when": "Usaha atau timmu sudah bertahun-tahun jalan di tempat, kerja makin sibuk tapi hasilnya tidak naik, dan semua hal masih harus lewat kamu.",
+   "name": "Ketemu masalah dan merasa mentok",
+   "tool": "Hitting the Ceiling (EOS): 5 cara pandang, yaitu Simplify, Delegate, Predict, Systemize, Structure",
+   "when": "Kamu ketemu masalah yang terus berulang atau membuat tim dan usaha jalan di tempat, dan kamu belum tahu harus mulai dari sudut mana.",
    "steps": [
-    "Simplify: Pangkas aturan, langkah kerja, dan pesan yang terlalu rumit, sampai semua orang bisa menjelaskannya dengan kalimat sederhana.",
-    "Delegate: Tulis semua pekerjaanmu, lalu lepaskan yang tidak kamu kuasai atau tidak kamu sukai ke [[rprs|orang yang tepat]], supaya waktumu habis untuk pekerjaan yang paling berdampak.",
-    "Predict: Tentukan target jangka panjang dan [[rocks|Rocks]] 90 hari, lalu selesaikan masalah minggu ini dengan [[ids|IDS]] sebelum masalah itu membesar.",
-    "Systemize: Tulis cara kerja inti dengan [[process|Process]], supaya hasilnya sama walaupun kamu tidak ikut mengerjakan.",
-    "Structure: Susun [[chart|bagan tanggung jawab]] untuk ukuran usaha yang ingin kamu capai, bukan untuk ukuran usaha hari ini.",
-    "Cek tiap 90 hari: Pilih satu kemampuan yang paling lemah, perbaiki selama 90 hari, lalu cek lagi kelimanya."
+    "Simplify: Apakah ada aturan, langkah kerja, atau pesan yang terlalu rumit dan bisa dipangkas?",
+    "Delegate: Apakah masalah ini muncul karena kamu masih memegang pekerjaan yang seharusnya dipegang [[rprs|orang yang tepat]]?",
+    "Predict: Apakah masalah ini sebenarnya bisa dilihat dari jauh hari, lewat target jangka panjang, [[rocks|Rocks]] 90 hari, atau [[ids|IDS]] mingguan?",
+    "Systemize: Apakah cara kerjanya belum tertulis, sehingga hasilnya berbeda-beda tergantung siapa yang mengerjakan? Kalau ya, tulis dengan [[process|Process]].",
+    "Structure: Apakah tidak jelas siapa yang bertanggung jawab atas hasilnya? Kalau ya, susun ulang [[chart|bagan tanggung jawab]].",
+    "Pilih satu atau beberapa: Jawab kelima pertanyaan, lalu kerjakan cara pandang yang jawabannya paling jelas \"ya\". Satu masalah bisa butuh lebih dari satu cara pandang sekaligus."
    ],
    "case": 284,
-   "example": "Toko bangunan dengan omzet Rp10 miliar tidak tumbuh selama 3 tahun karena semua harga, kredit, dan pembelian masih diputuskan sendiri oleh owner. Owner menyederhanakan aturan diskon, menyerahkan pembelian kepada kepala gudang, menetapkan Rocks per kuartal, menulis prosedur kredit, dan menyusun bagan tanggung jawab untuk 3 cabang.",
-   "trap": "Bekerja makin keras dan makin lama, padahal yang menahan pertumbuhan adalah cara memimpinnya, bukan kurangnya jam kerja.",
+   "example": "Owner toko bangunan dengan omzet Rp10 miliar sudah 3 tahun tidak bisa tumbuh karena semua harga, kredit, dan pembelian masih dia putuskan sendiri. Setelah menjawab kelima pertanyaan, owner memilih dua cara pandang sekaligus: Delegate, dengan menyerahkan pembelian kepada kepala gudang, dan Simplify, dengan memangkas aturan diskon menjadi tiga patokan yang bisa diputuskan kasir.",
+   "trap": "Langsung bekerja lebih keras atau menambah orang, tanpa melihat dulu masalahnya dari kelima sudut pandang.",
    "diagram": "ceiling",
-   "fit": "Di level Managerial, kelima kemampuan dipakai supaya tim yang dipimpin bisa tumbuh tanpa semuanya lewat manajer. Di level Strategist, owner atau direktur memakainya supaya seluruh usaha bisa melewati batas pertumbuhannya. Di level Technical, masalah kerja harian cukup diselesaikan dengan checklist atau 5 Whys.",
+   "fit": "Kelima cara pandang ini dipakai pemimpin, bukan pelaksana. Di level Managerial, manajer memakainya supaya tim yang dipimpin bisa jalan tanpa semua hal lewat dia. Di level Strategist, owner atau direktur memakainya supaya seluruh usaha bisa melewati batas pertumbuhannya. Di level Technical, masalah kerja harian cukup diselesaikan dengan checklist atau 5 Whys.",
    "cat": "semua",
-   "fitA": "Tim atau usaha mentok",
-   "whenA": "Sibuk, tapi tidak tumbuh",
+   "fitA": "Cara pandang pemimpin",
+   "whenA": "Mentok, belum tahu mulai dari mana",
    "exampleA": "Toko bangunan Rp10 miliar",
-   "trapA": "Bekerja makin keras"
+   "trapA": "Langsung kerja lebih keras"
   }
  ],
  "levels": [

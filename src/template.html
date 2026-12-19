@@ -1119,11 +1119,12 @@ function fwSvg(kind){
       g+=`<circle cx="${cx}" cy="${cy}" r="30" class="bxa"/>`+T(cx,cy+4,'Omzet|tumbuh','ft fb');
       break; }
     case 'ceiling': {
-      H=196;
-      const lab=['Simplify','Delegate','Predict','Systemize','Structure'];
-      g+=`<line x1="4" y1="86" x2="316" y2="86" class="fl" stroke-dasharray="5 4"/>`+T(8,78,'Ceiling','ft fb','start');
-      lab.forEach((t,i)=>{ const x=4+i*63, y=150-i*30; g+=`<rect x="${x}" y="${y+26}" width="62" height="${170-y-26}" rx="4" class="dotm"/>`+`<rect x="${x}" y="${y}" width="62" height="26" rx="8" class="${i>=3?'bxa':'bx'}"/>`+T(x+31,y+17,t,'ftm'); });
-      g+=A(285,28,285,6)+T(270,18,'tumbuh lagi','fts','end');
+      H=220;
+      const cx=160, cy=110, RX=116, RY=92, lab=['Simplify','Delegate','Predict','Systemize','Structure'];
+      lab.forEach((t,k)=>{ const a=(-90+k*72)*Math.PI/180, x=cx+RX*Math.cos(a), y=cy+RY*Math.sin(a), dx=cx-x, dy=cy-y, L=Math.hypot(dx,dy), ux=dx/L, uy=dy/L;
+        const e=Math.min(38/Math.max(Math.abs(ux),.01),15/Math.max(Math.abs(uy),.01))+3;
+        g+=A((x+ux*e).toFixed(1),(y+uy*e).toFixed(1),(cx-ux*36).toFixed(1),(cy-uy*36).toFixed(1))+B(x-38,y-15,76,30,t,false); });
+      g+=`<circle cx="${cx}" cy="${cy}" r="32" class="bxa"/>`+T(cx,cy+4,'Masalah','ft fb');
       break; }
     case 'lma': {
       H=272;
