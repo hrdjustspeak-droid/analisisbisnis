@@ -88,6 +88,11 @@ h2{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:0 0 6px} h3{fo
 .howgrid .hic,.lvlist .lvdot{width:36px;height:36px;border-radius:10px;background:var(--brand-soft);color:var(--brand-ink);display:grid;place-items:center}
 .lvlist{list-style:none;padding:0}.lvlist li{display:grid;grid-template-columns:16px 1fr;gap:10px;align-items:start;margin:0 0 8px}.lvlist .lvdot{width:12px;height:12px;border-radius:4px;margin-top:5px}
 .lvlist .lvdot.l0{background:var(--op)}.lvlist .lvdot.l1{background:var(--man)}.lvlist .lvdot.l2{background:var(--str)}
+/* golden ratio: frasa utama = 1,618 × teks kecilnya */
+:root{--gr-sub:.8125rem;--gr-anc:calc(var(--gr-sub)*1.618)}
+.fwbody .sub,.jx .sub,.howgrid .sub,.lvlist .sub,.vbox .small{font-size:var(--gr-sub)!important;line-height:1.45}
+.fwbody .anc,.stps .sl,.howgrid li b,.lvlist li b,.jx li>b,.vbox b{font-size:var(--gr-anc);line-height:1.3;letter-spacing:-.01em}
+.hero-sub{font-size:1.0625rem}.hero-h{font-size:calc(1.0625rem*1.618)}
 .stepn{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-ink);font-size:.875rem;font-weight:700;margin-right:10px;vertical-align:2px}
 .qgrid{display:grid;gap:6px}
 .krow{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:6px;align-items:stretch}

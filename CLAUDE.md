@@ -58,6 +58,8 @@ Jalankan `python3 scripts/build.py` setiap kali data atau template berubah. Kasu
 
 - Tampilan ringan teks (Des 2026, permintaan pemilik): pakai frasa utama sebagai anchor lalu penjelasan kecil di bawahnya (`.anc` + `.sub`; di kartu Framework, langkah "Label: isi" otomatis jadi label tebal + teks kecil lewat `fwStep`, dan "Kenapa di level ini?", Contoh, serta "Biasa terjadi" memakai kalimat pertama sebagai anchor lewat `splitFirst`). Ikon SVG garis (`ICONS`, `ic(nama)`, atau `<span data-ic="nama">` di HTML statis) dipakai di menu Framework (pertanyaan dan kaki meja), judul bagian kartu, tiga tindakan di Kerangka, langkah "Cara pakai", dan Jebakan/Kenapa di Latihan. Gambar dulu, lalu sedikit kata penjelas.
 
+- Aturan tetap dari pemilik (Des 2026), golden ratio: frasa utama selalu 1,618 kali ukuran teks kecil di bawahnya. Dipakai lewat variabel `--gr-sub` (0,8125rem) dan `--gr-anc` (`calc(var(--gr-sub)*1.618)`) untuk semua pasangan anchor + penjelasan kecil (langkah dan bagian kartu Framework, Cara pakai, tiga level, tiga tindakan di Kerangka, penjelasan kunci di Latihan), dan judul hero = 1,618 × subjudulnya. Pasangan baru wajib ikut aturan ini.
+
 ## Ide lanjutan
 
 - Tahap 2 tab Framework: lembar kerja interaktif (isi 5 Whys, RACI, Scorecard langsung di halaman lalu salin).
