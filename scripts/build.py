@@ -13,6 +13,7 @@ ids = {c['id'] for c in cases}
 fwlv = {c['id']: [c['lvl']] for c in fw['cards']}
 fwlv.update({t['id']: t['lvls'] for t in fw['topics']})
 for c in cases:
+    assert 'jx' not in c or (isinstance(c['jx'], list) and len(c['jx']) == 3), f"kasus #{c['id']}: jx harus berisi 3 penjelasan"
     if 'fw' in c:
         assert c['fw'] in fwlv, f"kasus #{c['id']}: framework {c['fw']} tidak ada"
         assert max(c['h'], c['b'], c['r']) in fwlv[c['fw']], f"kasus #{c['id']}: framework {c['fw']} tidak untuk level kasus ini"

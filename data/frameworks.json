@@ -274,7 +274,7 @@
     "Garis barumu harus terlihat beda, bukan sekadar lebih murah."
    ],
    "case": 54,
-   "example": "Mahasiswa pindah ke kopi susu Rp12 ribu. Daripada promo beli 1 gratis 1: kurangi pilihan menu, tingkatkan kecepatan dan tempat nugas, ciptakan paket langganan bulanan.",
+   "example": "Mahasiswa pindah ke kopi susu Rp12 ribu. Daripada promo beli 1 gratis 1: kurangi pilihan menu, tingkatkan kecepatan dan tempat yang nyaman untuk belajar, ciptakan paket langganan bulanan.",
    "trap": "Menghapus hal yang ternyata dipedulikan pembeli. Uji dulu ke pelanggan sebelum memangkas.",
    "diagram": "canvas",
    "fit": "Prioritas di level ini bukan urutan kerjaan, tapi memilih di mana usaha bersaing. Pilihan itu menyangkut pasar dan berlaku bertahun-tahun."
@@ -303,7 +303,7 @@
    "id": "doors",
    "lvl": 2,
    "q": "putuskan",
-   "name": "One-way vs two-way door + Pre-mortem",
+   "name": "One-way vs two-way door + Pre-mortem (bayangkan keputusannya sudah gagal, lalu cari sebabnya)",
    "tag": "Kenali keputusan yang tidak bisa diulang",
    "when": "Keputusan besar: kontrak panjang, investasi, buka atau tutup lini usaha.",
    "steps": [
@@ -527,14 +527,14 @@
    "tool": "Vision/Traction Organizer (V/TO)",
    "when": "Tiap pimpinan punya bayangan sendiri soal mau dibawa ke mana usaha ini, dan prioritas berubah tiap bulan.",
    "steps": [
-    "Nilai inti: 3–7 sifat yang benar-benar dimiliki orang-orang terbaikmu, lengkap dengan contoh perilaku.",
-    "Fokus inti: kenapa usaha ini ada selain mencari uang, dan apa yang paling kamu kuasai.",
-    "Target 10 tahun dan strategi pasar: satu sasaran besar yang terukur, siapa pelanggan idealmu, dan 3 hal yang membedakanmu.",
+    "Core values: 3–7 sifat yang benar-benar dimiliki orang-orang terbaikmu, lengkap dengan contoh perilaku.",
+    "Core focus: kenapa usaha ini ada selain mencari uang, dan apa yang paling kamu kuasai.",
+    "Target jangka panjang (10 tahun) dan Marketing Strategy: satu sasaran besar yang terukur, siapa pelanggan idealmu, dan 3 hal yang membedakanmu.",
     "Gambaran 3 tahun dan rencana 1 tahun: angka (omzet, laba) dan seperti apa usahanya nanti, lalu 3–7 sasaran tahun ini.",
     "Turunkan ke prioritas 90 hari (Rocks) dan daftar masalah. Tulis semuanya dalam 2 halaman, bagikan ke seluruh tim, tinjau tiap kuartal, perbarui tiap tahun."
    ],
    "case": 98,
-   "example": "Sebelum mengubah konsep hotel bisnis jadi hotel keluarga, isi dulu fokus inti dan target 10 tahunnya. Kalau jawabannya \"tempat keluarga berlibur dekat kota\", keputusan renovasi, harga, dan pemasarannya jadi punya arah.",
+   "example": "Sebelum mengubah konsep hotel bisnis jadi hotel keluarga, isi dulu core focus dan target jangka panjangnya. Kalau jawabannya \"tempat keluarga berlibur dekat kota\", keputusan renovasi, harga, dan pemasarannya jadi punya arah.",
    "trap": "Menulis visi indah yang tidak mengubah keputusan apa pun. Kalau tidak bisa diturunkan ke prioritas 90 hari, visinya belum dipakai.",
    "fit": "Visi menentukan arah usaha bertahun-tahun dan jadi dasar semua prioritas di bawahnya. Manajer memakai hasilnya (rencana 1 tahun dan Rocks), tapi tidak merumuskannya.",
    "diagram": "vto",
@@ -882,10 +882,10 @@
    "when": "Kamu sudah mendelegasikan, tapi pekerjaan tetap lambat, hasilnya tidak sesuai harapan, atau timmu selalu menunggu kamu.",
    "steps": [
     "Untuk setiap anak buah langsung, nilai dirimu dengan jujur: apakah kesepuluh praktik di diagram sudah kamu jalankan?",
-    "Leadership, untuk memberi arah: arah yang bisa diulang anak buah dengan kata-katanya sendiri; bekal berupa orang, alat, pelatihan, dan waktumu; melepas pekerjaannya dan memercayai orangnya; memutuskan demi tujuan perusahaan, bukan demi kenyamananmu; dan waktu rutin untuk berpikir, jauh dari kerja harian.",
-    "Management, untuk menjaga harapan: setiap orang tahu peran, prioritas, dan angka yang ia pegang; komunikasi dua arah; rapat rutin dengan ritme yang tetap; obrolan empat mata setiap 90 hari; serta pujian dan teguran yang diberikan secepatnya.",
+    "Leadership, untuk menyentuh hati:\n- Bawahan mengerti betul visi perusahaan.\n- Bawahan punya bekal yang cukup: orang, alat, pelatihan, dan waktumu.\n- Willing to delegate: kamu melepas pekerjaannya dan memercayai orangnya.\n- Keputusanmu demi tujuan perusahaan, bukan demi kenyamananmu.\n- Kamu punya waktu rutin untuk berpikir, jauh dari kerja harian.",
+    "Management, untuk menjaga ritme kerja:\n- Setiap orang tahu perannya, prioritasnya, dan angka yang harus dia capai.\n- Porsi komunikasimu lebih banyak mendengar. Kamu membuat orang lain mampu memecahkan masalahnya sendiri lewat pertanyaan-pertanyaan yang menggugah mereka untuk berpikir.\n- Ada rapat rutin dengan ritme yang tetap.\n- Ada obrolan empat mata setiap 90 hari.\n- Pujian dan teguran diberikan secepatnya.",
     "Pilih 1–2 praktik yang paling lemah, lalu perbaiki dalam 90 hari ke depan.",
-    "Kalau kesepuluh praktik sudah kamu jalankan tapi orangnya tetap tidak jalan, masalahnya mungkin ada di orang dan kursinya. Cek dengan kartu GWC."
+    "Kalau kesepuluh praktik sudah kamu jalankan tapi orangnya tetap tidak jalan, masalahnya mungkin ada di orang dan kursinya. Cek dengan framework [[rprs|Orang tepat di kursi tepat (GWC)]]."
    ],
    "case": 266,
    "example": "Kepala cabang sudah membagi tugas ke 4 supervisor, tapi target selalu meleset saat ia cuti. Dari checklist, ia melihat dua praktik yang lemah: harapan untuk tiap supervisor belum jelas, dan belum ada rapat rutin. Dua hal itu ia perbaiki dulu.",
@@ -977,10 +977,10 @@
     "Siapkan calon untuk setiap level sebelum dibutuhkan, supaya promosi tidak terburu-buru."
    ],
    "case": 158,
-   "example": "Perusahaan dengan 300 karyawan mau tumbuh tiga kali lipat, tapi HR hanya merencanakan pelatihan kepemimpinan sehari. Pimpinan mengganti rencananya dengan jalur pemimpin: setiap level punya bekal yang jelas, dan calon pemimpin disiapkan sebelum cabang baru dibuka.",
+   "example": "Perusahaan dengan 300 karyawan mau tumbuh tiga kali lipat, tapi HR hanya merencanakan pelatihan kepemimpinan sehari. Pimpinan mengganti rencananya dengan leadership pipeline: setiap level punya bekal yang jelas, dan calon pemimpin disiapkan sebelum cabang baru dibuka.",
    "trap": "Mempromosikan orang karena ia paling jago di pekerjaan lamanya, lalu membiarkannya belajar sendiri.",
    "diagram": "chain:Memimpin diri;Memimpin orang;Memimpin manajer;*Memimpin usaha",
-   "fit": "Merancang jalur pemimpin untuk seluruh usaha menentukan apakah usaha bisa tumbuh selama bertahun-tahun, jadi ini urusan pimpinan. Manajer memakainya untuk menyiapkan anak buah yang akan naik level.",
+   "fit": "Merancang leadership pipeline untuk seluruh usaha menentukan apakah usaha bisa tumbuh selama bertahun-tahun, jadi ini urusan pimpinan. Manajer memakainya untuk menyiapkan anak buah yang akan naik level.",
    "cat": "sdm"
   },
   {
@@ -1048,6 +1048,30 @@
    "diagram": "chain:Posisi kunci;Calon penerus;Pindahkan hubungan;*Tugas bertahap",
    "fit": "Siapa yang memimpin dan memegang hubungan penting menentukan nasib usaha selama bertahun-tahun. Untuk mengganti sementara satu orang yang cuti, cukup pakai kartu GWC atau RACI (Managerial).",
    "cat": "sdm"
+  },
+  {
+   "id": "fiveways",
+   "lvls": [
+    1,
+    2
+   ],
+   "name": "Sulit menyusun strategi marketing",
+   "tool": "5 Ways: Leads, Offer, Buy more, Buy often, Affiliate",
+   "when": "Kamu tahu penjualan harus naik, tapi bingung harus mulai dari mana, dan ide marketing yang muncul cuma diskon atau iklan.",
+   "steps": [
+    "Leads: bagaimana caranya mendatangkan perhatian sebanyak mungkin dari calon pembeli yang tepat?",
+    "Offer: bagaimana caranya membuat penawaran yang membuat orang mau membeli saat ini juga, misalnya dengan garansi, bonus, atau batas waktu?",
+    "Buy more: bagaimana caranya membuat orang yang sudah membeli mau membeli lebih banyak, misalnya dengan paket bundling atau produk tambahan?",
+    "Buy often: bagaimana caranya membuat orang lebih sering membeli, misalnya dengan membership, kartu stempel, atau langganan?",
+    "Affiliate: bagaimana caranya membuat orang lain ikut menjualkan produkmu, misalnya dengan komisi untuk reseller, affiliate, atau pelanggan yang merekomendasikan?",
+    "Tulis 2–3 ide untuk tiap jalur, lalu mulai dari jalur yang paling murah dan paling cepat dicoba."
+   ],
+   "case": 281,
+   "example": "Kedai bakso dengan 3 outlet ingin omzet naik 30%, padahal selama ini hanya mengandalkan diskon. Manajer marketing menulis ide untuk kelima jalur, lalu memulai dari dua yang paling murah: kartu stempel untuk pelanggan tetap dan paket makan siang untuk kantor di sekitar outlet.",
+   "trap": "Hanya mengejar pembeli baru lewat iklan, padahal pembeli yang sudah ada lebih murah untuk diajak membeli lagi dan lebih sering.",
+   "diagram": "chain:Leads;Offer;Buy more;Buy often;*Affiliate",
+   "fit": "Di level Managerial, kelima jalur dipakai untuk menyusun rencana marketing beberapa bulan ke depan. Di level Strategist, pilihan jalur mana yang dikejar menentukan arah pertumbuhan usaha bertahun-tahun; di usaha kecil, owner yang memegangnya.",
+   "cat": "marketing"
   }
  ],
  "levels": [

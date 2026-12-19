@@ -12,6 +12,11 @@
   "rep": 0,
   "trap": "Rugi berbulan-bulan memang terasa seperti urusan besar.",
   "why": "Yang rugi hanya 1 dari 12 outlet, dan sewanya tinggal 8 bulan. Owner cukup memberi manajer operasional target dan tenggat waktu: outlet itu diperbaiki atau ditutup.",
+  "jx": [
+   "Outletnya sudah rugi 4 bulan dan sewanya masih jalan 8 bulan, jadi dampaknya terasa berbulan-bulan. Bukan bertahun-tahun, karena kontraknya selesai sebelum setahun.",
+   "Yang terlibat manajer operasional, keuangan, dan kru outlet, jadi beberapa bagian. Belum sampai seluruh perusahaan, karena 11 outlet lain tetap berjalan normal.",
+   "Menutup outlet atau mengubah menu dan jadwal bisa diatur ulang, tapi ada biaya dan orang yang terdampak, jadi repot. Bukan susah, karena sewanya akan habis dalam 8 bulan."
+  ],
   "fw": "rocks",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -29,6 +34,11 @@
   "rep": 0,
   "trap": "Ceritanya mirip dengan kasus outlet rugi di usaha yang punya 12 outlet.",
   "why": "Kalau usahanya cuma punya 2 outlet, satu outlet berarti separuh bisnis. Sisa sewanya masih 4,5 tahun, jadi susah untuk mundur. Ini memang urusan owner.",
+  "jx": [
+   "Kontrak sewanya masih 4,5 tahun lagi, jadi dampaknya bertahun-tahun.",
+   "Outlet ini separuh usaha dan menyerap separuh modal, jadi nasib seluruh usaha ikut dipertaruhkan. Bukan sekadar beberapa bagian.",
+   "Keluar dari kontrak 5 tahun itu mahal, dan modal yang sudah tertanam susah ditarik. Bukan sekadar repot."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Pegang"
@@ -46,6 +56,11 @@
   "rep": 0,
   "trap": "Bentuknya keluhan pelanggan, jadi kelihatannya cukup diurus CS.",
   "why": "Videonya sudah ditonton ratusan ribu orang, dan nama brand ikut terbawa. Keputusan menarik produk atau tidak ada di tangan direksi. CS tetap membalas komentar sambil menunggu keputusan itu.",
+  "jx": [
+   "Krisis seperti ini biasanya reda dalam beberapa bulan, tapi lebih lama dari hitungan minggu karena nama brand sudah tercoreng. Belum bertahun-tahun kalau ditangani dengan benar.",
+   "Video ditonton 200 ribu orang dan nama brand disebut di kolom komentar, jadi pihak luar sudah terdampak. Bukan cuma beberapa bagian.",
+   "Sikap brand di depan publik, misalnya menarik produk atau membantah, tidak bisa ditarik kembali setelah diumumkan."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -63,6 +78,11 @@
   "rep": 0,
   "trap": "Kasusnya mirip dengan video serum yang viral, jadi direktur ingin turun tangan.",
   "why": "Yang mengeluh baru 3 orang, lewat chat pribadi, dan hasil QC-nya aman. Manajer QC cukup mengecek ulang batch itu, dan CS mengurus ketiga pelanggannya.",
+  "jx": [
+   "Tiga keluhan lewat chat bisa dicek dan diselesaikan dalam hitungan hari. Tidak ada yang membuat dampaknya bertahan berbulan-bulan.",
+   "Perlu QC untuk mengecek batch dan CS untuk melayani pelanggan, jadi beberapa bagian. Belum sampai pihak luar, karena tidak ada unggahan publik.",
+   "Membalas pelanggan dan mengecek ulang batch gampang dikoreksi kalau keliru."
+  ],
   "fw": "fishbone",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -80,6 +100,11 @@
   "rep": 0,
   "trap": "Ada kata \"pesaing\" dan \"AI\", jadi kedengarannya gawat.",
   "why": "Pelanggan tidak pergi dan penjualan tidak turun. Fitur itu cukup dimasukkan ke daftar rencana produk lewat Head of Product. Tidak perlu rapat besar.",
+  "jx": [
+   "Fitur baru pesaing bisa memengaruhi rencana produk beberapa bulan ke depan. Bukan hitungan minggu, tapi juga belum bertahun-tahun karena pelanggan tidak bergerak.",
+   "Yang perlu bergerak tim produk dan sales, jadi beberapa bagian. Belum sampai pihak luar, karena pelanggan dan calon pembeli tidak berubah.",
+   "Memasukkan fitur ke daftar rencana produk gampang diubah lagi kapan saja."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -97,6 +122,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini cuma urusan memperbaiki mesin.",
   "why": "Pabrik hanya punya satu lini, dan pelanggan terbesar bisa menagih denda. Pilihannya maklon dulu, bernegosiasi dengan pelanggan, atau mengirim suku cadang lewat udara. Direksi yang memutuskan.",
+  "jx": [
+   "Suku cadang baru datang 6 minggu lagi, dan denda dari pelanggan terbesar bisa terasa beberapa bulan. Belum bertahun-tahun, karena mesinnya bisa diperbaiki.",
+   "Pelanggan terbesar dan kontrak dendanya ikut terdampak, jadi pihak luar sudah terlibat. Bukan cuma bagian produksi dan pembelian.",
+   "Pilihan maklon, negosiasi, atau kirim suku cadang lewat udara ada biayanya dan perlu diatur, jadi repot. Bukan susah, karena tidak ada yang mengikat bertahun-tahun."
+  ],
   "fw": "toc",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -114,6 +144,11 @@
   "rep": 0,
   "trap": "Kejadiannya sama dengan kasus pabrik yang hanya punya satu lini.",
   "why": "Masih ada 7 lini lain yang bisa menutup kekurangannya. Cukup tim produksi dan perencanaan yang mengatur.",
+  "jx": [
+   "Perbaikannya 6 minggu, jadi dampaknya sekitar satu sampai dua bulan. Bukan bertahun-tahun.",
+   "Produksi dan perencanaan perlu mengatur ulang jadwal dan lembur, jadi beberapa bagian. Belum sampai pelanggan, karena 7 lini lain menutup kekurangannya.",
+   "Jadwal lembur dan pengalihan lini gampang diubah lagi."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -131,6 +166,11 @@
   "rep": 1,
   "trap": "Uang yang hilang terasa serius, jadi GM merasa harus mengecek sendiri.",
   "why": "Jumlahnya kecil, tapi muncul terus di banyak toko. GM cukup meminta manajer operasional membuat cara cek kas harian, lalu melihat hasilnya saja.",
+  "jx": [
+   "Selisihnya kecil dan bisa langsung ditelusuri tiap minggu. Kalau cara cek kasnya dibenahi, dampaknya selesai dalam hitungan minggu.",
+   "Terjadi di 6 dari 9 toko dan melibatkan operasional serta keuangan, jadi beberapa bagian. Belum sampai pihak luar.",
+   "Cara cek kas harian gampang diubah kalau ternyata kurang pas."
+  ],
   "fw": "scorecard",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -148,6 +188,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan satu orang saja.",
   "why": "Driver lain pasti tahu hasilnya, jadi keputusan ini akan menjadi patokan gaji semua driver. Kepala operasional menyusun aturan gajinya, lalu owner menyetujuinya.",
+  "jx": [
+   "Keputusan ini akan jadi patokan gaji para driver selama beberapa bulan ke depan. Belum bertahun-tahun, karena aturan gaji bisa ditinjau setiap tahun.",
+   "Yang terlibat hanya tim driver dan atasannya. Driver lain memang ikut tahu hasilnya, tapi mereka masih satu tim.",
+   "Gaji yang sudah dinaikkan susah diturunkan lagi, jadi repot. Tapi aturan gajinya masih bisa disesuaikan, jadi belum termasuk keputusan yang mahal sekali."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -165,6 +210,11 @@
   "rep": 0,
   "trap": "Bentuknya seperti negosiasi gaji biasa.",
   "why": "Driver ini memegang klien yang membawa 40% pendapatan. Kalau klien ikut pergi, susah untuk mendapatkannya kembali. Eskalasi ke owner.",
+  "jx": [
+   "Kalau klien 40% itu ikut pergi, usahanya butuh berbulan-bulan untuk mencari pengganti. Belum bertahun-tahun kalau klien bisa dipertahankan.",
+   "Klien terbesar, yang membawa 40% pendapatan, ikut dipertaruhkan. Jadi pihak luar dan nasib usaha terdampak.",
+   "Klien besar yang sudah pergi susah kembali, dan gaji yang dinaikkan susah diturunkan."
+  ],
   "fw": "jtbd",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -182,6 +232,11 @@
   "rep": 0,
   "trap": "Negosiasi perpanjangan kontrak terasa seperti urusan rutin.",
   "why": "Klien ini membawa 35% pendapatan, dan diskonnya terkunci selama 2 tahun. Laba perusahaan ikut dipertaruhkan. Eskalasi ke direksi.",
+  "jx": [
+   "Diskonnya terkunci selama 2 tahun kontrak, jadi dampaknya bertahun-tahun.",
+   "Klien ini membawa 35% pendapatan, jadi pihak luar dan laba seluruh perusahaan terdampak.",
+   "Diskon untuk kontrak 2 tahun susah dicabut, tapi masih bisa dinegosiasikan ulang saat perpanjangan berikutnya. Jadi repot, belum susah sekali."
+  ],
   "fw": "nego",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -199,6 +254,11 @@
   "rep": 0,
   "trap": "Permintaannya melanggar aturan harga, jadi terdengar perlu CEO.",
   "why": "Kliennya kecil, dan aturannya sudah jelas: Head of Sales yang memutuskan.",
+  "jx": [
+   "Satu diskon untuk klien kecil selesai dalam satu transaksi. Dampaknya hitungan minggu.",
+   "Cukup sales dan Head of Sales yang memutuskan, sesuai aturan yang sudah ada. Satu tim.",
+   "Diskon yang sudah diberikan bisa jadi patokan klien itu, jadi agak repot ditarik. Tapi kliennya kecil, jadi belum susah."
+  ],
   "fw": "nego",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -216,6 +276,11 @@
   "rep": 0,
   "trap": "Solusinya kelihatan sederhana: cukup perbarui modul.",
   "why": "Produk utama bimbel, yang menyumbang 70% pendapatan, bisa tidak laku selama bertahun-tahun. Memperbarui modul tetap tugas koordinator, tapi arah produknya diputuskan pimpinan.",
+  "jx": [
+   "Format ujian baru berlaku bertahun-tahun, dan produk utama bimbel bisa tidak laku sepanjang itu.",
+   "Produk yang menyumbang 70% pendapatan terancam, jadi seluruh usaha terdampak.",
+   "Mengganti arah produk bisa dikoreksi tiap angkatan, walau butuh biaya dan waktu. Jadi repot, belum susah sekali."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -233,6 +298,11 @@
   "rep": 0,
   "trap": "Rating online terdengar seperti urusan nama baik brand.",
   "why": "Sebabnya jelas: kebersihan kamar menurun sejak supervisor diganti. Kepala housekeeping bisa memperbaikinya dalam beberapa bulan.",
+  "jx": [
+   "Rating bisa naik lagi dalam beberapa bulan kalau kebersihannya diperbaiki. Lebih dari hitungan minggu, tapi belum bertahun-tahun.",
+   "Housekeeping, front office, dan bagian yang mengurus ulasan ikut bergerak, jadi beberapa bagian. Tamu memang terdampak, tapi sebabnya di dalam dan bisa diperbaiki.",
+   "Mengganti supervisor atau cara kerja kebersihan gampang dikoreksi."
+  ],
   "fw": "process",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -250,6 +320,11 @@
   "rep": 0,
   "trap": "Bentuknya keluhan tamu sehari-hari.",
   "why": "Sebabnya proyek tol selama 2 tahun, dan itu di luar kendali hotel. Pilihannya mengganti sasaran tamu, menurunkan harga, atau memasang peredam suara. Direksi yang memutuskan.",
+  "jx": [
+   "Proyek tolnya berlangsung 2 tahun, jadi dampaknya bertahun-tahun.",
+   "Sebabnya dari luar dan menyangkut sasaran tamu seluruh hotel, jadi pihak luar dan seluruh usaha terdampak.",
+   "Mengganti sasaran tamu atau memasang peredam butuh biaya, tapi masih bisa disesuaikan lagi setelah proyek selesai. Jadi repot."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -267,6 +342,11 @@
   "rep": 0,
   "trap": "Rencana promonya membuat masalah ini kelihatan kecil.",
   "why": "Kalau prinsipal mulai berjualan sendiri, peran distributor terancam. Ini soal model usaha, bukan soal promo.",
+  "jx": [
+   "Prinsipal yang mulai berjualan langsung akan mengubah peran distributor selama bertahun-tahun.",
+   "Prinsipal dan toko pelanggan adalah pihak luar, dan model usaha distributor secara keseluruhan ikut terancam.",
+   "Kalau distributor kehilangan peran di mata prinsipal, posisinya susah direbut kembali."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -284,6 +364,11 @@
   "rep": 0,
   "trap": "Perubahan aturan marketplace terdengar besar.",
   "why": "Marketplace cuma menyumbang 9% penjualan. Dampaknya kecil, dan harga di sana bisa disesuaikan. Cukup diurus tim marketing dan keuangan.",
+  "jx": [
+   "Marketplace hanya 9% penjualan, dan harganya bisa disesuaikan dalam beberapa bulan. Bukan bertahun-tahun.",
+   "Marketing dan keuangan perlu menyesuaikan harga, jadi beberapa bagian. Belum seluruh perusahaan, karena 91% penjualan lewat reseller.",
+   "Harga di marketplace gampang diubah lagi."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -301,6 +386,11 @@
   "rep": 0,
   "trap": "Faktanya sama dengan kasus marketplace yang hanya 9% penjualan.",
   "why": "Di sini marketplace menyumbang 70% penjualan dan labanya tipis. Kenaikan 2% memotong hampir seperempat laba. Ketergantungan sebesar ini pada satu tempat jualan adalah urusan direksi.",
+  "jx": [
+   "Ketergantungan 70% pada satu marketplace dan laba yang tipis akan terus terasa bertahun-tahun kalau tidak diubah.",
+   "Kenaikan 2% memotong hampir seperempat laba seluruh perusahaan, jadi seluruh usaha terdampak.",
+   "Mengurangi ketergantungan pada marketplace bisa dilakukan bertahap, walau repot. Belum susah sekali."
+  ],
   "fw": "jtbd",
   "lvl": 2,
   "verdict": "Pegang"
@@ -318,6 +408,11 @@
   "rep": 0,
   "trap": "Kata \"denda\" membuat direktur cemas.",
   "why": "Keterlambatannya masih di bawah batas denda. Project manager mengatur percepatan, dan direktur cukup memantau.",
+  "jx": [
+   "Telatnya 3 minggu, dan bisa dikejar dalam hitungan minggu. Bukan berbulan-bulan.",
+   "Project manager, tim lapangan, dan klien perlu berkoordinasi, jadi beberapa bagian. Belum sampai seluruh perusahaan.",
+   "Kalau telatnya lewat 4 minggu, denda mulai berlaku dan susah dibatalkan. Jadi keputusan percepatannya repot kalau salah."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -335,6 +430,11 @@
   "rep": 0,
   "trap": "Mencari subkontraktor pengganti terasa seperti tugas project manager.",
   "why": "Proyek ini separuh pendapatan tahun ini. Negosiasi dengan klien, pendanaan, dan pemilihan pengganti diputuskan direksi.",
+  "jx": [
+   "Mencari pengganti dan menyelesaikan proyek butuh beberapa bulan. Belum bertahun-tahun, karena proyeknya punya akhir.",
+   "Proyek ini 50% pendapatan tahun ini, jadi seluruh perusahaan dan klien terdampak.",
+   "Keputusan soal dana dan pengganti di proyek sebesar ini mahal kalau salah."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -352,6 +452,11 @@
   "rep": 0,
   "trap": "Semua orang melihat kejadiannya, jadi terasa seperti krisis.",
   "why": "Kejadiannya baru sekali dalam setahun dan sistem sudah pulih. Tim engineering mencari sebabnya, dan CEO cukup membaca laporannya.",
+  "jx": [
+   "Server sudah pulih, dan ini kejadian pertama dalam setahun. Dampaknya selesai dalam hitungan hari.",
+   "Cukup tim engineering yang mencari sebabnya. Satu tim.",
+   "Perbaikan teknisnya gampang dikoreksi kalau ternyata keliru."
+  ],
   "fw": "aar",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -369,6 +474,11 @@
   "rep": 1,
   "trap": "Masalahnya teknis dan berulang, jadi kelihatannya urusan tim IT.",
   "why": "Dua klien besar sudah mengirim surat peringatan. Kalau mereka pergi, susah untuk kembali. Eskalasi ke CTO dan CEO.",
+  "jx": [
+   "Kalau klien besar pergi, perusahaan butuh berbulan-bulan untuk menggantinya. Belum bertahun-tahun kalau masalahnya diperbaiki sekarang.",
+   "Dua klien besar yang membawa 30% pendapatan sudah mengirim surat peringatan. Pihak luar terdampak.",
+   "Klien besar yang sudah pergi karena layanan buruk susah kembali."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -386,6 +496,11 @@
   "rep": 0,
   "trap": "Kenaikan harga bahan biasanya diurus bagian pembelian.",
   "why": "Kalau dihitung, tiga perempat laba hilang. Menaikkan harga, mengganti menu, atau mencari pemasok lain akan menentukan nasib usaha. Owner yang memegang keputusan ini.",
+  "jx": [
+   "Kenaikan harga ayam biasanya bertahan beberapa bulan. Belum tentu bertahun-tahun, karena harga bahan bisa turun lagi.",
+   "Tiga perempat laba hilang, jadi nasib seluruh usaha terdampak.",
+   "Menaikkan harga jual atau mengganti menu bisa diatur ulang, tapi ada risiko pelanggan pergi. Jadi repot."
+  ],
   "fw": "price",
   "lvl": 2,
   "verdict": "Pegang"
@@ -403,6 +518,11 @@
   "rep": 0,
   "trap": "Faktanya sama dengan kasus usaha yang punya 3 outlet.",
   "why": "Ada 3 pemasok cadangan, dan daya tawar perusahaan besar. Tim pembelian yang mengurusnya.",
+  "jx": [
+   "Kenaikan harga bisa diatasi dalam beberapa bulan lewat pemasok cadangan. Bukan bertahun-tahun.",
+   "Tim pembelian dan keuangan perlu bergerak, jadi beberapa bagian. Belum seluruh perusahaan, karena ada 3 pemasok cadangan dan daya tawar besar.",
+   "Pindah ke pemasok cadangan gampang dibalikin."
+  ],
   "fw": "nego",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -420,6 +540,11 @@
   "rep": 0,
   "trap": "Rugi stoknya besar, jadi terasa seperti salah arah.",
   "why": "Ini masalah satu musim. Menjual sisa stok dengan diskon dan memperbaiki perkiraan stok adalah tugas manajer.",
+  "jx": [
+   "Stok yang tidak laku memengaruhi satu musim, yaitu beberapa bulan. Bukan bertahun-tahun.",
+   "Merchandising, toko, dan keuangan terlibat dalam diskon dan perkiraan stok. Beberapa bagian.",
+   "Diskon cuci gudang dan perkiraan stok berikutnya masih bisa disesuaikan, walau rugi yang sudah terjadi tidak kembali. Jadi repot."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Pegang"
@@ -437,6 +562,11 @@
   "rep": 1,
   "trap": "Masalahnya muncul terus, jadi kelihatannya cukup memperbaiki cara menghitung stok.",
   "why": "Sebabnya datang dari pasar: pesaing online jauh lebih murah. Perbaikan di dalam saja tidak cukup. Ini soal model usaha.",
+  "jx": [
+   "Sudah tiga musim berturut-turut dan sebabnya pesaing online, jadi dampaknya bertahun-tahun.",
+   "Pesaing di pasar dan model usaha seluruh perusahaan terdampak.",
+   "Mengubah model usaha bisa dilakukan bertahap, walau repot. Belum susah sekali."
+  ],
   "fw": "canvas",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -454,6 +584,11 @@
   "rep": 0,
   "trap": "Angka karyawan keluar sering dianggap masalah besar.",
   "why": "Angkanya masih normal untuk industri ini. Cukup diurus HR dan manajer operasional.",
+  "jx": [
+   "Angka keluar masuk kru dipantau bulanan, dan dampaknya terasa beberapa bulan. Bukan bertahun-tahun.",
+   "HR dan operasional yang mengurus, jadi beberapa bagian. Belum sampai seluruh perusahaan, karena angkanya masih normal.",
+   "Program rekrutmen dan retensi gampang diubah."
+  ],
   "fw": "scorecard",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -471,6 +606,11 @@
   "rep": 0,
   "trap": "Karyawan keluar terdengar seperti urusan HR.",
   "why": "Tanpa store manager, rencana membuka 6 outlet bisa gagal. Pertanyaannya bukan cara menahan orang, tapi cara menyiapkan pemimpin baru lebih cepat.",
+  "jx": [
+   "Rencana membuka 6 outlet tahun depan bisa gagal, dan menyiapkan pemimpin butuh bertahun-tahun.",
+   "Operasional, HR, dan rencana ekspansi ikut terdampak, jadi beberapa bagian. Belum sampai pihak luar.",
+   "Program menyiapkan pemimpin bisa disesuaikan di tengah jalan, walau butuh waktu. Jadi repot."
+  ],
   "fw": "leadpipe",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -488,6 +628,11 @@
   "rep": 0,
   "trap": "Takut kehilangan orang bagus terasa mengancam.",
   "why": "Belum ada tanda mereka akan pergi. Menjaga mereka adalah tugas HR. Tugas owner adalah memikirkan cara menyiapkan lebih banyak orang seperti mereka.",
+  "jx": [
+   "Rencana menyiapkan lebih banyak store manager butuh beberapa bulan. Belum bertahun-tahun, karena belum ada yang pergi.",
+   "HR dan operasional terlibat, jadi beberapa bagian.",
+   "Program pengembangan bisa diubah, tapi butuh waktu dan biaya. Jadi repot."
+  ],
   "fw": "amp",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -505,6 +650,11 @@
   "rep": 0,
   "trap": "Puluhan juta terasa besar.",
   "why": "Jumlahnya kurang dari 0,2% omzet. Tim penagihan dan sales cukup menagih dan membatasi kredit toko itu.",
+  "jx": [
+   "Tunggakan bisa ditagih dan kreditnya dibatasi dalam hitungan minggu.",
+   "Tim penagihan dan sales perlu bergerak bersama, jadi beberapa bagian.",
+   "Batas kredit gampang diubah lagi kalau toko itu sudah membayar."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -522,6 +672,11 @@
   "rep": 0,
   "trap": "Nominal tunggakannya sama dengan tunggakan toko kecil.",
   "why": "Yang menunggak adalah mitra yang membawa hampir separuh penjualan. Memberi tempo 90 hari atau tidak menyangkut kas perusahaan. Eskalasi ke direksi.",
+  "jx": [
+   "Tempo 90 hari dan risiko kehilangan mitra besar terasa beberapa bulan. Belum bertahun-tahun kalau mitranya tetap.",
+   "Mitra yang membawa hampir separuh penjualan ikut terdampak, jadi pihak luar dan kas perusahaan terlibat.",
+   "Tempo yang sudah diberikan susah ditarik lagi, tapi bisa dinegosiasikan saat jatuh tempo. Jadi repot."
+  ],
   "fw": "nego",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -539,6 +694,11 @@
   "rep": 0,
   "trap": "Kata \"audit\" terdengar penting.",
   "why": "Temuannya kecil dan tenggatnya jelas. Ini tugas manajer QA.",
+  "jx": [
+   "Perbaikannya harus selesai dalam 60 hari, jadi dampaknya sekitar dua bulan. Bukan bertahun-tahun.",
+   "QA dan bagian yang terkena temuan perlu memperbaiki bersama, jadi beberapa bagian.",
+   "Perbaikan atas temuan kecil gampang dikoreksi."
+  ],
   "fw": "process",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -556,6 +716,11 @@
   "rep": 0,
   "trap": "Kelihatannya cuma perlu menambah satu sertifikat.",
   "why": "Tanpa sertifikat itu, pembeli yang menyumbang 40% ekspor akan pergi, dan mendapatkannya butuh investasi besar. Eskalasi ke direksi.",
+  "jx": [
+   "Investasi sertifikasi dan kontrak ekspor berlaku bertahun-tahun.",
+   "Pembeli yang menyumbang 40% ekspor ikut terdampak, jadi pihak luar dan seluruh usaha terlibat.",
+   "Investasi sertifikasi itu mahal, dan pembeli yang sudah pergi susah kembali."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -573,6 +738,11 @@
   "rep": 0,
   "trap": "Cuma satu transaksi, jadi kelihatannya kecil.",
   "why": "Harga ini akan dipakai pelanggan besar lain sebagai patokan. Sekali diberikan, diskonnya susah ditarik kembali.",
+  "jx": [
+   "Harga ini akan dipakai pelanggan besar lain sebagai patokan selama bertahun-tahun.",
+   "Pelanggan besar lain adalah pihak luar yang akan meminta harga sama, dan posisi harga seluruh perusahaan di pasar ikut terdampak.",
+   "Diskon yang sudah menjadi patokan pasar susah ditarik kembali."
+  ],
   "fw": "price",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -590,6 +760,11 @@
   "rep": 0,
   "trap": "CEO merasa harga adalah urusan pimpinan.",
   "why": "Aturannya sudah ada: sales manager boleh memberi diskon sampai 20%. Kalau CEO tetap ikut memeriksa, aturan itu jadi tidak berguna.",
+  "jx": [
+   "Satu diskon dalam batas wewenang selesai dalam satu transaksi. Dampaknya hitungan minggu.",
+   "Cukup tim sales yang memutuskan, sesuai aturan yang sudah ada. Satu tim.",
+   "Diskon dalam batas aturan gampang dikoreksi di transaksi berikutnya."
+  ],
   "fw": "eisenhower",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -607,6 +782,11 @@
   "rep": 0,
   "trap": "Mencari dokter pengganti kelihatan seperti rekrutmen biasa.",
   "why": "Tanpa dokter, klinik berhenti total. Ini menyangkut nasib usaha.",
+  "jx": [
+   "Mencari dokter pengganti dan mengurus izinnya butuh beberapa bulan. Belum bertahun-tahun kalau penggantinya ketemu.",
+   "Tanpa dokter, klinik berhenti total, jadi seluruh usaha dan pasien terdampak.",
+   "Kalau klinik sempat berhenti dan pasien pindah, mereka susah kembali."
+  ],
   "fw": "jtbd",
   "lvl": 2,
   "verdict": "Pegang"
@@ -624,6 +804,11 @@
   "rep": 0,
   "trap": "Kasusnya sama dengan klinik yang hanya punya satu dokter.",
   "why": "Ada dokter cadangan antarcabang, dan cara penugasannya sudah ada. Area manager yang mengurusnya.",
+  "jx": [
+   "Ada dokter cadangan, jadi penggantinya bisa ditugaskan dalam hitungan hari atau minggu.",
+   "Cukup area manager dan cabang itu yang mengatur. Satu tim.",
+   "Penugasan dokter cadangan gampang diubah lagi."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -641,6 +826,11 @@
   "rep": 0,
   "trap": "Naik 25% terdengar berbahaya.",
   "why": "Hitungannya masih untung, karena setiap pelanggan masih membawa 3,5 kali biaya iklannya. Head of marketing yang mengatur.",
+  "jx": [
+   "Biaya iklan dipantau per kuartal, jadi dampaknya beberapa bulan. Bukan bertahun-tahun, karena hitungannya masih untung.",
+   "Marketing dan keuangan perlu melihat angkanya bersama, jadi beberapa bagian.",
+   "Pengaturan iklan gampang diubah kapan saja."
+  ],
   "fw": "pipeline",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -658,6 +848,11 @@
   "rep": 1,
   "trap": "Kelihatannya cukup mengatur ulang iklan.",
   "why": "Biaya iklan sudah hampir sama dengan nilai pelanggan, dan uang tinggal cukup untuk 9 bulan. Ini soal cara usaha mendapatkan pelanggan, bukan soal pengaturan iklan.",
+  "jx": [
+   "Biaya iklan sudah naik tiga kuartal, dan uang tinggal cukup untuk 9 bulan. Cara usaha mendapatkan pelanggan perlu diubah untuk bertahun-tahun ke depan.",
+   "Kelangsungan seluruh usaha terdampak, karena uangnya tinggal cukup untuk 9 bulan.",
+   "Cara mendapatkan pelanggan bisa diubah bertahap, walau repot dan waktunya sempit."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -675,6 +870,11 @@
   "rep": 0,
   "trap": "Membeli software terdengar seperti keputusan direksi.",
   "why": "Biayanya kecil dan kontraknya cuma setahun. Manajer operasional yang memutuskan.",
+  "jx": [
+   "Kontraknya 1 tahun, jadi dampaknya berbulan-bulan. Bukan bertahun-tahun.",
+   "Gudang, operasional, dan keuangan memakai software ini, jadi beberapa bagian.",
+   "Kontrak setahun bisa tidak diperpanjang, tapi pindah sistem tetap repot."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -692,6 +892,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini proyek IT.",
   "why": "Nilainya Rp2 miliar, waktunya 18 bulan, dan semua cara kerja berubah. Kalau sudah berjalan, susah untuk mundur. Direksi yang memutuskan.",
+  "jx": [
+   "Implementasinya 18 bulan dan dipakai bertahun-tahun.",
+   "Semua proses kerja berubah, jadi semua bagian terlibat. Tapi belum sampai pihak luar, jadi beberapa bagian.",
+   "Kalau sudah jalan, mundur dari ERP senilai Rp2 miliar itu mahal sekali."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -709,6 +914,11 @@
   "rep": 0,
   "trap": "Pencurian terasa harus ditangani langsung oleh owner.",
   "why": "Prosedurnya sudah ada. HR yang memprosesnya, dan owner tidak perlu turun tangan.",
+  "jx": [
+   "Kasus satu karyawan bisa selesai dalam hitungan minggu sesuai prosedur.",
+   "Cukup HR yang memproses sesuai prosedur. Satu tim.",
+   "Sanksi untuk karyawan, apalagi pemecatan, susah dibatalkan. Jadi repot kalau salah."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -726,6 +936,11 @@
   "rep": 0,
   "trap": "Bentuknya seperti kasus disiplin karyawan.",
   "why": "Nilainya Rp1,2 miliar, berlangsung 2 tahun, mungkin melibatkan pelaku lain, dan menyangkut pemasok. Pemilik dan direksi yang memegangnya.",
+  "jx": [
+   "Kasusnya berlangsung 2 tahun, dan dampak ke kepercayaan serta hukum bertahun-tahun.",
+   "Pemasok, kemungkinan pelaku lain, dan urusan hukum terlibat. Pihak luar terdampak.",
+   "Langkah hukum dan sanksi untuk kepala area susah ditarik kembali."
+  ],
   "fw": "culture",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -743,6 +958,11 @@
   "rep": 0,
   "trap": "Keluhan di grup orang tua terasa berisiko.",
   "why": "Masalahnya satu tutor di satu kelas, dan gampang diperbaiki. Koordinator cabang yang mengurusnya.",
+  "jx": [
+   "Keluhan soal satu tutor bisa diselesaikan dalam hitungan minggu.",
+   "Cukup koordinator cabang dan tutor itu. Satu tim.",
+   "Teguran atau penyesuaian cara mengajar gampang dikoreksi."
+  ],
   "fw": "complaint",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -760,6 +980,11 @@
   "rep": 1,
   "trap": "Lembur kelihatannya urusan supervisor.",
   "why": "Sebabnya klien sering meminta revisi di luar kesepakatan. Manajer perlu membuat aturan revisi yang dimasukkan ke kontrak.",
+  "jx": [
+   "Lembur sudah naik 3 bulan, dan aturan revisi baru akan terasa beberapa bulan. Bukan bertahun-tahun.",
+   "Tim kreatif, account, dan keuangan terlibat, jadi beberapa bagian.",
+   "Aturan revisi di kontrak gampang diubah lagi di kontrak berikutnya."
+  ],
   "fw": "rocks",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -777,6 +1002,11 @@
   "rep": 0,
   "trap": "Menyewa gudang terdengar seperti keputusan besar.",
   "why": "Sewanya cuma 6 bulan untuk musim ramai. Manajer operasional dan keuangan yang memutuskan.",
+  "jx": [
+   "Sewa gudangnya 6 bulan, jadi dampaknya beberapa bulan. Bukan bertahun-tahun.",
+   "Operasional dan keuangan terlibat, jadi beberapa bagian.",
+   "Sewa 6 bulan tidak perlu diperpanjang, jadi gampang dibalikin."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -794,6 +1024,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini peluang bagus untuk tim sales.",
   "why": "Perusahaan akan terikat 5 tahun, harus mengejar target naik 60%, dan makin bergantung pada satu prinsipal. Direksi yang memutuskan.",
+  "jx": [
+   "Kontrak eksklusifnya 5 tahun, jadi dampaknya bertahun-tahun.",
+   "Prinsipal, target penjualan, dan seluruh usaha terikat, jadi pihak luar terdampak.",
+   "Kontrak eksklusif 5 tahun susah dan mahal untuk dibatalkan."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -811,6 +1046,11 @@
   "rep": 0,
   "trap": "Menghapus unggahan kelihatannya tugas admin media sosial.",
   "why": "Sikap brand di depan publik tidak bisa ditarik kembali. Eskalasi ke brand manager dan direksi.",
+  "jx": [
+   "Krisis influencer biasanya reda dalam beberapa bulan. Lebih lama dari hitungan minggu karena nama brand ikut terseret.",
+   "Publik, pelanggan, dan nama brand terdampak. Pihak luar terlibat.",
+   "Sikap brand di depan publik tidak bisa ditarik kembali."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -828,6 +1068,11 @@
   "rep": 0,
   "trap": "Kesalahannya dibuat pihak luar yang membawa nama brand.",
   "why": "Masalahnya kecil dan gampang diperbaiki. Admin cukup meminta affiliate itu merevisi kontennya.",
+  "jx": [
+   "Revisi konten satu affiliate selesai dalam hitungan hari.",
+   "Cukup admin affiliate yang meminta revisi. Satu tim.",
+   "Konten yang salah gampang diperbaiki."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -845,6 +1090,11 @@
   "rep": 0,
   "trap": "Harga solar kelihatannya biaya operasional biasa.",
   "why": "Kenaikannya hampir sebesar seluruh laba, dan tarif ke klien terkunci setahun. Negosiasi ulang dengan klien adalah urusan owner.",
+  "jx": [
+   "Tarifnya terkunci setahun, jadi dampaknya beberapa bulan sampai kontrak bisa dinegosiasikan ulang. Belum bertahun-tahun.",
+   "Kenaikannya hampir sebesar seluruh laba, jadi nasib seluruh usaha terdampak.",
+   "Negosiasi ulang dengan klien ada risikonya, tapi masih bisa diatur lagi. Jadi repot."
+  ],
   "fw": "nego",
   "lvl": 2,
   "verdict": "Pegang"
@@ -862,6 +1112,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan. Berani memutuskan sendiri?",
   "why": "Ini masalah harian, dan cadangannya ada. Supervisor langsung memakai mesin cadangan.",
+  "jx": [
+   "Mesin cadangan langsung bisa dipakai, jadi dampaknya hanya hari ini.",
+   "Cukup tim outlet itu. Satu tim.",
+   "Memakai mesin cadangan gampang dibalikin."
+  ],
   "fw": "eisenhower",
   "lvl": 0,
   "verdict": "Pegang"
@@ -879,6 +1134,11 @@
   "rep": 1,
   "trap": "Setiap kerusakan terasa seperti urusan outlet masing-masing.",
   "why": "Kerusakannya muncul terus di 10 outlet. Mengganti standar mesin dan vendornya adalah tugas manajer operasional.",
+  "jx": [
+   "Mengganti standar mesin di 10 outlet butuh beberapa bulan. Bukan bertahun-tahun.",
+   "Operasional, pembelian, dan 10 outlet terlibat, jadi beberapa bagian.",
+   "Ganti vendor dan standar mesin ada biayanya, tapi masih bisa diubah lagi. Jadi repot."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Eskalasikan"
@@ -896,6 +1156,11 @@
   "rep": 0,
   "trap": "Menu andalan terasa seperti hal yang tidak boleh salah sedikit pun.",
   "why": "Masalahnya di satu outlet, karena satu orang salah takar. Store leader cukup melatih ulang barista itu.",
+  "jx": [
+   "Melatih ulang satu barista selesai dalam hitungan hari.",
+   "Cukup tim di satu outlet itu. Satu tim.",
+   "Takaran yang salah gampang diperbaiki."
+  ],
   "fw": "sdt",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -913,6 +1178,11 @@
   "rep": 0,
   "trap": "Karena solusinya promo, masalahnya kelihatan seperti urusan marketing.",
   "why": "Pelanggan utama pindah karena harga, dan promo cuma menunda masalah. Mau berjualan ke siapa dan di harga berapa, pimpinan yang memutuskan.",
+  "jx": [
+   "Pelanggan utama pindah karena harga, dan arah harga serta sasaran pasar berlaku bertahun-tahun.",
+   "Pelanggan utama dan posisi usaha di pasar terdampak. Pihak luar terlibat.",
+   "Harga dan sasaran pasar bisa diubah lagi, walau butuh biaya dan waktu. Jadi repot."
+  ],
   "fw": "canvas",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -930,6 +1200,11 @@
   "rep": 0,
   "trap": "Kelihatannya cukup diurus bagian QC.",
   "why": "Sebabnya ada di pemasok, jadi QC dan bagian pembelian perlu bergerak bersama. Eskalasi ke manajer QA.",
+  "jx": [
+   "Kenaikan cacat bisa ditelusuri dan diperbaiki dalam hitungan minggu.",
+   "QC dan bagian pembelian perlu bergerak bersama pemasok, jadi beberapa bagian.",
+   "Mengganti batch atau menambah pengecekan gampang dikoreksi."
+  ],
   "fw": "fishbone",
   "lvl": 1,
   "verdict": "Eskalasikan"
@@ -947,6 +1222,11 @@
   "rep": 0,
   "trap": "Komplain pelanggan membuat panik.",
   "why": "Ini kejadian harian yang gampang diperbaiki. Admin mengirim ulang paketnya dan mengabari pelanggan.",
+  "jx": [
+   "Paket bisa dikirim ulang hari ini juga.",
+   "Cukup tim gudang. Satu tim.",
+   "Mengirim ulang paket gampang dilakukan."
+  ],
   "fw": "5whys",
   "lvl": 0,
   "verdict": "Pegang"
@@ -964,6 +1244,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini persaingan di tingkat cabang.",
   "why": "Klien utama mulai pindah karena pesaing lebih murah dan lebih cepat. Ini soal posisi perusahaan di pasar.",
+  "jx": [
+   "Pesaing yang lebih murah dan lebih cepat akan mengubah pasar selama bertahun-tahun.",
+   "Klien utama mulai pindah, jadi pihak luar dan posisi perusahaan di pasar terdampak.",
+   "Mengubah layanan dan harga bisa dilakukan bertahap, walau repot."
+  ],
   "fw": "jtbd",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -981,6 +1266,11 @@
   "rep": 0,
   "trap": "Angka konversi terdengar seperti angka bisnis yang penting.",
   "why": "Perubahannya bisa dikembalikan dengan satu klik, dan datanya jelas. Desainer bisa memutuskannya sendiri.",
+  "jx": [
+   "Perubahan warna tombol bisa dinilai dan diubah dalam hitungan minggu.",
+   "Cukup tim produk. Satu tim.",
+   "Warna tombol gampang dikembalikan, cukup dengan satu klik."
+  ],
   "fw": "pdca",
   "lvl": 0,
   "verdict": "Pegang"
@@ -998,6 +1288,11 @@
   "rep": 0,
   "trap": "Pertanyaannya terdengar teknis.",
   "why": "Satu klien besar meminta versi produk sendiri, dan versi itu harus dirawat bertahun-tahun. Direksi yang memutuskan.",
+  "jx": [
+   "Versi produk terpisah harus dirawat bertahun-tahun.",
+   "Klien yang membawa 25% pendapatan adalah pihak luar, dan permintaannya mengubah cara kerja seluruh tim produk.",
+   "Begitu versi terpisah dibuat dan dijanjikan ke klien, susah dihentikan."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1015,6 +1310,11 @@
   "rep": 0,
   "trap": "Bergantung pada satu orang terdengar gawat.",
   "why": "Cutinya sementara, dan masih ada 2 bulan untuk serah terima. Engineering manager yang mengaturnya.",
+  "jx": [
+   "Cutinya 3 bulan, jadi dampaknya beberapa bulan. Bukan bertahun-tahun, karena ia akan kembali.",
+   "Engineering dan bagian keuangan yang memakai billing terlibat, jadi beberapa bagian.",
+   "Rencana serah terima gampang diatur ulang, karena masih ada waktu 2 bulan."
+  ],
   "fw": "process",
   "lvl": 1,
   "verdict": "Pegang"
@@ -1032,6 +1332,11 @@
   "rep": 0,
   "trap": "Kasusnya mirip dengan kasus cuti, jadi kelihatannya bisa diatasi sendiri.",
   "why": "Kali ini ia keluar mendadak tanpa catatan, padahal semua tagihan lewat sistem itu. Anggaran dan vendor darurat diputuskan direksi, sementara manajer tetap mengerjakan sisi teknisnya.",
+  "jx": [
+   "Membangun ulang pengetahuan tentang sistem billing butuh beberapa bulan. Belum bertahun-tahun kalau langkah daruratnya tepat.",
+   "Billing memproses 100% pendapatan, jadi seluruh perusahaan terdampak.",
+   "Anggaran dan vendor darurat bisa diubah lagi, walau repot dan mahal."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1049,6 +1354,11 @@
   "rep": 0,
   "trap": "Tiga puluh kamar terasa banyak.",
   "why": "Ini pembatalan biasa. Revenue manager yang mengisi kembali kamar-kamar itu.",
+  "jx": [
+   "Pembatalan untuk minggu depan bisa diisi kembali dalam hitungan hari.",
+   "Cukup tim revenue dan reservasi. Satu tim.",
+   "Harga dan promo untuk mengisi kamar gampang diubah."
+  ],
   "fw": "pdca",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -1066,6 +1376,11 @@
   "rep": 0,
   "trap": "Komisi aplikasi booking biasanya diurus revenue manager.",
   "why": "Aplikasi itu membawa 60% tamu. Hotel terlalu bergantung pada satu jalur penjualan, dan labanya terus tergerus. Direksi yang memutuskan.",
+  "jx": [
+   "Ketergantungan pada aplikasi yang membawa 60% tamu akan terasa bertahun-tahun.",
+   "Aplikasi booking sebagai pihak luar dan laba seluruh hotel terdampak.",
+   "Mengurangi ketergantungan pada aplikasi bisa dilakukan bertahap, walau repot."
+  ],
   "fw": "nego",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1083,6 +1398,11 @@
   "rep": 0,
   "trap": "Kontrak dengan harga tetap terdengar berisiko.",
   "why": "Untung proyek ini turun sekitar 1,6 poin, dan itu hanya terjadi di 1 dari 10 proyek. Direktur proyek mengaturnya lewat penghematan desain dan pembelian.",
+  "jx": [
+   "Proyeknya masih berjalan beberapa bulan, dan dampak ke untung terasa sampai proyek selesai. Bukan bertahun-tahun.",
+   "Proyek, pembelian, dan desain terlibat, jadi beberapa bagian. Hanya 1 dari 10 proyek.",
+   "Penghematan desain dan pembelian bisa diatur, tapi kontrak harga tetap tidak bisa diubah. Jadi repot."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1100,6 +1420,11 @@
   "rep": 0,
   "trap": "Rencananya kelihatan seperti kerja marketing biasa.",
   "why": "Sebanyak 80% proyek datang dari satu klien yang berhenti selama 2 tahun. Mendekati divisi lain di klien yang sama tidak menyelesaikan masalah. Mencari pasar baru adalah urusan direksi.",
+  "jx": [
+   "Moratoriumnya 2 tahun, jadi dampaknya bertahun-tahun.",
+   "Sebanyak 80% proyek dari satu klien berhenti, jadi pihak luar dan seluruh usaha terdampak.",
+   "Mencari pasar baru bisa diarahkan ulang, walau butuh waktu dan biaya. Jadi repot."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1117,6 +1442,11 @@
   "rep": 0,
   "trap": "Mengubah jam buka terdengar seperti perubahan besar.",
   "why": "Ini cuma uji coba di 2 toko selama 3 bulan, dan gampang dihentikan. Area manager menjalankannya dengan target yang jelas.",
+  "jx": [
+   "Uji cobanya 3 bulan, jadi dampaknya beberapa bulan. Bukan bertahun-tahun.",
+   "Operasional toko, HR untuk shift, dan keamanan terlibat, jadi beberapa bagian.",
+   "Uji coba di 2 toko gampang dihentikan."
+  ],
   "fw": "scorecard",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1134,6 +1464,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini persaingan di tiap toko.",
   "why": "Lima dari tujuh toko terkena sekaligus. Mau tampil beda dari mereka atau mengganti arah usaha, owner yang memutuskan.",
+  "jx": [
+   "Minimarket besar yang buka di dekat tokomu akan bersaing bertahun-tahun.",
+   "Pesaing dan pelanggan di 5 dari 7 toko terdampak, jadi seluruh usaha terlibat.",
+   "Mengubah strategi toko bisa dilakukan bertahap, walau repot."
+  ],
   "fw": "canvas",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1151,6 +1486,11 @@
   "rep": 0,
   "trap": "Kejadiannya mirip pembajakan oleh pesaing.",
   "why": "Yang ikut pindah cuma 15 dari 400 siswa. Koordinator akademik yang mengurusnya.",
+  "jx": [
+   "Mengganti tutor dan menjaga siswa lain butuh beberapa bulan. Bukan bertahun-tahun.",
+   "Akademik dan bagian yang mengurus siswa terlibat, jadi beberapa bagian. Hanya 15 dari 400 siswa.",
+   "Langkah untuk menahan siswa gampang diubah."
+  ],
   "fw": "retention",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1168,6 +1508,11 @@
   "rep": 0,
   "trap": "Bentuknya seperti mencari pengganti biasa.",
   "why": "Cabangnya membawa 40% siswa, dan tutor senior mulai ragu. Orang di level atas jarang pergi sendirian. Pimpinan yang memegang masalah ini.",
+  "jx": [
+   "Mengganti kepala cabang dan menjaga tutor butuh beberapa bulan. Belum bertahun-tahun kalau cepat ditangani.",
+   "Cabang yang membawa 40% siswa dan para tutor senior terdampak, jadi nasib usaha ikut dipertaruhkan.",
+   "Kalau tutor senior ikut pergi, mereka susah kembali."
+  ],
   "fw": "chart",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1185,6 +1530,11 @@
   "rep": 0,
   "trap": "Kebijakan bank terdengar besar.",
   "why": "Utang perusahaan kecil, jadi dampaknya juga kecil. Manajer keuangan yang mengaturnya.",
+  "jx": [
+   "Bunga kredit dibayar bulanan, jadi dampaknya beberapa bulan. Bukan bertahun-tahun, karena utangnya kecil.",
+   "Keuangan dan bagian yang memakai modal kerja terlibat, jadi beberapa bagian.",
+   "Pengaturan kredit gampang diubah lagi."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1202,6 +1552,11 @@
   "rep": 0,
   "trap": "Kelihatannya cuma urusan administrasi dengan bank.",
   "why": "Kredit itu menopang 60% kebutuhan kas dan jatuh tempo 3 bulan lagi. Direksi yang memegang masalah ini.",
+  "jx": [
+   "Kreditnya jatuh tempo 3 bulan lagi, dan mencari sumber dana baru butuh beberapa bulan. Belum bertahun-tahun kalau penggantinya ketemu.",
+   "Bank adalah pihak luar, dan kredit ini menopang 60% kebutuhan kas seluruh perusahaan.",
+   "Kalau kas habis sebelum dana baru masuk, operasi bisa berhenti. Keputusan yang salah di sini mahal."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1219,6 +1574,11 @@
   "rep": 0,
   "trap": "Aturan untuk seluruh perusahaan terasa seperti keputusan CEO.",
   "why": "Aturannya bisa diuji coba dan diubah lagi. HR dan kepala bagian merancangnya, lalu CEO menyetujui garis besarnya.",
+  "jx": [
+   "Aturan kerja dari rumah akan dipakai dan dievaluasi beberapa bulan. Belum bertahun-tahun, karena aturannya bisa diubah.",
+   "Back office, HR, dan kepala bagian terlibat, jadi beberapa bagian.",
+   "Aturan yang sudah diberikan ke karyawan agak repot ditarik, karena orang sudah terbiasa. Tapi masih bisa diubah, jadi belum susah."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1236,6 +1596,11 @@
   "rep": 0,
   "trap": "Urusan serikat pekerja biasanya ditangani HR.",
   "why": "Biaya tenaga kerja besar dan labanya tipis. Kalau pekerja mogok, produksi berhenti. Direksi yang memegang masalah ini.",
+  "jx": [
+   "Kenaikan UMK berlaku bertahun-tahun, dan hubungan dengan serikat juga panjang.",
+   "Kalau mogok, produksi seluruh perusahaan berhenti, dan pelanggan sebagai pihak luar ikut terdampak.",
+   "Gaji yang sudah dinaikkan susah diturunkan, dan mogok yang sudah terjadi mahal sekali."
+  ],
   "fw": "nego",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1253,6 +1618,11 @@
   "rep": 0,
   "trap": "Lagi viral, jadi terasa seperti peluang besar.",
   "why": "Mengisi ulang stok dan menyelaraskan marketing dengan gudang adalah kerja manajer. Direktur cukup memastikan stok tidak putus.",
+  "jx": [
+   "Mengisi ulang stok dan menyiapkan promo lanjutan selesai dalam hitungan minggu.",
+   "Marketing, gudang, dan produksi perlu bergerak bersama, jadi beberapa bagian.",
+   "Jumlah produksi dan promo gampang disesuaikan lagi."
+  ],
   "fw": "message",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1270,6 +1640,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini cuma lanjutan dari momen viral.",
   "why": "Ada pembeli baru yang bertahan selama 4 bulan. Mau menggarap mereka dengan serius atau tidak, pimpinan yang memutuskan.",
+  "jx": [
+   "Segmen baru yang bertahan 4 bulan bisa mengubah sasaran brand bertahun-tahun ke depan.",
+   "Pelanggan baru di pasar adalah pihak luar, dan arah seluruh brand ikut berubah.",
+   "Menggarap segmen baru bisa dicoba dulu dan dikoreksi, walau repot."
+  ],
   "fw": "position",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1287,6 +1662,11 @@
   "rep": 0,
   "trap": "Kelihatannya cuma urusan jadwal produksi.",
   "why": "Ada tarik-ulur antara untung dari penjualan dan efisiensi mesin. Manajer produksi dan sales perlu memutuskannya bersama.",
+  "jx": [
+   "Satu pesanan khusus selesai dalam hitungan minggu.",
+   "Produksi dan sales perlu memutuskan bersama, jadi beberapa bagian.",
+   "Menerima atau menolak satu pesanan gampang diatur ulang untuk pesanan berikutnya."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Eskalasikan"
@@ -1304,6 +1684,11 @@
   "rep": 1,
   "trap": "Masalahnya muncul terus, jadi kelihatannya cukup membuat sistem jadwal.",
   "why": "Pertanyaannya sudah soal arah: mau menjadi pabrik massal atau spesialis pesanan kecil? Sistem jadwal tidak menjawab pertanyaan itu.",
+  "jx": [
+   "Memilih menjadi produsen massal atau spesialis pesanan custom menentukan arah pabrik bertahun-tahun.",
+   "Pelanggan di pasar adalah pihak luar, dan cara kerja seluruh perusahaan ikut berubah.",
+   "Mesin, orang, dan pelanggan yang sudah disesuaikan untuk satu arah mahal untuk diubah lagi."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1321,6 +1706,11 @@
   "rep": 0,
   "trap": "Permintaannya disampaikan langsung ke GM.",
   "why": "Ini urusan kendaraan kerja. Supervisor sales dan bagian umum yang mengurusnya.",
+  "jx": [
+   "Motor bisa diganti atau diperbaiki dalam hitungan hari.",
+   "Cukup supervisor sales dan bagian umum. Satu tim.",
+   "Mengganti motor kerja gampang diatur ulang."
+  ],
   "fw": "eisenhower",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -1338,6 +1728,11 @@
   "rep": 0,
   "trap": "Komisi biasanya diurus sales manager.",
   "why": "Tiga orang ini memegang lebih dari separuh outlet. Kalau mereka pergi bersama, outletnya ikut pergi. Eskalasi ke direksi.",
+  "jx": [
+   "Kalau tiga salesman itu pergi bersama, perusahaan butuh beberapa bulan untuk mengganti mereka dan menjaga outletnya. Belum bertahun-tahun kalau ditangani cepat.",
+   "Mereka memegang 55% outlet, jadi pelanggan sebagai pihak luar dan penjualan seluruh perusahaan terdampak.",
+   "Komisi yang sudah dinaikkan agak repot diturunkan, tapi skemanya masih bisa disesuaikan. Belum susah sekali."
+  ],
   "fw": "nego",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1355,6 +1750,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini cuma soal menerima atau menolak satu klien.",
   "why": "Keputusan ini menyangkut nama agensi, reputasi, dan orang-orang terbaiknya. Pimpinan yang memutuskan.",
+  "jx": [
+   "Nama agensi di mata klien dan calon karyawan akan terbawa bertahun-tahun.",
+   "Klien, calon klien, dan karyawan terbaik ikut terdampak, jadi seluruh perusahaan dan pihak luar terlibat.",
+   "Reputasi yang sudah terbentuk dan karyawan yang sudah pergi susah dikembalikan."
+  ],
   "fw": "vto",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1372,6 +1772,11 @@
   "rep": 0,
   "trap": "Harga reseller terasa penting bagi direktur.",
   "why": "Ini baru pertama kali, dan aturannya sudah ada. Channel manager cukup menegakkan aturan itu.",
+  "jx": [
+   "Pelanggaran pertama bisa ditegakkan dalam beberapa bulan. Bukan bertahun-tahun.",
+   "Tim channel dan bagian penjualan online terlibat, jadi beberapa bagian.",
+   "Menegakkan aturan harga gampang dikoreksi kalau caranya kurang pas."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1389,6 +1794,11 @@
   "rep": 1,
   "trap": "Pelanggarannya sama dengan kasus sebelumnya.",
   "why": "Kali ini banting harga sudah merajalela, harga pasar jatuh, dan satu distributor mau berhenti. Jaringan yang membawa 91% penjualan sedang goyah.",
+  "jx": [
+   "Harga pasar yang sudah jatuh 25% dan jaringan reseller yang goyah butuh bertahun-tahun untuk pulih.",
+   "Distributor dan reseller adalah pihak luar, dan jaringan yang membawa 91% penjualan ikut terdampak.",
+   "Distributor yang sudah pergi dan harga pasar yang sudah jatuh susah dikembalikan."
+  ],
   "fw": "price",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1406,6 +1816,11 @@
   "rep": 0,
   "trap": "Ada kata \"AI\" dan \"data klien\", jadi terdengar gawat.",
   "why": "Belum ada kebocoran. Tim IT dan legal membuat aturan dan menyediakan alat AI resmi. Kalau datanya sudah bocor ke klien besar, barulah masalahnya naik.",
+  "jx": [
+   "Aturan pemakaian AI dan alat resmi butuh beberapa bulan untuk dibuat dan dijalankan.",
+   "IT, legal, dan semua tim yang menulis proposal terlibat, jadi beberapa bagian. Belum sampai klien, karena belum ada kebocoran.",
+   "Aturan bisa diubah, tapi kebiasaan karyawan agak repot diubah. Jadi repot, belum susah."
+  ],
   "fw": "process",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1423,6 +1838,11 @@
   "rep": 0,
   "trap": "Karena solusinya pelatihan, masalahnya kelihatan seperti soal kemampuan tim.",
   "why": "Separuh pendapatan tergerus karena klien bisa membuat desain sendiri. Pelatihan tetap jalan, tapi arah usahanya diputuskan pimpinan.",
+  "jx": [
+   "Klien yang membuat desain sendiri dengan AI akan mengubah pasar agensi bertahun-tahun.",
+   "Klien sebagai pihak luar dan separuh pendapatan seluruh agensi terdampak.",
+   "Arah usaha bisa disesuaikan bertahap, walau repot."
+  ],
   "fw": "jtbd",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1440,6 +1860,11 @@
   "rep": 1,
   "trap": "Di usaha kecil tanpa supervisor, semuanya terasa seperti tugas owner.",
   "why": "Pekerjaan ini muncul setiap minggu dan polanya bisa dibuat. Owner cukup membuat template jadwal dan menunjuk satu kapten shift.",
+  "jx": [
+   "Jadwal shift disusun tiap minggu, jadi dampaknya hitungan minggu.",
+   "Cukup kedai itu dan 6 karyawannya. Satu tim.",
+   "Template jadwal dan kapten shift gampang diganti kalau kurang pas."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -1457,6 +1882,11 @@
   "rep": 0,
   "trap": "Aturan pemerintah terdengar besar.",
   "why": "Masalahnya bisa diatasi dengan mengatur rute dan jam pengiriman. Masalah yang datang dari luar tidak otomatis menjadi besar.",
+  "jx": [
+   "Mengatur ulang rute dan jam kirim butuh beberapa bulan sampai pas.",
+   "Operasional, pengiriman, dan tim yang berhubungan dengan pelanggan terlibat, jadi beberapa bagian.",
+   "Rute dan jam pengiriman gampang diubah lagi."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1474,6 +1904,11 @@
   "rep": 0,
   "trap": "Negosiasi sewa kelihatannya urusan administrasi.",
   "why": "Toko ini menyumbang seperempat omzet, dan kontraknya 5 tahun. Mau pindah atau bertahan, direksi yang memutuskan.",
+  "jx": [
+   "Kontrak perpanjangannya 5 tahun, jadi dampaknya bertahun-tahun.",
+   "Pengelola mal adalah pihak luar, dan toko ini menyumbang seperempat omzet seluruh perusahaan.",
+   "Kontrak 5 tahun atau pindah lokasi sama-sama mahal kalau salah."
+  ],
   "fw": "nego",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1491,6 +1926,11 @@
   "rep": 0,
   "trap": "Faktanya mirip dengan kasus toko flagship.",
   "why": "Tokonya kecil dan hanya menyumbang 2% omzet. Manajer operasional cukup menghitung apakah toko itu masih untung.",
+  "jx": [
+   "Kenaikan service charge terasa beberapa bulan sampai toko itu dievaluasi. Bukan bertahun-tahun.",
+   "Cukup manajer operasional yang menghitung. Satu tim, karena tokonya hanya 2% omzet.",
+   "Hitungan untung toko kecil gampang dievaluasi ulang."
+  ],
   "fw": "nego",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1508,6 +1948,11 @@
   "rep": 1,
   "trap": "Keluhan pasien terasa harus ditangani langsung oleh owner.",
   "why": "Antrean Sabtu muncul terus. Kepala klinik membuat sistem janji temu atau menambah petugas di jam ramai.",
+  "jx": [
+   "Antrean Sabtu bisa diperbaiki dalam hitungan minggu.",
+   "Cukup tim klinik itu. Satu tim.",
+   "Sistem janji temu atau tambahan petugas gampang diubah lagi."
+  ],
   "fw": "5whys",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -1525,6 +1970,11 @@
   "rep": 0,
   "trap": "Tugasnya kelihatan seperti administrasi: membuat uraian tugas.",
   "why": "Ini soal siapa penerus usaha dan kepercayaan tim senior. Pemilik dan direksi yang merancang jalurnya.",
+  "jx": [
+   "Siapa penerus usaha keluarga menentukan arah perusahaan bertahun-tahun.",
+   "Tim senior, karyawan, dan kepercayaan mitra sebagai pihak luar terdampak, jadi seluruh perusahaan terlibat.",
+   "Jabatan direktur yang sudah diberikan ke anggota keluarga susah ditarik kembali."
+  ],
   "fw": "succession",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1542,6 +1992,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan. Apakah CFO memegangnya bersama CEO?",
   "why": "Keputusan ini menyangkut investor dan siapa yang mengendalikan perusahaan selama bertahun-tahun. Memang ini levelnya.",
+  "jx": [
+   "Hak veto investor berlaku bertahun-tahun.",
+   "Investor adalah pihak luar, dan kendali atas seluruh perusahaan ikut berubah.",
+   "Hak veto dan saham yang sudah diberikan susah ditarik kembali."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Pegang"
@@ -1559,6 +2014,11 @@
   "rep": 0,
   "trap": "Di startup, kata \"burn\" sering membuat panik.",
   "why": "Jumlahnya cuma 2% dari pengeluaran dan gampang dipotong. Tim keuangan yang membereskannya.",
+  "jx": [
+   "Langganan bisa dipotong mulai bulan depan, jadi dampaknya beberapa bulan.",
+   "Keuangan dan tim-tim pemakai software terlibat, jadi beberapa bagian.",
+   "Langganan software gampang dibuka lagi kalau ternyata dibutuhkan."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1576,6 +2036,11 @@
   "rep": 0,
   "trap": "Ulasan buruk terasa mengancam nama baik.",
   "why": "Ini kejadian sekali. Store leader membalas ulasannya dan menegakkan standar kebersihan.",
+  "jx": [
+   "Satu ulasan buruk bisa dibalas dan ditangani dalam hitungan hari.",
+   "Cukup store leader di outlet itu. Satu tim.",
+   "Membalas ulasan dan menegakkan standar kebersihan gampang dikoreksi."
+  ],
   "fw": "complaint",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -1593,6 +2058,11 @@
   "rep": 0,
   "trap": "Kejadiannya hanya di satu outlet.",
   "why": "Dua puluh orang dirawat dan kasusnya masuk berita. Nama seluruh brand, urusan hukum, dan keselamatan orang dipertaruhkan. Direksi yang memegang masalah ini.",
+  "jx": [
+   "Krisis keracunan biasanya mereda dalam beberapa bulan kalau ditangani dengan benar. Lebih lama dari hitungan minggu karena kasusnya masuk berita.",
+   "Pelanggan, media, dan otoritas kesehatan adalah pihak luar, dan nama seluruh brand dipertaruhkan.",
+   "Pernyataan ke publik dan urusan hukum susah ditarik kembali."
+  ],
   "fw": "crisis",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1610,6 +2080,11 @@
   "rep": 0,
   "trap": "Menambah orang terasa harus seizin direktur.",
   "why": "Biayanya masih di dalam anggaran proyek. Project manager yang memutuskan.",
+  "jx": [
+   "Tambahan tukang hanya untuk mengejar jadwal, jadi dampaknya hitungan minggu.",
+   "Cukup tim proyek itu. Satu tim.",
+   "Jumlah tukang gampang dikurangi lagi."
+  ],
   "fw": "pdca",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -1627,6 +2102,11 @@
   "rep": 0,
   "trap": "Total pendapatan aman, jadi kelihatannya tidak ada masalah.",
   "why": "Kelas reguler turun, sementara kelas premium naik. Ini tanda pasar sedang bergeser, dan pergeseran itu menentukan produk ke depan. Pimpinan perlu melihatnya sekarang.",
+  "jx": [
+   "Pergeseran pasar karena AI akan terasa bertahun-tahun.",
+   "Siswa dan pasar adalah pihak luar, dan arah produk seluruh usaha ikut terdampak.",
+   "Produk bisa diubah bertahap, walau repot."
+  ],
   "fw": "jtbd",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1644,6 +2124,11 @@
   "rep": 0,
   "trap": "Menu terasa seperti wajah hotel.",
   "why": "Menu baru bisa dicoba dan dikembalikan. Manajer F&B yang memutuskan.",
+  "jx": [
+   "Menu baru diuji dan dievaluasi selama beberapa bulan.",
+   "Dapur, restoran, dan pembelian terlibat, jadi beberapa bagian.",
+   "Menu gampang dikembalikan kalau tidak laku."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1661,6 +2146,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan. Kenali levelnya.",
   "why": "Tamu utama hilang, dan konsep hotel mau diganti. Ini memang urusan owner.",
+  "jx": [
+   "Mengubah konsep hotel menentukan arah usaha bertahun-tahun.",
+   "Tamu sebagai pihak luar dan seluruh hotel terdampak.",
+   "Renovasi dan perubahan konsep mahal untuk dibatalkan."
+  ],
   "fw": "vto",
   "lvl": 2,
   "verdict": "Pegang"
@@ -1678,6 +2168,11 @@
   "rep": 0,
   "trap": "Pelanggan yang berhenti terasa harus ditahan CS satu per satu.",
   "why": "Sepuluh akun pergi dengan alasan yang sama, jadi perlu keputusan soal produk. Eskalasi ke manajer CS dan manajer produk.",
+  "jx": [
+   "Menambah fitur ekspor dan menahan pelanggan lain butuh beberapa bulan.",
+   "CS dan tim produk perlu memutuskan bersama, jadi beberapa bagian.",
+   "Prioritas fitur gampang diubah lagi."
+  ],
   "fw": "retention",
   "lvl": 1,
   "verdict": "Eskalasikan"
@@ -1695,6 +2190,11 @@
   "rep": 0,
   "trap": "Menahan pelanggan supaya tidak berhenti adalah target tim CS.",
   "why": "Pelanggan yang berhenti naik dua kali lipat, dan sebabnya tersebar. Pertanyaannya: apakah produknya masih dibutuhkan pasar? Eskalasi ke direksi.",
+  "jx": [
+   "Pelanggan yang terus berhenti akan menggerus pendapatan bertahun-tahun.",
+   "Pelanggan sebagai pihak luar dan pendapatan seluruh perusahaan terdampak.",
+   "Perbaikan produk dan arah usaha bisa dilakukan bertahap, walau repot."
+  ],
   "fw": "jtbd",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1712,6 +2212,11 @@
   "rep": 0,
   "trap": "Nilainya kecil, jadi terasa tidak perlu CEO.",
   "why": "Mempertahankan atau menjual anak usaha tetap keputusan CEO grup. Urusan Strategist tidak selalu besar nilainya. CEO cukup memberi sedikit waktu untuk memutuskannya.",
+  "jx": [
+   "Anak perusahaan sudah rugi 2 tahun, dan keputusan menjual atau mempertahankannya berlaku bertahun-tahun.",
+   "Grup secara keseluruhan dan calon pembeli sebagai pihak luar terlibat.",
+   "Anak perusahaan yang sudah dijual susah dibeli kembali."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Pegang"
@@ -1729,6 +2234,11 @@
   "rep": 0,
   "trap": "Permintaannya datang dari seorang direktur.",
   "why": "Mengganti katering kantor adalah urusan harian. Yang perlu dibereskan adalah aturan wewenangnya, karena aturan itu belum jelas.",
+  "jx": [
+   "Mengganti vendor katering selesai dalam hitungan minggu.",
+   "Cukup tim umum di anak perusahaan itu. Satu tim.",
+   "Vendor katering gampang diganti lagi."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -1746,6 +2256,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan. Berani memutuskan sendiri?",
   "why": "Display-nya bisa dikembalikan besok. Supervisor yang memutuskan.",
+  "jx": [
+   "Display promo hanya untuk minggu ini, jadi dampaknya hitungan hari.",
+   "Cukup tim toko. Satu tim.",
+   "Display gampang dikembalikan besok."
+  ],
   "fw": "pdca",
   "lvl": 0,
   "verdict": "Pegang"
@@ -1763,6 +2278,11 @@
   "rep": 1,
   "trap": "Tanda tangan direktur terasa wajib supaya semuanya terkontrol.",
   "why": "Empat puluh pesanan kecil sehari adalah urusan rutin. Manajer keuangan membuat batas wewenang, direktur menyetujuinya sekali, lalu berhenti menandatangani.",
+  "jx": [
+   "Membuat batas wewenang dan prosedur pembelian butuh beberapa bulan sampai berjalan.",
+   "Keuangan, pembelian, dan direktur terlibat, jadi beberapa bagian.",
+   "Batas wewenang gampang diubah kalau ternyata kurang pas."
+  ],
   "fw": "process",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1780,6 +2300,11 @@
   "rep": 0,
   "trap": "Langkah pesaing terasa harus dibalas oleh pimpinan.",
   "why": "Yang terkena cuma 20 dari 2.000 outlet. Salesman dan supervisor area yang menanggapinya.",
+  "jx": [
+   "Diskon pesaing di 20 outlet bisa ditanggapi dalam hitungan minggu.",
+   "Cukup salesman dan supervisor area. Satu tim.",
+   "Tanggapan di lapangan gampang disesuaikan."
+  ],
   "fw": "pdca",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -1797,6 +2322,11 @@
   "rep": 0,
   "trap": "Kelihatannya cukup mencari pengganti.",
   "why": "Cabangnya membawa 35% pendapatan, dan anak buahnya bisa ikut pindah. Eskalasi ke direksi.",
+  "jx": [
+   "Mengganti kepala cabang dan menjaga timnya butuh beberapa bulan.",
+   "Cabangnya menyumbang 35% pendapatan, jadi seluruh perusahaan dan pelanggan cabang sebagai pihak luar terdampak.",
+   "Kalau anak buahnya ikut pindah, mereka susah kembali."
+  ],
   "fw": "chart",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1814,6 +2344,11 @@
   "rep": 0,
   "trap": "Kamu merasa bersalah, jadi ingin melapor ke atasan dulu.",
   "why": "Kesalahannya bisa diperbaiki sekarang. Kirim versi yang benar, minta maaf, lalu kabari atasan.",
+  "jx": [
+   "File yang benar bisa dikirim hari ini juga.",
+   "Cukup kamu dan timmu. Satu tim.",
+   "Mengirim ulang file gampang dilakukan, karena klien belum mencetaknya."
+  ],
   "fw": "aar",
   "lvl": 0,
   "verdict": "Pegang"
@@ -1831,6 +2366,11 @@
   "rep": 0,
   "trap": "Sumber masalahnya ada di proses kreatif.",
   "why": "Gugatannya Rp2 miliar, padahal omzetnya Rp10 miliar. Ini menyangkut hukum, uang, dan nama baik. Direksi yang memegangnya, sementara manajer memperbaiki cara mengecek lisensi.",
+  "jx": [
+   "Gugatan hukum biasanya berjalan bertahun-tahun.",
+   "Pihak yang menggugat adalah pihak luar, dan nilai gugatannya mengancam seluruh agensi.",
+   "Hasil sidang dan uang yang sudah dibayar susah dikembalikan."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1848,6 +2388,11 @@
   "rep": 0,
   "trap": "Negosiasi jumlah minimum pesanan adalah tugas bagian pembelian.",
   "why": "Pabriknya cuma satu. Urusan kas, gudang, dan mencari pabrik kedua diputuskan direksi.",
+  "jx": [
+   "Mencari pabrik kedua atau menyiapkan kas untuk pesanan besar butuh beberapa bulan.",
+   "Pabrik adalah pihak luar, dan kas serta gudang seluruh perusahaan terdampak.",
+   "Pindah pabrik atau menambah stok bisa diatur ulang, walau repot."
+  ],
   "fw": "makebuy",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1865,6 +2410,11 @@
   "rep": 0,
   "trap": "Pemasoknya sama dengan kasus kenaikan minimum pesanan.",
   "why": "Stok masih aman untuk sebulan. Bagian pembelian cukup memantaunya.",
+  "jx": [
+   "Stok aman sebulan, jadi keterlambatan seminggu hanya terasa hitungan minggu.",
+   "Cukup bagian pembelian. Satu tim.",
+   "Jadwal pemesanan gampang disesuaikan."
+  ],
   "fw": "eisenhower",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -1882,6 +2432,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan teknis IT.",
   "why": "Pindah sistem melibatkan bagian operasional dan keuangan. Eskalasi ke manajer IT.",
+  "jx": [
+   "Pindah vendor butuh beberapa bulan untuk persiapan dan migrasi.",
+   "IT, operasional, dan keuangan terlibat, jadi beberapa bagian.",
+   "Migrasi sistem agak repot kalau ternyata salah pilih vendor."
+  ],
   "fw": "nego",
   "lvl": 1,
   "verdict": "Eskalasikan"
@@ -1899,6 +2454,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini keputusan penghematan biaya IT.",
   "why": "Aplikasi ini adalah alasan pelanggan memilih perusahaanmu. Levelnya sudah pas, tapi CTO sebaiknya memutuskannya bersama CEO.",
+  "jx": [
+   "Pembeda utama perusahaan di mata pelanggan akan berubah bertahun-tahun.",
+   "Pelanggan sebagai pihak luar dan posisi seluruh perusahaan di pasar terdampak.",
+   "Kalau aplikasi buatan sendiri sudah dihentikan dan timnya bubar, membangunnya lagi mahal sekali."
+  ],
   "fw": "makebuy",
   "lvl": 2,
   "verdict": "Pegang"
@@ -1916,6 +2476,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan. Selesaikan sendiri di levelmu.",
   "why": "Dapur, bagian pembelian, dan marketing perlu bergerak bersama. Head chef yang memegangnya.",
+  "jx": [
+   "Satu menu musiman berjalan dalam hitungan minggu.",
+   "Dapur, pembelian, dan marketing terlibat, jadi beberapa bagian.",
+   "Menu musiman gampang dihentikan."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Pegang"
@@ -1933,6 +2498,11 @@
   "rep": 0,
   "trap": "Tugasnya kelihatan seperti membuat dokumen SOP.",
   "why": "Usaha akan berubah menjadi waralaba, dan kendali atas brand berkurang. SOP baru disusun setelah direksi memutuskan arahnya.",
+  "jx": [
+   "Waralaba ke 50 mitra mengubah usaha bertahun-tahun.",
+   "Mitra waralaba dan investor adalah pihak luar, dan kendali atas seluruh brand berkurang.",
+   "Kontrak waralaba yang sudah ditandatangani susah dibatalkan."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1950,6 +2520,11 @@
   "rep": 0,
   "trap": "Perubahan selera pasar terdengar besar.",
   "why": "Yang terkena cuma satu merek, yaitu 15% penjualan. Manajer kategori mengatur stok dan memilih merek.",
+  "jx": [
+   "Mengatur stok dan memilih merek pengganti butuh beberapa bulan.",
+   "Tim kategori, pembelian, dan toko terlibat, jadi beberapa bagian.",
+   "Pilihan merek gampang diubah lagi."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -1967,6 +2542,11 @@
   "rep": 1,
   "trap": "Bentuknya seperti penjualan toko yang sedang turun.",
   "why": "Toko fisik kehilangan perannya karena brand berjualan online sendiri. Ini soal model usaha.",
+  "jx": [
+   "Pengunjung toko fisik sudah turun 2 tahun, dan perannya akan terus berubah bertahun-tahun.",
+   "Brand sebagai pihak luar dan model usaha seluruh toko terdampak.",
+   "Mengubah peran toko fisik bisa dilakukan bertahap, walau mahal dan repot. Kalau sudah ditutup, susah dibuka lagi."
+  ],
   "fw": "canvas",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -1984,6 +2564,11 @@
   "rep": 1,
   "trap": "Uang masuk terasa seperti urusan pimpinan.",
   "why": "Masalahnya muncul setiap bulan, tapi polanya jelas. Admin membuat pengingat otomatis dan langkah tindak lanjut.",
+  "jx": [
+   "Tagihan SPP berulang tiap bulan, dan pengingatnya bisa jalan dalam hitungan minggu.",
+   "Cukup admin keuangan. Satu tim.",
+   "Pengingat otomatis gampang diubah."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Pegang"
@@ -2001,6 +2586,11 @@
   "rep": 0,
   "trap": "Tugasnya kelihatan seperti hitung-hitungan teknis.",
   "why": "Membuka SMA adalah investasi besar yang mengubah wajah sekolah. Yayasan yang memutuskan, dan hitungan kepala SMP hanya menjadi bahan pertimbangan.",
+  "jx": [
+   "Jenjang SMA yang dibuka akan berjalan bertahun-tahun.",
+   "Orang tua, siswa, dan regulator adalah pihak luar, dan wajah seluruh sekolah berubah.",
+   "Gedung dan izin yang sudah dibuat mahal untuk dibatalkan."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2018,6 +2608,11 @@
   "rep": 0,
   "trap": "Produksi yang berhenti terasa genting.",
   "why": "Genset tersedia, dan prosedurnya sudah ada. Supervisor shift yang menjalankannya.",
+  "jx": [
+   "Listrik padam 3 jam dan genset tersedia, jadi dampaknya hanya hari itu.",
+   "Cukup tim shift yang menjalankan genset. Satu tim.",
+   "Prosedur genset gampang dijalankan dan dihentikan."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -2035,6 +2630,11 @@
   "rep": 1,
   "trap": "Masalahnya muncul terus, jadi kelihatannya cukup dengan prosedur darurat.",
   "why": "Sebabnya datang dari luar, dan solusinya menghabiskan separuh laba setahun atau pindah lokasi. Direksi yang memutuskan.",
+  "jx": [
+   "Investasi genset atau relokasi menentukan pabrik bertahun-tahun.",
+   "Pengelola kawasan dan pelanggan adalah pihak luar, dan seluruh pabrik terdampak.",
+   "Investasi Rp3 miliar atau pindah lokasi mahal sekali kalau salah."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2052,6 +2652,11 @@
   "rep": 1,
   "trap": "Masalahnya muncul terus dan tamu komplain, jadi GM ikut memantau.",
   "why": "Masalahnya cuma satu AC. Chief engineer cukup mengganti unitnya, tidak perlu memperbaikinya lagi.",
+  "jx": [
+   "Mengganti unit AC selesai dalam hitungan hari.",
+   "Cukup tim engineering hotel. Satu tim.",
+   "Unit AC gampang diganti."
+  ],
   "fw": "5whys",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -2069,6 +2674,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan komunikasi HR.",
   "why": "Sekali gaji dibuka, keputusannya tidak bisa ditarik lagi dan berlaku bertahun-tahun. Pimpinan yang menentukan sikap perusahaan.",
+  "jx": [
+   "Keterbukaan gaji yang sudah diumumkan berlaku bertahun-tahun.",
+   "Seluruh karyawan dan direksi terlibat, jadi beberapa bagian. Belum sampai pihak luar.",
+   "Sekali gaji dibuka, keputusannya tidak bisa ditarik lagi."
+  ],
   "fw": "culture",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2086,6 +2696,11 @@
   "rep": 0,
   "trap": "Keadilan gaji terasa sensitif.",
   "why": "Kasusnya hanya menyangkut satu orang. HR dan kepala bagian yang mengeceknya.",
+  "jx": [
+   "Penyesuaian gaji satu orang akan terasa beberapa bulan sampai penilaian berikutnya.",
+   "Cukup HR dan kepala bagiannya. Satu tim.",
+   "Gaji yang sudah dinaikkan agak repot diturunkan lagi."
+  ],
   "fw": "hardtalk",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -2103,6 +2718,11 @@
   "rep": 0,
   "trap": "Laporan itu dipakai CEO, jadi terasa seperti urusannya.",
   "why": "Tim akuntansi kekurangan orang. Manajer keuangan merekrut orang baru atau mengatur ulang pembagian kerja.",
+  "jx": [
+   "Merekrut atau mengatur ulang tim akuntansi butuh beberapa bulan.",
+   "Akuntansi, HR, dan pemakai laporan terlibat, jadi beberapa bagian.",
+   "Pembagian kerja gampang diatur ulang."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -2120,6 +2740,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan teknis akuntansi.",
   "why": "Tanpa opini yang bersih, bank tidak akan memberi kredit, dan akses dana perusahaan terancam. Direksi yang memegang masalah ini.",
+  "jx": [
+   "Opini auditor dan kredit bank terasa beberapa bulan sampai audit berikutnya.",
+   "Bank dan auditor adalah pihak luar, dan akses dana seluruh perusahaan terancam.",
+   "Kalau kredit sudah ditolak, akses dana susah dipulihkan."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2137,6 +2762,11 @@
   "rep": 0,
   "trap": "Perubahan kontrak terasa harus lewat direktur.",
   "why": "Perubahannya kecil, dan klien setuju membayar. Project manager yang memprosesnya.",
+  "jx": [
+   "Perubahan desain kecil selesai dalam hitungan minggu.",
+   "Project manager, desain, dan klien terlibat, jadi beberapa bagian.",
+   "Perubahan kecil yang dibayar klien gampang diproses."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -2154,6 +2784,11 @@
   "rep": 0,
   "trap": "Menagih adalah tugas bagian keuangan.",
   "why": "Kas tinggal cukup untuk 2 bulan, sementara tagihannya sudah telat 4 bulan. Mencari dana dan bernegosiasi dengan klien diputuskan direksi.",
+  "jx": [
+   "Kas tinggal 2 bulan dan tagihannya telat 4 bulan, jadi dampaknya beberapa bulan.",
+   "Klien pemerintah adalah pihak luar, dan kelangsungan seluruh perusahaan terancam.",
+   "Kalau kas habis, operasi berhenti, dan itu susah dipulihkan."
+  ],
   "fw": "profitfirst",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2171,6 +2806,11 @@
   "rep": 0,
   "trap": "Produk gratis terdengar bisa merusak pasar.",
   "why": "Paket dasar cuma 5% pendapatan, dan pelanggan utama adalah perusahaan besar. Tim produk cukup memantau. Masalahnya baru naik kalau ternyata paket dasar adalah pintu masuk pelanggan.",
+  "jx": [
+   "Dampak paket gratis pesaing dipantau beberapa bulan. Bukan bertahun-tahun, karena pelanggan utamanya perusahaan besar.",
+   "Tim produk dan sales terlibat, jadi beberapa bagian.",
+   "Memantau dan menyesuaikan paket gampang dilakukan."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -2188,6 +2828,11 @@
   "rep": 0,
   "trap": "Faktanya sama dengan kasus paket dasar yang hanya 5% pendapatan.",
   "why": "Ternyata 60% pelanggan besar dulu mulai dari paket dasar, dan pesaing yang gratis memotong jalur itu. Pimpinan yang memutuskan.",
+  "jx": [
+   "Jalur masuk pelanggan besar yang dipotong pesaing akan terasa bertahun-tahun.",
+   "Pasar dan pesaing adalah pihak luar, dan pertumbuhan seluruh perusahaan terancam.",
+   "Strategi paket bisa disesuaikan, walau repot."
+  ],
   "fw": "price",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2205,6 +2850,11 @@
   "rep": 0,
   "trap": "Mengganti bahan terasa seperti pekerjaan R&D.",
   "why": "Rasa produk andalan, yang menyumbang 40% penjualan, berubah di kulit pelanggan. Kalau mereka pergi, susah untuk kembali.",
+  "jx": [
+   "Perubahan tekstur dan reaksi pelanggan terasa beberapa bulan.",
+   "Pelanggan adalah pihak luar, dan produk ini menyumbang 40% penjualan seluruh perusahaan.",
+   "Pelanggan yang sudah kecewa dan pergi susah kembali."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2222,6 +2872,11 @@
   "rep": 0,
   "trap": "Faktanya sama dengan kasus produk andalan.",
   "why": "Produknya cuma 1% penjualan, tapi R&D, perizinan, dan marketing tetap perlu bergerak bersama. Manajer R&D yang memegangnya.",
+  "jx": [
+   "Mengganti formula produk kecil selesai dalam hitungan minggu.",
+   "R&D, perizinan, dan marketing tetap perlu bergerak bersama, jadi beberapa bagian.",
+   "Produknya kecil, jadi formula gampang disesuaikan lagi."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Pegang"
@@ -2239,6 +2894,11 @@
   "rep": 0,
   "trap": "Permintaan pelanggan besar terasa harus diputuskan CEO.",
   "why": "Pekerjaannya 3 minggu kerja developer. Head of engineering dan account manager menimbang mana yang perlu didahulukan.",
+  "jx": [
+   "Tiga minggu kerja developer memengaruhi prioritas tim beberapa bulan.",
+   "Engineering dan account manager terlibat, jadi beberapa bagian.",
+   "Urutan prioritas gampang diubah lagi."
+  ],
   "fw": "rocks",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -2256,6 +2916,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan jadwal pribadi.",
   "why": "Tujuh puluh persen klien datang karena pendiri ini. Levelnya sudah pas, jadi COO merancang masa peralihannya bersama pendiri.",
+  "jx": [
+   "Peran pendiri yang berkurang akan terasa bertahun-tahun.",
+   "Klien adalah pihak luar, dan 70% klien seluruh agensi datang karena pendiri ini.",
+   "Klien yang pergi karena pendirinya mundur susah kembali."
+  ],
   "fw": "chart",
   "lvl": 2,
   "verdict": "Pegang"
@@ -2273,6 +2938,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan. Selesaikan sendiri di levelmu.",
   "why": "Mengatur pembagian klien selama cuti adalah tugas manajer.",
+  "jx": [
+   "Cutinya 3 bulan, jadi dampaknya beberapa bulan.",
+   "Beberapa account manager dan klien terlibat, jadi beberapa bagian.",
+   "Pembagian klien sementara gampang diatur ulang."
+  ],
   "fw": "rprs",
   "lvl": 1,
   "verdict": "Pegang"
@@ -2290,6 +2960,11 @@
   "rep": 0,
   "trap": "Kelihatannya cuma mengubah aturan program member.",
   "why": "Poin yang belum ditukar bernilai 40% dari laba setahun, dan perubahan aturan bisa membuat pelanggan merasa dicurangi. Keputusannya susah ditarik kembali.",
+  "jx": [
+   "Aturan poin yang diubah akan terasa bertahun-tahun bagi pelanggan.",
+   "Pelanggan adalah pihak luar, dan nilainya 40% laba seluruh perusahaan.",
+   "Kepercayaan pelanggan yang merasa dicurangi susah dikembalikan."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2307,6 +2982,11 @@
   "rep": 0,
   "trap": "Keluhan member terasa bisa merusak program loyalty.",
   "why": "Bug-nya sudah ditemukan. IT memperbaikinya, dan CS memberi poin pengganti.",
+  "jx": [
+   "Bug bisa diperbaiki dan poin diganti dalam hitungan hari.",
+   "Cukup satu tim, yaitu IT yang memperbaiki bug. CS hanya membalas member, tanpa perlu keputusan antarbagian.",
+   "Poin pengganti gampang diberikan."
+  ],
   "fw": "complaint",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -2324,6 +3004,11 @@
   "rep": 0,
   "trap": "Tawarannya menggiurkan.",
   "why": "Perusahaan harus membangun pabrik dan makin bergantung pada satu pelanggan selama 7 tahun. Levelnya sudah pas, jadi GM memegangnya bersama pemilik.",
+  "jx": [
+   "Kontrak 7 tahun dan pabrik baru berlaku bertahun-tahun.",
+   "Pelanggan yang menyumbang 45% penjualan adalah pihak luar, dan seluruh perusahaan terikat.",
+   "Pabrik yang sudah dibangun mahal sekali untuk dibatalkan."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Pegang"
@@ -2341,6 +3026,11 @@
   "rep": 0,
   "trap": "Urusan dengan tetangga terasa sensitif.",
   "why": "Masalahnya bisa diatur di tempat, misalnya dengan menyediakan titik tunggu driver. Store leader yang memegangnya.",
+  "jx": [
+   "Titik tunggu driver bisa diatur dalam hitungan hari.",
+   "Cukup tim outlet. Satu tim.",
+   "Pengaturan tempat gampang diubah."
+  ],
   "fw": "pdca",
   "lvl": 0,
   "verdict": "Pegang"
@@ -2358,6 +3048,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini cuma masalah outlet yang sepi.",
   "why": "Sebanyak 65% penjualan sekarang lewat aplikasi, tapi sewa ruang makan tetap mahal. Bentuk outlet ke depan diputuskan pimpinan.",
+  "jx": [
+   "Bentuk outlet ke depan menentukan biaya sewa dan cara berjualan bertahun-tahun.",
+   "Aplikasi ojek online adalah pihak luar, dan model usaha seluruh outlet terdampak.",
+   "Mengubah bentuk outlet bisa dilakukan bertahap, walau repot."
+  ],
   "fw": "canvas",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2375,6 +3070,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan disiplin guru.",
   "why": "Videonya viral tepat di masa pendaftaran siswa baru, jadi nama sekolah di mata calon orang tua dipertaruhkan. Yayasan perlu ikut menangani.",
+  "jx": [
+   "Nama sekolah di mata calon orang tua bisa terpengaruh beberapa bulan, terutama di masa penerimaan siswa baru. Belum bertahun-tahun kalau ditangani dengan benar.",
+   "Calon orang tua dan warga kota adalah pihak luar, dan nama seluruh sekolah dipertaruhkan.",
+   "Pernyataan sekolah bisa diperbaiki, walau repot. Tapi salah langkah di tengah masa pendaftaran bisa membuat calon siswa batal mendaftar."
+  ],
   "fw": "crisis",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2392,6 +3092,11 @@
   "rep": 0,
   "trap": "Bencana terasa seperti krisis.",
   "why": "Barangnya sudah diasuransikan, dan nilainya kecil dibanding omzet. Bagian operasional dan keuangan yang mengurus klaimnya.",
+  "jx": [
+   "Klaim asuransi dan pengisian ulang stok selesai dalam hitungan minggu.",
+   "Gudang, keuangan, dan operasional mengurus klaimnya bersama, jadi beberapa bagian.",
+   "Langkah klaim dan pengadaan ulang gampang dikoreksi."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -2409,6 +3114,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini sengketa klaim biasa.",
   "why": "Kerugiannya dua pertiga laba setahun. Mencari dana dan menempuh langkah hukum diputuskan direksi.",
+  "jx": [
+   "Kerugian dua pertiga laba setahun akan terasa beberapa bulan sampai dana penggantinya ketemu. Belum bertahun-tahun kalau langkahnya tepat.",
+   "Perusahaan asuransi adalah pihak luar, dan kerugiannya mengancam seluruh perusahaan.",
+   "Langkah hukum dan pinjaman darurat mahal kalau salah."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2426,6 +3136,11 @@
   "rep": 0,
   "trap": "Dua bulan kerja tim terasa besar.",
   "why": "Ini keputusan teknis di dalam tim, dan pelanggan tidak terpengaruh. Engineering manager yang menimbangnya.",
+  "jx": [
+   "Pekerjaannya 2 bulan, jadi dampaknya beberapa bulan.",
+   "Cukup tim engineering, dan pengguna tidak merasakan bedanya. Satu tim.",
+   "Pindah framework agak repot dibatalkan di tengah jalan, tapi tidak menyentuh pelanggan."
+  ],
   "fw": "rocks",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -2443,6 +3158,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan. Kenali levelnya.",
   "why": "Ini soal mengganti model usaha. Memang urusan CEO.",
+  "jx": [
+   "Banting setir dari konsumen ke perusahaan mengubah model usaha bertahun-tahun.",
+   "Pelanggan dan investor adalah pihak luar, dan seluruh perusahaan berubah.",
+   "Setelah tim, produk, dan pelanggan disesuaikan, banting setir lagi mahal sekali."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Pegang"
@@ -2460,6 +3180,11 @@
   "rep": 1,
   "trap": "Owner merasa paling tahu kebutuhan klinik.",
   "why": "Pekerjaan ini muncul setiap minggu, dan polanya jelas. Kepala perawat memegangnya dengan template, dan owner cukup mengecek sekali.",
+  "jx": [
+   "Jadwal perawat disusun tiap minggu, jadi dampaknya hitungan minggu.",
+   "Cukup tim perawat di klinik itu. Satu tim.",
+   "Template jadwal gampang diubah."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -2477,6 +3202,11 @@
   "rep": 0,
   "trap": "Kehilangan mitra besar terasa seperti ancaman serius.",
   "why": "Lima belas persen pendapatan memang besar, tapi posisi hotel tidak berubah, dan penggantinya bisa dicari dalam beberapa bulan. Banquet manager menyusun rencana untuk mencari wedding organizer lain, lalu melapor ke direksi.",
+  "jx": [
+   "Mencari wedding organizer pengganti butuh beberapa bulan.",
+   "Banquet, sales, dan keuangan terlibat, jadi beberapa bagian. Posisi hotel secara keseluruhan tidak berubah, karena 15% masih bisa ditutup.",
+   "Mencari mitra baru agak repot, tapi bisa dicoba ulang beberapa kali."
+  ],
   "fw": "nego",
   "lvl": 1,
   "verdict": "Pegang"
@@ -2494,6 +3224,11 @@
   "rep": 0,
   "trap": "Banyak yang meminta, jadi terasa seperti suara pasar.",
   "why": "Mengatur urutan pengerjaan fitur adalah tugas manajer produk.",
+  "jx": [
+   "Mengatur urutan fitur dilakukan dalam hitungan minggu.",
+   "Cukup tim produk. Satu tim.",
+   "Urutan fitur gampang diubah lagi."
+  ],
   "fw": "eisenhower",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -2511,6 +3246,11 @@
   "rep": 0,
   "trap": "Permintaan serikat terasa politis.",
   "why": "Ada biayanya, tapi terbatas. HR dan bagian umum merancangnya, lalu direktur menyetujui anggarannya.",
+  "jx": [
+   "Bus jemputan akan berjalan dan dievaluasi beberapa bulan.",
+   "HR, bagian umum, dan keuangan terlibat, jadi beberapa bagian.",
+   "Fasilitas yang sudah diberikan ke karyawan agak repot ditarik lagi."
+  ],
   "fw": "nego",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -2528,6 +3268,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan memperbaiki kendaraan.",
   "why": "Separuh pendapatan bergantung pada satu truk. Mau diperbaiki atau membeli yang baru, owner yang memutuskan.",
+  "jx": [
+   "Truk rusak bisa membuat pengiriman berhenti beberapa bulan. Belum bertahun-tahun kalau segera diputuskan.",
+   "Pelanggan barang dingin adalah pihak luar, dan separuh pendapatan seluruh usaha bergantung pada truk ini.",
+   "Membeli truk baru Rp600 juta itu mahal kalau ternyata salah."
+  ],
   "fw": "makebuy",
   "lvl": 2,
   "verdict": "Pegang"
@@ -2545,6 +3290,11 @@
   "rep": 0,
   "trap": "Kata \"permanen\" terdengar besar.",
   "why": "Mengatur shift adalah tugas supervisor.",
+  "jx": [
+   "Pindah shift satu orang terasa dalam hitungan minggu.",
+   "Cukup supervisor toko. Satu tim.",
+   "Jadwal shift gampang diatur ulang."
+  ],
   "fw": "eisenhower",
   "lvl": 0,
   "verdict": "Pegang"
@@ -2562,6 +3312,11 @@
   "rep": 0,
   "trap": "Membuka jalur penjualan baru terdengar besar.",
   "why": "Ini uji coba kecil yang bisa dihentikan. Manajer marketing menjalankannya dengan target yang jelas.",
+  "jx": [
+   "Uji cobanya 3 bulan, jadi dampaknya beberapa bulan.",
+   "Marketing, gudang, dan keuangan terlibat, jadi beberapa bagian.",
+   "Uji coba gampang dihentikan."
+  ],
   "fw": "onepage",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -2579,6 +3334,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan. Kenali levelnya.",
   "why": "Tujuannya mengurangi ketergantungan pada reseller tanpa membuat mereka marah. Ini memang urusan direksi.",
+  "jx": [
+   "Membangun jalur penjualan langsung mengubah hubungan dengan reseller bertahun-tahun.",
+   "Reseller dan distributor adalah pihak luar, dan 91% penjualan seluruh perusahaan ikut terdampak.",
+   "Kalau reseller sudah merasa dikhianati, kepercayaannya susah dikembalikan."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Pegang"
@@ -2596,6 +3356,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan. Berani menyelesaikannya sendiri?",
   "why": "Ini uji coba yang melibatkan beberapa bagian dan bisa dihentikan. Memang ini levelnya.",
+  "jx": [
+   "Uji cobanya 6 minggu, jadi dampaknya sekitar dua bulan.",
+   "Operasional, dapur, dan marketing terlibat, jadi beberapa bagian.",
+   "Uji coba gampang dihentikan."
+  ],
   "fw": "scorecard",
   "lvl": 1,
   "verdict": "Pegang"
@@ -2613,6 +3378,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini peluang membuka cabang seperti biasa.",
   "why": "Jumlah outlet akan naik hampir tiga kali lipat dengan kontrak 10 tahun. Direksi yang memutuskan.",
+  "jx": [
+   "Kontraknya 10 tahun, jadi dampaknya bertahun-tahun.",
+   "Pengelola mal adalah pihak luar, dan jumlah outlet seluruh perusahaan hampir tiga kali lipat.",
+   "Kontrak 10 tahun mahal sekali untuk dibatalkan."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2630,6 +3400,11 @@
   "rep": 0,
   "trap": "Pesanan besar kelihatan seperti kemenangan tim sales.",
   "why": "Pembayarannya baru datang 4 bulan setelah pengiriman, dan sepertiga kapasitas akan terkunci. Kas dan pelanggan lama ikut dipertaruhkan.",
+  "jx": [
+   "Pembayaran 120 hari dan sepertiga kapasitas yang terkunci terasa beberapa bulan.",
+   "Pembeli luar negeri adalah pihak luar, dan kas serta kapasitas seluruh perusahaan terdampak.",
+   "Kalau pembayarannya macet setelah barang dikirim, uangnya susah ditagih dari luar negeri."
+  ],
   "fw": "nego",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2647,6 +3422,11 @@
   "rep": 0,
   "trap": "Kata \"ekspor\" terdengar istimewa.",
   "why": "Ini transaksi rutin, dan pembayarannya dijamin bank. Tim ekspor yang mengurusnya.",
+  "jx": [
+   "Satu pesanan ekspor selesai dalam hitungan minggu.",
+   "Cukup tim ekspor. Satu tim.",
+   "Pembayarannya dijamin bank, jadi gampang diselesaikan."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -2664,6 +3444,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan. Berani memutuskan sendiri?",
   "why": "Perubahannya masih dalam wewenang kepala gudang dan bisa dikembalikan.",
+  "jx": [
+   "Tata letak rak bisa diubah dalam hitungan hari.",
+   "Cukup tim gudang. Satu tim.",
+   "Rak gampang dikembalikan ke posisi semula."
+  ],
   "fw": "fives",
   "lvl": 0,
   "verdict": "Pegang"
@@ -2681,6 +3466,11 @@
   "rep": 0,
   "trap": "Solusinya kelihatan seperti mengadakan acara pelatihan.",
   "why": "Tanpa calon pemimpin, rencana tumbuh tiga kali lipat akan gagal. Program yang benar-benar menjawab kebutuhan itu diputuskan pimpinan.",
+  "jx": [
+   "Rencana tumbuh tiga kali lipat dalam 3 tahun butuh pemimpin yang disiapkan bertahun-tahun.",
+   "HR, operasional, dan rencana pertumbuhan terlibat, jadi beberapa bagian.",
+   "Program pemimpin bisa disesuaikan di tengah jalan, walau repot dan butuh waktu."
+  ],
   "fw": "leadpipe",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2698,6 +3488,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan. Selesaikan sendiri di levelmu.",
   "why": "Menentukan pelatihan untuk tim adalah tugas manajer.",
+  "jx": [
+   "Pelatihan dan hasilnya terasa beberapa bulan.",
+   "Cukup timmu sendiri. Satu tim.",
+   "Pelatihan gampang diganti kalau tidak cocok."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Pegang"
@@ -2715,6 +3510,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan.",
   "why": "Keputusan ini menyangkut kendali dan masa depan perusahaan. Founder yang memegangnya.",
+  "jx": [
+   "Akuisisi mengubah pemilik dan arah agensi bertahun-tahun.",
+   "Holding media adalah pihak luar, dan kendali seluruh agensi berpindah.",
+   "Perusahaan yang sudah dijual susah dibeli kembali."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Pegang"
@@ -2732,6 +3532,11 @@
   "rep": 0,
   "trap": "Jalur penjualan baru terdengar besar.",
   "why": "Ini uji coba di sekitar toko yang bisa dihentikan. Store manager memegangnya dan melaporkan hasilnya.",
+  "jx": [
+   "Uji coba layanan antar berjalan beberapa bulan.",
+   "Toko, marketing, dan pengiriman terlibat, jadi beberapa bagian.",
+   "Layanan antar gampang dihentikan."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Pegang"
@@ -2749,6 +3554,11 @@
   "rep": 0,
   "trap": "Kelihatannya cuma soal pindah server biasa.",
   "why": "Tuntutan ini datang dari klien yang membawa 40% pendapatan. Investasinya besar dan menyangkut pasar. Direksi yang memutuskan, dan tim DevOps yang mengerjakannya.",
+  "jx": [
+   "Pindah tempat penyimpanan data dan investasinya berlaku bertahun-tahun.",
+   "Klien dan regulator adalah pihak luar, dan 40% pendapatan seluruh perusahaan terdampak.",
+   "Investasi server di dalam negeri mahal, dan klien yang sudah pergi susah kembali."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2766,6 +3576,11 @@
   "rep": 0,
   "trap": "Soal keamanan terdengar seperti urusan pimpinan.",
   "why": "Ini pekerjaan rutin tim keamanan dan sales.",
+  "jx": [
+   "Menjawab kuesioner selesai dalam hitungan minggu.",
+   "Cukup tim keamanan dan sales untuk satu klien. Satu tim.",
+   "Jawaban kuesioner gampang diperbaiki kalau keliru."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -2783,6 +3598,11 @@
   "rep": 1,
   "trap": "Angka 30% terdengar besar.",
   "why": "Sebabnya ada di satu hub yang kekurangan orang. Manajer operasional membuat aturan kapasitas untuk hub itu.",
+  "jx": [
+   "Menambah tenaga sortir dan aturan kapasitas butuh beberapa bulan.",
+   "Hub, HR, dan CS terlibat, jadi beberapa bagian.",
+   "Aturan kapasitas gampang diubah lagi."
+  ],
   "fw": "measurables",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -2800,6 +3620,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan gedung.",
   "why": "Hub ini menangani 70% barang, dan lahannya akan dijual. Lokasi baru dan investasinya diputuskan direksi.",
+  "jx": [
+   "Hub baru akan dipakai bertahun-tahun.",
+   "Pemilik lahan adalah pihak luar, dan 70% volume seluruh perusahaan lewat hub ini.",
+   "Membangun atau menyewa hub baru mahal sekali kalau salah lokasi."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2817,6 +3642,11 @@
   "rep": 0,
   "trap": "Kata \"AI\" di sekolah terdengar besar.",
   "why": "Perlu aturan pemakaian, tapi aturan itu bisa diuji dan diubah. Kepala sekolah dan koordinator kurikulum yang membuatnya.",
+  "jx": [
+   "Aturan pemakaian AI dibuat dan dievaluasi beberapa bulan.",
+   "Guru, kurikulum, dan kepala sekolah terlibat, jadi beberapa bagian.",
+   "Aturan bisa diubah, tapi kebiasaan guru dan siswa agak repot diubah lagi."
+  ],
   "fw": "process",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -2834,6 +3664,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan. Selesaikan sendiri di levelmu.",
   "why": "Ini alat kerja yang masih dalam wewenang revenue manager.",
+  "jx": [
+   "Langganan tool dievaluasi dalam beberapa bulan.",
+   "Revenue, front office, dan keuangan memakai hasilnya, jadi beberapa bagian.",
+   "Langganan gampang dihentikan."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Pegang"
@@ -2851,6 +3686,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan legal dan perizinan.",
   "why": "Separuh unit terkena aturan baru. Kali ini faktor dari luar memang besar.",
+  "jx": [
+   "Aturan baru berlaku bertahun-tahun.",
+   "Pemerintah adalah pihak luar, dan separuh unit seluruh usaha terdampak.",
+   "Mengubah fungsi villa mahal, dan aturannya tidak bisa kamu ubah."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2868,6 +3708,11 @@
   "rep": 0,
   "trap": "Orang yang ribut terasa harus ditangani pimpinan.",
   "why": "Ributnya hanya di satu proyek. Project manager yang menyelesaikannya.",
+  "jx": [
+   "Pertengkaran di satu proyek bisa diselesaikan dalam hitungan minggu.",
+   "Mandor dan site engineer berasal dari bagian yang berbeda, jadi beberapa bagian.",
+   "Pembagian tanggung jawab gampang diatur ulang."
+  ],
   "fw": "raci",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -2885,6 +3730,11 @@
   "rep": 0,
   "trap": "Kelihatannya cuma dua orang yang berselisih.",
   "why": "Ini soal siapa penerus perusahaan keluarga, dan karyawan mulai memilih kubu. Pemilik dan dewan yang memegangnya.",
+  "jx": [
+   "Siapa direktur utama berikutnya menentukan perusahaan keluarga bertahun-tahun.",
+   "Seluruh karyawan senior mulai memihak, dan mitra sebagai pihak luar ikut memperhatikan.",
+   "Penerus yang sudah ditunjuk dan keluarga yang sudah retak susah dipulihkan."
+  ],
   "fw": "chart",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2902,6 +3752,11 @@
   "rep": 0,
   "trap": "Kurs rupiah terdengar besar.",
   "why": "Dampaknya kecil dan sebagian sudah dilindungi. Bagian keuangan dan pembelian yang mengaturnya.",
+  "jx": [
+   "Dampak kurs dipantau beberapa bulan.",
+   "Keuangan dan pembelian terlibat, jadi beberapa bagian.",
+   "Pengaturan pembelian dan kontrak kurs gampang disesuaikan."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -2919,6 +3774,11 @@
   "rep": 0,
   "trap": "Faktanya sama dengan kasus rupiah melemah 5%.",
   "why": "Kali ini kenaikan biayanya hampir sebesar seluruh laba, dan harga jual terkunci setahun. Negosiasi ulang dan pencarian dana diputuskan direksi.",
+  "jx": [
+   "Harga jual terkunci setahun, jadi dampaknya beberapa bulan sampai kontrak bisa dinegosiasikan ulang.",
+   "Pelanggan dan pemasok adalah pihak luar, dan kenaikan biayanya hampir sebesar seluruh laba.",
+   "Kalau kas habis karena kurs, perusahaan susah pulih."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -2936,6 +3796,11 @@
   "rep": 1,
   "trap": "Owner merasa pelanggan adalah nomor satu.",
   "why": "Masalahnya muncul setiap hari, dan polanya jelas. Manajer CS membuat template balasan, memasang chatbot, atau menambah admin.",
+  "jx": [
+   "Template balasan atau admin tambahan bisa jalan dalam hitungan minggu.",
+   "Cukup tim CS. Satu tim.",
+   "Template dan chatbot gampang diubah."
+  ],
   "fw": "kanban",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -2953,6 +3818,11 @@
   "rep": 0,
   "trap": "Usulannya didukung angka, jadi terasa sudah pasti benar.",
   "why": "Usulan ini mengubah jalur yang membawa 91% penjualan. Levelnya sudah pas, tapi risikonya wajib dihitung dulu.",
+  "jx": [
+   "Beralih penuh ke penjualan langsung mengubah jalur penjualan bertahun-tahun.",
+   "Reseller adalah pihak luar, dan 91% penjualan seluruh perusahaan ikut terdampak.",
+   "Reseller yang sudah ditinggalkan susah diajak kembali."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Pegang"
@@ -2970,6 +3840,11 @@
   "rep": 0,
   "trap": "Menambah orang terasa harus seizin owner.",
   "why": "Tambahannya hanya sementara dan masih masuk anggaran. Area manager yang menyetujuinya.",
+  "jx": [
+   "Tambahan kasir hanya selama promo, jadi dampaknya hitungan minggu.",
+   "Cukup tim toko. Satu tim.",
+   "Kasir tambahan gampang dikurangi lagi."
+  ],
   "fw": "eisenhower",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -2987,6 +3862,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini keputusan efisiensi mesin.",
   "why": "Empat puluh orang bisa kehilangan pekerjaan. Ini menyangkut serikat pekerja, nama baik, dan investasi besar. Direksi yang memutuskan.",
+  "jx": [
+   "Mesin baru dan pengurangan karyawan berlaku bertahun-tahun.",
+   "Serikat pekerja dan nama baik di mata publik ikut terdampak, jadi seluruh perusahaan dan pihak luar terlibat.",
+   "Karyawan yang sudah diberhentikan dan investasi mesin susah dibatalkan."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -3004,6 +3884,11 @@
   "rep": 0,
   "trap": "Topiknya sama dengan kasus 40 operator.",
   "why": "Yang terdampak cuma 2 orang, dan mereka bisa dipindahkan ke lini lain. Production manager yang memegangnya.",
+  "jx": [
+   "Pemindahan 2 operator dan mesin barunya terasa beberapa bulan.",
+   "Cukup bagian produksi. Satu tim.",
+   "Penempatan operator gampang diatur ulang."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Pegang"
@@ -3021,6 +3906,11 @@
   "rep": 0,
   "trap": "Kedengarannya seperti mengubah cara agensi melayani klien.",
   "why": "Permintaannya sementara, dan dampaknya kecil. Account manager bernegosiasi bersama head of accounts.",
+  "jx": [
+   "Kerja di kantor klien berlangsung 3 bulan, jadi dampaknya beberapa bulan.",
+   "Tim agensi, account, dan klien terlibat, jadi beberapa bagian.",
+   "Kesepakatan dengan klien agak repot diubah di tengah jalan."
+  ],
   "fw": "nego",
   "lvl": 1,
   "verdict": "Pegang"
@@ -3038,6 +3928,11 @@
   "rep": 0,
   "trap": "Aturan baru terasa harus ditangani owner.",
   "why": "Biayanya kecil, dan ini urusan rutin. Manajer operasional yang mencari vendornya.",
+  "jx": [
+   "Mencari vendor dan menjalankan aturan baru butuh beberapa bulan.",
+   "Cukup bagian operasional. Satu tim.",
+   "Vendor limbah gampang diganti."
+  ],
   "fw": "process",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -3055,6 +3950,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini persaingan harga biasa.",
   "why": "Warung mulai membeli langsung lewat aplikasi, dan jumlahnya terus naik. Peran distributor terancam. Ini soal model usaha.",
+  "jx": [
+   "Warung yang beralih ke aplikasi akan mengubah peran distributor bertahun-tahun.",
+   "Aplikasi dan warung adalah pihak luar, dan model usaha seluruh perusahaan terancam.",
+   "Model usaha bisa disesuaikan bertahap, walau repot."
+  ],
   "fw": "jtbd",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -3072,6 +3972,11 @@
   "rep": 0,
   "trap": "Kata \"AI\" terdengar besar.",
   "why": "Rencana ini melibatkan tim support, produk, dan IT, tapi bisa diuji coba dulu. Eskalasi ke manajer support.",
+  "jx": [
+   "Uji coba chatbot berjalan beberapa bulan.",
+   "Support, produk, dan IT terlibat, jadi beberapa bagian.",
+   "Chatbot gampang dimatikan kalau tidak berhasil."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Eskalasikan"
@@ -3089,6 +3994,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan. Bandingkan dengan kasus chatbot untuk pertanyaan umum.",
   "why": "Keputusan ini menyangkut pengalaman pelanggan, nasib karyawan, dan nama baik perusahaan. Memang ini levelnya.",
+  "jx": [
+   "Mengganti 60% tim support dengan AI berlaku bertahun-tahun.",
+   "Pelanggan adalah pihak luar, dan karyawan serta nama baik seluruh perusahaan ikut terdampak.",
+   "Karyawan yang sudah diberhentikan dan pelanggan yang kecewa susah dikembalikan."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3106,6 +4016,11 @@
   "rep": 0,
   "trap": "Kejadiannya mirip pembajakan pelanggan.",
   "why": "Yang pindah cuma 10% pelanggan di 1 dari 6 cabang. Area manager mengurus pelanggan yang tersisa dan mengecek kontrak kerja terapis itu.",
+  "jx": [
+   "Menjaga pelanggan cabang itu butuh beberapa bulan.",
+   "Cabang, CS, dan HR yang mengecek kontrak terlibat, jadi beberapa bagian.",
+   "Langkah menjaga pelanggan gampang diubah."
+  ],
   "fw": "retention",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -3123,6 +4038,11 @@
   "rep": 1,
   "trap": "Mengecek langsung terasa lebih aman.",
   "why": "Pekerjaan ini muncul setiap pagi. Kepala toko cukup melapor lewat catatan stok sederhana, dan owner melihat ringkasannya.",
+  "jx": [
+   "Cek stok dilakukan tiap pagi, dan catatan stok bisa jalan dalam hitungan minggu.",
+   "Cukup kepala toko. Satu tim.",
+   "Cara melapor stok gampang diubah."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -3140,6 +4060,11 @@
   "rep": 0,
   "trap": "Angka untuk seluruh perusahaan terasa seperti urusan besar.",
   "why": "Penurunannya sedang. HR dan para manajer mencari sebabnya. Masalahnya baru naik kalau ternyata sebabnya arah perusahaan.",
+  "jx": [
+   "Mencari sebab dan memperbaikinya butuh beberapa bulan.",
+   "Penurunannya merata di semua bagian, jadi HR dan para manajer terlibat. Beberapa bagian.",
+   "Program perbaikan gampang diubah kalau tidak berhasil."
+  ],
   "fw": "amp",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -3157,6 +4082,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini tugas HR untuk membuat jenjang karier.",
   "why": "Perusahaan mau IPO 2 tahun lagi, sementara orang keluar karena kariernya tidak jelas. HR menyusun jenjangnya, tapi pimpinan yang menentukan arahnya.",
+  "jx": [
+   "Rencana IPO 2 tahun lagi dan jalur karier yang dirancang berlaku bertahun-tahun.",
+   "Calon investor adalah pihak luar, dan karyawan di seluruh perusahaan terdampak.",
+   "Jenjang karier bisa disesuaikan, walau repot setelah diumumkan."
+  ],
   "fw": "chart",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -3174,6 +4104,11 @@
   "rep": 0,
   "trap": "Permintaan klien terasa harus dikerjakan sendiri.",
   "why": "Ini cuma urusan format laporan. Admin yang membuatnya.",
+  "jx": [
+   "Format laporan baru bisa dibuat dalam hitungan hari.",
+   "Cukup admin. Satu tim.",
+   "Format laporan gampang diubah."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -3191,6 +4126,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan.",
   "why": "Proyeknya 5 kali lebih besar dari yang pernah dikerjakan. Proyek ini bisa membuat perusahaan besar, tapi juga bisa membuatnya bangkrut. Memang ini levelnya.",
+  "jx": [
+   "Proyek konsorsium sebesar itu berjalan bertahun-tahun.",
+   "Mitra konsorsium dan pemilik proyek adalah pihak luar, dan seluruh perusahaan dipertaruhkan.",
+   "Kalau sudah ikut dan proyeknya gagal, kerugiannya mahal sekali."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3208,6 +4148,11 @@
   "rep": 0,
   "trap": "Alat kerja untuk satu tim terasa seperti keputusan pimpinan.",
   "why": "Biayanya kecil, dan tool-nya bisa diganti lagi. Manajer tim yang memutuskan.",
+  "jx": [
+   "Mengganti tool selesai dalam hitungan minggu.",
+   "Cukup tim itu sendiri. Satu tim.",
+   "Tool gampang diganti lagi."
+  ],
   "fw": "pdca",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -3225,6 +4170,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan brand atau legal biasa.",
   "why": "Penjualan produk andalan sudah turun 18%. Pilihan harga, langkah hukum, dan sikap ke publik susah ditarik kembali. Eskalasi ke direksi.",
+  "jx": [
+   "Menangani peniru dan memulihkan penjualan butuh beberapa bulan.",
+   "Pesaing dan marketplace adalah pihak luar, dan produk yang menyumbang 35% omzet seluruh perusahaan terdampak.",
+   "Langkah hukum dan perubahan harga bisa disesuaikan, walau repot."
+  ],
   "fw": "position",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -3242,6 +4192,11 @@
   "rep": 0,
   "trap": "Nama sekolah disebut di media sosial.",
   "why": "Kontennya tidak viral dan tidak menyinggung. Wali kelas cukup mengobrol dengan siswa-siswa itu.",
+  "jx": [
+   "Konten parodi ringan cukup dibahas dalam hitungan hari.",
+   "Cukup wali kelas dan siswanya. Satu tim.",
+   "Obrolan dengan siswa gampang dilanjutkan atau dikoreksi."
+  ],
   "fw": "eisenhower",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -3259,6 +4214,11 @@
   "rep": 0,
   "trap": "Keributannya terjadi di depan direktur.",
   "why": "Ini konflik antarbagian. Plant manager menetapkan ukurannya dan siapa yang bertanggung jawab.",
+  "jx": [
+   "Menetapkan ukuran dan tanggung jawab butuh beberapa bulan sampai berjalan.",
+   "QC dan produksi adalah dua bagian, jadi beberapa bagian.",
+   "Pembagian tanggung jawab gampang disesuaikan."
+  ],
   "fw": "raci",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -3276,6 +4236,11 @@
   "rep": 1,
   "trap": "Ikut membantu saat ramai terasa seperti memberi contoh yang baik.",
   "why": "Sesekali boleh. Kalau sudah rutin, artinya belum ada kapten yang siap. Tugas owner adalah menyiapkan orang itu.",
+  "jx": [
+   "Kebiasaan turun tangan saat ramai terjadi tiap hari, dan menyiapkan kapten bisa dimulai dalam hitungan minggu.",
+   "Cukup tim dapur di outlet itu. Satu tim.",
+   "Menunjuk dan melatih kapten gampang diatur ulang."
+  ],
   "fw": "sdt",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -3293,6 +4258,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini negosiasi pemasok biasa.",
   "why": "Perusahaan akan makin bergantung pada satu pemasok, dan pilihan produk menyempit selama bertahun-tahun. Direksi yang memutuskan.",
+  "jx": [
+   "Status distributor eksklusif berlaku bertahun-tahun.",
+   "Pemasok adalah pihak luar, dan pilihan produk seluruh perusahaan menyempit.",
+   "Merek pesaing yang sudah dilepas susah diajak kembali."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -3310,6 +4280,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan membeli layanan teknis.",
   "why": "Perusahaan akan terikat 3 tahun untuk pos biaya yang besar, dan susah untuk keluar. Direksi dan bagian keuangan yang memutuskan.",
+  "jx": [
+   "Komitmen 3 tahun berarti dampaknya bertahun-tahun.",
+   "Engineering dan keuangan terlibat, jadi beberapa bagian.",
+   "Keluar dari komitmen 3 tahun mahal."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -3327,6 +4302,11 @@
   "rep": 0,
   "trap": "Biaya yang naik terasa harus dilaporkan dulu.",
   "why": "Paketnya bulanan dan bisa diturunkan lagi. Ini masih wewenang tim.",
+  "jx": [
+   "Paket bulanan, jadi dampaknya hitungan minggu.",
+   "Cukup tim DevOps. Satu tim.",
+   "Paket gampang diturunkan lagi."
+  ],
   "fw": "pdca",
   "lvl": 0,
   "verdict": "Pegang"
@@ -3344,6 +4324,11 @@
   "rep": 0,
   "trap": "Sabun kamar terasa seperti bagian dari pengalaman tamu.",
   "why": "Harganya sama, dan mereknya bisa diganti lagi. Supervisor yang memutuskan.",
+  "jx": [
+   "Mengganti sabun selesai dalam hitungan minggu.",
+   "Cukup tim housekeeping. Satu tim.",
+   "Merek sabun gampang diganti lagi."
+  ],
   "fw": "pdca",
   "lvl": 0,
   "verdict": "Pegang"
@@ -3361,6 +4346,11 @@
   "rep": 0,
   "trap": "Tidak ada jebakan.",
   "why": "Nama, kendali, dan hitungan usaha akan berubah. Owner yang memegang keputusan ini.",
+  "jx": [
+   "Kontrak waralaba hotel berlaku bertahun-tahun.",
+   "Brand internasional adalah pihak luar, dan nama serta kendali seluruh hotel berubah.",
+   "Kontrak waralaba mahal untuk dibatalkan."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3378,6 +4368,11 @@
   "rep": 1,
   "trap": "Owner merasa dirinya sigap.",
   "why": "Pertanyaan ini muncul setiap hari, dan polanya jelas. Daftar harga resmi dan wewenang supervisor sales bisa menggantikan peran owner.",
+  "jx": [
+   "Pertanyaan harga muncul tiap hari, dan daftar harga resmi bisa jalan dalam hitungan minggu.",
+   "Cukup tim sales dan supervisornya. Satu tim.",
+   "Daftar harga gampang diperbarui."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -3395,6 +4390,11 @@
   "rep": 0,
   "trap": "Masalahnya tidak mendesak hari ini, jadi gampang ditunda.",
   "why": "Semua hubungan dengan prinsipal atas nama owner. Kalau owner tidak ada, usaha ikut goyah. Rencana penerus harus dibuat sekarang.",
+  "jx": [
+   "Rencana penerus butuh bertahun-tahun untuk siap.",
+   "Prinsipal adalah pihak luar, dan kelangsungan seluruh usaha bergantung pada owner.",
+   "Kalau owner tiba-tiba tidak ada sebelum penerus siap, kerusakannya susah dipulihkan."
+  ],
   "fw": "succession",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3412,6 +4412,11 @@
   "rep": 0,
   "trap": "Faktanya sama dengan kasus wedding organizer yang membawa 15% pendapatan di hotel menengah.",
   "why": "Di hotel sekecil ini, satu mitra membawa 40% pendapatan, jadi nasib hotel dipertaruhkan. Mencari tamu pengganti dan mitra baru, owner yang memutuskan.",
+  "jx": [
+   "Mencari tamu dan mitra pengganti butuh beberapa bulan.",
+   "Mitra yang membawa 40% pendapatan adalah pihak luar, dan nasib seluruh hotel dipertaruhkan.",
+   "Langkah mencari mitra baru bisa dicoba ulang, walau repot."
+  ],
   "fw": "jtbd",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3429,6 +4434,11 @@
   "rep": 0,
   "trap": "Ditiru pesaing terdengar gawat.",
   "why": "Belum ada dampak ke penjualan. Laporkan ke marketplace dan kirim somasi lewat bagian legal. Brand manager memegangnya dan memantau angka penjualan.",
+  "jx": [
+   "Laporan ke marketplace dan somasi selesai dalam hitungan minggu.",
+   "Brand dan legal terlibat, jadi beberapa bagian.",
+   "Somasi yang sudah dikirim agak repot ditarik, tapi dampaknya kecil."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Pegang"
@@ -3446,6 +4456,11 @@
   "rep": 1,
   "trap": "Uang terasa harus dipegang sendiri oleh pemilik.",
   "why": "Pekerjaan ini muncul setiap hari, dan polanya jelas. Pakai aplikasi kasir dan minta kepala cabang mengecek kas setiap hari. Owner cukup melihat ringkasan mingguan.",
+  "jx": [
+   "Cek kas harian dan aplikasi kasir bisa jalan dalam hitungan minggu.",
+   "Cukup kepala cabang. Satu tim.",
+   "Cara cek kas gampang diubah."
+  ],
   "fw": "cashctl",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -3463,6 +4478,11 @@
   "rep": 0,
   "trap": "Urusan sewa terdengar seperti administrasi.",
   "why": "Tempat yang membawa dua pertiga omzet akan hilang. Mau pindah ke mana dan bagaimana menjaga pelanggan akan menentukan nasib usaha. Owner yang memegangnya.",
+  "jx": [
+   "Mencari tempat baru dan memindahkan pelanggan butuh beberapa bulan.",
+   "Pemilik ruko dan pelanggan adalah pihak luar, dan cabang ini menyumbang 65% omzet seluruh usaha.",
+   "Kontrak tempat baru dan pelanggan yang sudah pergi susah dikembalikan."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3480,6 +4500,11 @@
   "rep": 0,
   "trap": "Disiplin karyawan terasa seperti urusan pemilik.",
   "why": "Masalahnya satu orang, baru dua minggu, dan gampang diperbaiki. Kepala mekanik bicara langsung dengannya. Owner baru dilibatkan kalau perlu sanksi.",
+  "jx": [
+   "Teguran untuk satu mekanik selesai dalam hitungan minggu.",
+   "Cukup kepala mekanik. Satu tim.",
+   "Teguran gampang diikuti dengan perbaikan."
+  ],
   "fw": "sbi",
   "lvl": 0,
   "verdict": "Pegang"
@@ -3497,6 +4522,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini persaingan harga yang cukup dijawab dengan diskon.",
   "why": "Pelanggan besar mulai pindah karena cara layanannya baru, bukan cuma karena harga. Mau ikut menawarkan layanan serupa, mengganti sasaran, atau mengunci kontrak, owner yang memutuskan.",
+  "jx": [
+   "Pelanggan armada yang mulai pindah akan terasa beberapa bulan.",
+   "Dealer resmi dan pelanggan armada adalah pihak luar, dan 30% omzet seluruh bengkel terdampak.",
+   "Pilihan strategi bisa diubah, walau repot."
+  ],
   "fw": "jtbd",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3514,6 +4544,11 @@
   "rep": 0,
   "trap": "Keluhan soal menu terdengar seperti urusan dapur.",
   "why": "Klien yang membawa separuh omzet sedang menimbang untuk pergi. Admin tetap mencatat dan membalas, tapi negosiasi dan penawaran baru adalah urusan owner.",
+  "jx": [
+   "Menahan klien dan menyusun penawaran baru butuh beberapa bulan.",
+   "Klien yang membawa separuh omzet adalah pihak luar, jadi nasib seluruh usaha terdampak.",
+   "Penawaran baru bisa disesuaikan, walau repot."
+  ],
   "fw": "jtbd",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -3531,6 +4566,11 @@
   "rep": 0,
   "trap": "Tempo pembayaran kelihatannya urusan tagihan biasa.",
   "why": "Nilainya 80% dari kas. Kalau pembayarannya macet, toko kehabisan modal. Owner yang memutuskan.",
+  "jx": [
+   "Tempo 60 hari, jadi dampaknya beberapa bulan.",
+   "Pelanggan kontraktor adalah pihak luar, dan nilainya 80% kas seluruh toko.",
+   "Kalau pembayarannya macet, toko kehabisan modal, dan itu susah dipulihkan."
+  ],
   "fw": "profitfirst",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3548,6 +4588,11 @@
   "rep": 0,
   "trap": "Memberi utang terasa harus selalu seizin owner.",
   "why": "Aturannya sudah ada, dan syaratnya terpenuhi. Kasir senior memutuskan dan mencatatnya.",
+  "jx": [
+   "Tempo 2 minggu, jadi dampaknya hitungan minggu.",
+   "Cukup kasir senior sesuai aturan. Satu tim.",
+   "Tempo kecil sesuai aturan gampang dikelola."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Pegang"
@@ -3565,6 +4610,11 @@
   "rep": 0,
   "trap": "Kelihatannya cuma soal pengaturan iklan.",
   "why": "Hampir semua penjualan lewat satu marketplace, dan aturannya berubah. Admin tetap mengoptimalkan toko, tapi membuka jalur penjualan lain diputuskan owner.",
+  "jx": [
+   "Memulihkan penjualan atau membuka jalur baru butuh beberapa bulan.",
+   "Marketplace adalah pihak luar, dan 85% omzet seluruh usaha bergantung padanya.",
+   "Jalur penjualan baru bisa dicoba dan disesuaikan, walau repot."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3582,6 +4632,11 @@
   "rep": 0,
   "trap": "Ulasan terasa seperti tugas admin saja.",
   "why": "Sebabnya ada di pola potong di bagian produksi. Admin membalas ulasannya, dan kepala produksi memperbaiki polanya.",
+  "jx": [
+   "Memperbaiki pola potong dan membalas ulasan selesai dalam hitungan minggu.",
+   "Admin online dan bagian produksi terlibat, jadi beberapa bagian.",
+   "Pola potong gampang diperbaiki."
+  ],
   "fw": "fishbone",
   "lvl": 1,
   "verdict": "Eskalasikan"
@@ -3599,6 +4654,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan pendaftaran pasien.",
   "why": "Jenis pasien, hitungan untung, dan kapasitas klinik akan berubah selama bertahun-tahun, dan susah untuk keluar lagi. Owner yang memegang keputusan ini.",
+  "jx": [
+   "Kerja sama BPJS mengubah klinik bertahun-tahun.",
+   "BPJS dan pasien adalah pihak luar, dan cara kerja seluruh klinik berubah.",
+   "Setelah pasien dan sistemnya berubah, keluar lagi dari kerja sama itu susah dan mahal."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3616,6 +4676,11 @@
   "rep": 0,
   "trap": "Belanja terasa harus lewat owner.",
   "why": "Barangnya rutin, pemasoknya sama, dan nilainya kecil. Perawat senior bisa langsung memesan.",
+  "jx": [
+   "Pesan ulang barang rutin selesai dalam hitungan hari.",
+   "Cukup perawat senior. Satu tim.",
+   "Jadwal pemesanan gampang disesuaikan."
+  ],
   "fw": "cashctl",
   "lvl": 0,
   "verdict": "Pegang"
@@ -3633,6 +4698,11 @@
   "rep": 0,
   "trap": "Karyawan yang keluar kelihatannya urusan rekrutmen.",
   "why": "Alasan utama pelanggan datang ada di tangan satu orang. Mau membeli biji dari luar, melatih orang baru, atau mengganti konsep, owner yang memutuskan.",
+  "jx": [
+   "Mencari cara roasting yang baru atau melatih orang butuh beberapa bulan.",
+   "Pelanggan adalah pihak luar, dan alasan utama mereka datang ke seluruh usaha ini ikut hilang.",
+   "Pilihannya bisa dicoba dan disesuaikan, walau repot. Belum termasuk keputusan yang mahal sekali."
+  ],
   "fw": "makebuy",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3650,6 +4720,11 @@
   "rep": 0,
   "trap": "Negosiasi dengan pemasok terasa harus dilakukan owner.",
   "why": "Untungnya tetap tebal, dan ada pemasok lain. Kepala toko membandingkan dan memutuskan.",
+  "jx": [
+   "Membandingkan pemasok selesai dalam hitungan minggu.",
+   "Cukup kepala toko. Satu tim.",
+   "Pemasok gampang diganti, karena ada dua pilihan lain."
+  ],
   "fw": "pdca",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -3667,6 +4742,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini tawar-menawar harga sehari-hari.",
   "why": "Satu-satunya pembeli mau mengunci harga yang lebih rendah selama 2 tahun. Mau mencari pembeli lain atau menjual langsung, owner yang memutuskan.",
+  "jx": [
+   "Kontrak eksklusif 2 tahun berarti dampaknya bertahun-tahun.",
+   "Pengepul adalah pihak luar dan satu-satunya pembeli, jadi seluruh usaha bergantung padanya.",
+   "Kontrak eksklusif dengan harga rendah susah dibatalkan."
+  ],
   "fw": "nego",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3684,6 +4764,11 @@
   "rep": 0,
   "trap": "Ternak yang mati terdengar seperti krisis.",
   "why": "Angkanya masih normal. Mandor mencatatnya dan menjalankan prosedur kandang.",
+  "jx": [
+   "Dua ayam mati adalah angka normal, dan urusannya selesai hari itu.",
+   "Cukup mandor kandang. Satu tim.",
+   "Prosedur kandang gampang dijalankan."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Pegang"
@@ -3701,6 +4786,11 @@
   "rep": 0,
   "trap": "Kasusnya mirip kematian harian yang biasa diurus di kandang.",
   "why": "Ini wabah, dan bisa menghabiskan semua ayam. Mandor langsung memisahkan ayam yang sakit, lalu owner memutuskan langkah berikutnya bersama dokter hewan.",
+  "jx": [
+   "Wabah dan pemulihan kandang butuh beberapa bulan.",
+   "Peternak tetangga dan dokter hewan adalah pihak luar, dan semua ayam di seluruh usaha terancam.",
+   "Ayam yang sudah mati karena wabah tidak bisa dikembalikan, jadi salah langkah di sini mahal."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -3718,6 +4808,11 @@
   "rep": 0,
   "trap": "Kedengarannya ini pertanyaan teknis soal pembayaran.",
   "why": "Uang kantor yang masuk ke rekening pribadi itu berbahaya dan bisa jadi kebiasaan. Tolak dengan sopan, lalu laporkan ke partner.",
+  "jx": [
+   "Pertanyaan ini cukup dijawab hari ini.",
+   "Staf dan partner terlibat, jadi beberapa bagian.",
+   "Kalau uang kantor sudah masuk ke rekening pribadi, urusannya repot dibereskan."
+  ],
   "fw": "process",
   "lvl": 1,
   "verdict": "Eskalasikan"
@@ -3735,6 +4830,11 @@
   "rep": 1,
   "trap": "Menilai murid terasa terlalu penting untuk didelegasikan.",
   "why": "Pekerjaan ini muncul setiap bulan, dan polanya jelas. Buat panduan penilaian, lalu delegasikan ke satu tutor senior. Owner cukup mengecek beberapa lembar sesekali.",
+  "jx": [
+   "Koreksi tes berjalan tiap bulan, dan panduan penilaian bisa dibuat dalam hitungan minggu.",
+   "Cukup owner dan satu tutor senior. Satu tim.",
+   "Panduan penilaian gampang diubah."
+  ],
   "fw": "checklist",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -3752,6 +4852,11 @@
   "rep": 0,
   "trap": "Kelihatannya cukup dibalas dengan promo.",
   "why": "Seperempat siswamu sekarang punya pilihan di sekolahnya sendiri. Mau tampil beda di mana atau mencari murid baru, owner yang memutuskan.",
+  "jx": [
+   "Persaingan dari sekolah itu terasa beberapa bulan sampai siswamu stabil lagi.",
+   "Sekolah internasional adalah pihak luar, dan seperempat siswa di seluruh kursus bisa pindah.",
+   "Strategi bisa disesuaikan, walau repot."
+  ],
   "fw": "canvas",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3769,6 +4874,11 @@
   "rep": 0,
   "trap": "Keluhan publik terhadap bank terasa seperti krisis.",
   "why": "Kejadiannya sekali, dan prosedurnya sudah ada. Tim cabang dan IT yang menangani, sementara kepala cabang memastikan laporannya lengkap.",
+  "jx": [
+   "ATM sudah pulih dalam hari yang sama.",
+   "Cukup tim cabang dan IT untuk satu kejadian. Satu tim.",
+   "Penanganan keluhan gampang dikoreksi."
+  ],
   "fw": "complaint",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -3786,6 +4896,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan teknis tim keamanan.",
   "why": "Kepercayaan nasabah, hubungan dengan regulator, dan urusan hukum dipertaruhkan, dan pengumuman ke publik tidak bisa ditarik kembali. Tim keamanan menahan kebocorannya, dan direksi yang memutuskan langkah berikutnya.",
+  "jx": [
+   "Krisis kebocoran data biasanya mereda dalam beberapa bulan kalau ditangani dengan benar.",
+   "Nasabah dan regulator adalah pihak luar, dan kepercayaan pada seluruh bank dipertaruhkan.",
+   "Pengumuman ke publik dan kepercayaan nasabah yang hilang susah ditarik kembali."
+  ],
   "fw": "crisis",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -3803,6 +4918,11 @@
   "rep": 0,
   "trap": "Tarik tunai adalah transaksi rutin teller.",
   "why": "Ada tanda-tanda penipuan. Teller menunda transaksinya sesuai prosedur dan memanggil atasan di cabang.",
+  "jx": [
+   "Transaksi ini selesai hari itu juga.",
+   "Teller dan atasan di cabang terlibat, jadi beberapa bagian.",
+   "Kalau uang sudah diserahkan ke penipu, susah ditarik lagi. Jadi repot kalau salah."
+  ],
   "fw": "process",
   "lvl": 1,
   "verdict": "Eskalasikan"
@@ -3820,6 +4940,11 @@
   "rep": 0,
   "trap": "Biaya yang naik di perusahaan besar terasa harus dibawa ke direksi.",
   "why": "Dampaknya cuma sekitar 1% dari biaya, dan program hemat listrik sudah berjalan. VP mempercepat program itu bersama bagian keuangan.",
+  "jx": [
+   "Kenaikan biaya listrik terasa beberapa bulan.",
+   "Jaringan dan keuangan terlibat, jadi beberapa bagian.",
+   "Program efisiensi gampang dipercepat atau diubah."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Pegang"
@@ -3837,6 +4962,11 @@
   "rep": 1,
   "trap": "Keluhan pelanggan dari seluruh Indonesia terdengar besar.",
   "why": "Pekerjaan ini muncul setiap hari, dan polanya bisa dibuat: dashboard, batas peringatan, dan direktur regional yang bertanggung jawab. Direktur utama cukup melihat tren bulanan.",
+  "jx": [
+   "Kebiasaan memantau keluhan harian bisa diganti dalam hitungan minggu.",
+   "Direktur dan kepala regional dari beberapa provinsi terlibat, jadi beberapa bagian.",
+   "Cara memantau gampang diubah lagi."
+  ],
   "fw": "scorecard",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -3854,6 +4984,11 @@
   "rep": 0,
   "trap": "Rugi berbulan-bulan dengan kontrak panjang terdengar berat.",
   "why": "Yang rugi hanya 1 dari 300 gerai. Menutup, memindahkan, atau menegosiasikan ulang sewanya adalah kerja tim properti dan regional.",
+  "jx": [
+   "Gerai ini sudah rugi 6 bulan, dan keputusannya terasa beberapa bulan.",
+   "Tim properti, regional, dan keuangan terlibat, jadi beberapa bagian. Hanya 1 dari 300 gerai.",
+   "Sewa yang masih 3 tahun membuat keputusan menutup gerai agak repot."
+  ],
   "fw": "ids",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -3871,6 +5006,11 @@
   "rep": 0,
   "trap": "Urusan dengan pengelola mal terasa harus dibawa ke direksi.",
   "why": "Pindahnya sementara, dan ada potongan sewa. Store manager mengaturnya bersama tim properti dan marketing.",
+  "jx": [
+   "Pindah lantai selama 6 bulan, jadi dampaknya beberapa bulan.",
+   "Toko, properti, dan marketing terlibat, jadi beberapa bagian.",
+   "Pindah lantai sementara agak repot, tapi tidak permanen."
+  ],
   "fw": "nego",
   "lvl": 1,
   "verdict": "Pegang"
@@ -3888,6 +5028,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini proyek digital biasa.",
   "why": "Mitra ini bisa menjadi pesaing, akan mendapat data pelanggan, dan kerja samanya panjang. Levelnya sudah pas, tapi keputusannya diambil bersama CEO.",
+  "jx": [
+   "Kemitraan omnichannel berjalan bertahun-tahun.",
+   "Platform e-commerce adalah pihak luar, dan data pelanggan seluruh perusahaan ikut dibagi.",
+   "Data pelanggan yang sudah dibagi tidak bisa ditarik kembali."
+  ],
   "fw": "doors",
   "lvl": 2,
   "verdict": "Pegang"
@@ -3905,6 +5050,11 @@
   "rep": 1,
   "trap": "Masalah di satu titik terasa seperti urusan operator.",
   "why": "Masalahnya muncul setiap shift. Cara kalibrasi dan perawatan alatnya perlu diperbaiki. Eskalasi ke manajer engineering dan perawatan.",
+  "jx": [
+   "Perbaikan kalibrasi dan perawatan alat selesai dalam hitungan minggu.",
+   "Lini perakitan, engineering, dan perawatan terlibat, jadi beberapa bagian.",
+   "Cara kalibrasi gampang diubah lagi."
+  ],
   "fw": "fishbone",
   "lvl": 1,
   "verdict": "Eskalasikan"
@@ -3922,6 +5072,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan mutu atau negosiasi harga.",
   "why": "Pelanggan yang membawa 60% pendapatan mulai pindah ke pesaing luar negeri. Struktur biaya dan pencarian pelanggan lain diputuskan direksi.",
+  "jx": [
+   "Kehilangan pesanan untuk model baru terasa bertahun-tahun.",
+   "Prinsipal adalah pihak luar, dan 60% pendapatan seluruh perusahaan bergantung padanya.",
+   "Pelanggan yang sudah pindah ke pemasok lain susah ditarik kembali."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -3939,6 +5094,11 @@
   "rep": 0,
   "trap": "Tambang yang berhenti terdengar serius.",
   "why": "Targetnya masih bisa dikejar dengan shift tambahan. Supervisor mengatur jadwal, dan site manager memantau target.",
+  "jx": [
+   "Produksi bisa dikejar dalam bulan yang sama, jadi dampaknya hitungan minggu.",
+   "Cukup tim di lokasi tambang. Satu tim.",
+   "Jadwal shift gampang diatur ulang."
+  ],
   "fw": "eisenhower",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -3956,6 +5116,11 @@
   "rep": 0,
   "trap": "Kelihatannya cukup ditangani dengan prosedur keselamatan.",
   "why": "Izin tambang bisa dibekukan, dan ada urusan hukum serta nama baik. Kepala K3 menyelidiki kejadiannya, sementara direksi yang berbicara ke publik dan memutuskan langkah berikutnya.",
+  "jx": [
+   "Investigasi dan pemulihan izin butuh beberapa bulan.",
+   "Kementerian, keluarga korban, dan media adalah pihak luar, dan izin seluruh tambang terancam.",
+   "Nyawa yang hilang tidak bisa dikembalikan, dan izin yang sudah dibekukan susah dipulihkan."
+  ],
   "fw": "crisis",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -3973,6 +5138,11 @@
   "rep": 0,
   "trap": "Ancaman pindah dari nasabah perusahaan terasa harus dibawa ke direksi.",
   "why": "Preminya kecil dibanding total premi. Manajer klaim mengecek ulang klaimnya sesuai aturan.",
+  "jx": [
+   "Mengecek ulang satu klaim selesai dalam hitungan minggu.",
+   "Cukup tim klaim. Satu tim.",
+   "Keputusan klaim yang sudah diambil agak repot diubah, karena menyangkut aturan."
+  ],
   "fw": "retention",
   "lvl": 1,
   "verdict": "Pegang"
@@ -3990,6 +5160,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan kepatuhan pada aturan.",
   "why": "Kekurangan modal Rp400 miliar menyangkut pemegang saham, kemungkinan merger, dan nasib perusahaan. Memang ini levelnya.",
+  "jx": [
+   "Menambah modal dalam 2 tahun berarti dampaknya bertahun-tahun.",
+   "OJK dan pemegang saham adalah pihak luar, dan nasib seluruh perusahaan dipertaruhkan.",
+   "Merger atau tambahan modal susah dibatalkan."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Pegang"
@@ -4007,6 +5182,11 @@
   "rep": 0,
   "trap": "Kata \"penarikan produk\" terdengar seperti krisis.",
   "why": "Isi obatnya aman, dan prosedurnya sudah berjalan. Bagian QA, gudang, dan perizinan perlu bergerak bersama. Ini kerja manajer.",
+  "jx": [
+   "Penarikan satu batch selesai dalam hitungan minggu.",
+   "QA, gudang, dan perizinan terlibat, jadi beberapa bagian.",
+   "Prosedur penarikan gampang dijalankan karena isi obatnya aman."
+  ],
   "fw": "process",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4024,6 +5204,11 @@
   "rep": 0,
   "trap": "Kelihatannya cukup menyiapkan kampanye iklan.",
   "why": "Sepertiga pendapatan akan diserang obat generik yang lebih murah. Harga dan produk ke depan diputuskan direksi.",
+  "jx": [
+   "Obat generik akan bersaing bertahun-tahun setelah paten habis.",
+   "Produsen generik adalah pihak luar, dan 30% pendapatan seluruh perusahaan terancam.",
+   "Harga dan produk yang sudah diubah susah dikembalikan."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Pegang"
@@ -4041,6 +5226,11 @@
   "rep": 1,
   "trap": "Nilai klaimnya terasa cukup besar untuk direktur.",
   "why": "Pekerjaan ini muncul setiap minggu, dan polanya jelas. Buat aturan klaim dan batas wewenang untuk manajer regional. Direktur cukup melihat tren dan sebabnya.",
+  "jx": [
+   "Aturan klaim dan batas wewenang bisa jalan dalam hitungan minggu.",
+   "Direktur dan manajer regional dari 40 hub terlibat, jadi beberapa bagian.",
+   "Batas wewenang gampang diubah lagi."
+  ],
   "fw": "process",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -4058,6 +5248,11 @@
   "rep": 1,
   "trap": "Meleset berkali-kali terasa harus dilaporkan ke atasan.",
   "why": "Masalahnya di satu tim, dan bisa diperbaiki. Manajer mencari sebabnya bersama tech lead.",
+  "jx": [
+   "Memperbaiki cara kerja satu tim butuh beberapa bulan.",
+   "Cukup tim engineering itu dan manajernya. Satu tim.",
+   "Perbaikan cara kerja gampang dikoreksi."
+  ],
   "fw": "fishbone",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4075,6 +5270,11 @@
   "rep": 0,
   "trap": "Kata \"ERP\" dan \"holding\" terdengar besar.",
   "why": "Keputusannya sudah diambil holding. Yang tersisa adalah rencana pindah sistem, dan itu kerja Head of IT.",
+  "jx": [
+   "Migrasi ke ERP grup berjalan beberapa bulan.",
+   "IT, keuangan, dan operasional anak usaha terlibat, jadi beberapa bagian.",
+   "Rencana migrasi bisa disesuaikan, walau repot."
+  ],
   "fw": "rocks",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4092,6 +5292,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini negosiasi dengan klien iklan.",
   "why": "Pembaca percaya karena berita tidak bisa dibeli. Sekali permintaan ini dituruti, kepercayaan itu tidak bisa dikembalikan. Eskalasi ke direksi dan pemimpin redaksi.",
+  "jx": [
+   "Kepercayaan pembaca terbentuk dan hilang dalam hitungan tahun, jadi dampaknya bertahun-tahun.",
+   "Pengiklan dan pembaca adalah pihak luar, dan nama seluruh media dipertaruhkan.",
+   "Sekali berita diturunkan karena pengiklan, kepercayaan pembaca tidak bisa ditarik kembali."
+  ],
   "fw": "vto",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -4109,6 +5314,11 @@
   "rep": 0,
   "trap": "Faktanya mirip dengan kasus aplikasi booking yang membawa 60% tamu.",
   "why": "Aplikasi ini cuma membawa 12% tamu, dan jalur pemesanan langsung kuat. Revenue director mengatur jatah kamar dan harga di aplikasi itu.",
+  "jx": [
+   "Kenaikan komisi terasa beberapa bulan sampai jatah kamar disesuaikan.",
+   "Revenue dan reservasi terlibat, jadi beberapa bagian.",
+   "Jatah kamar dan harga gampang diubah."
+  ],
   "fw": "nego",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4126,6 +5336,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan HR membuat bagan organisasi.",
   "why": "Dengan struktur sekarang, direktur akan menjadi bottleneck begitu cabangnya menjadi 15. Struktur harus mengikuti arah usaha, dan itu keputusan direksi.",
+  "jx": [
+   "Rencana 10 cabang baru dalam 2 tahun membuat dampaknya bertahun-tahun.",
+   "Semua kepala cabang dan direksi terlibat, jadi beberapa bagian.",
+   "Struktur bisa disesuaikan, walau repot setelah orang ditunjuk."
+  ],
   "fw": "chart",
   "lvl": 2,
   "verdict": "Pegang"
@@ -4143,6 +5358,11 @@
   "rep": 0,
   "trap": "Ceritanya sama dengan kasus struktur cabang.",
   "why": "Arahnya sudah diputuskan direksi. Menerjemahkannya menjadi uraian tugas dan proses rekrutmen adalah kerja HR manager.",
+  "jx": [
+   "Menyusun uraian tugas dan merekrut butuh beberapa bulan.",
+   "HR, direksi, dan cabang terlibat, jadi beberapa bagian.",
+   "Uraian tugas gampang direvisi."
+  ],
   "fw": "rprs",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4160,6 +5380,11 @@
   "rep": 0,
   "trap": "Omzet naik, jadi kelihatannya usaha sehat.",
   "why": "Dengan laba setipis itu, usaha tidak punya uang untuk bertahan atau bergerak. Arah harga, diskon, dan biaya diputuskan pimpinan.",
+  "jx": [
+   "Laba yang setipis itu akan terasa bertahun-tahun kalau polanya tidak diubah.",
+   "Pelanggan adalah pihak luar yang terbiasa dengan diskon, dan kelangsungan seluruh usaha terancam karena kas tinggal 2 bulan.",
+   "Diskon dan biaya bisa diubah bertahap, walau repot."
+  ],
   "fw": "profitfirst",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -4177,6 +5402,11 @@
   "rep": 1,
   "trap": "Klien besar terasa terlalu penting untuk didelegasikan ke tim.",
   "why": "Melayani klien adalah kerja level Technical. Tugas barumu adalah membagi klien ke tim, melatih mereka, dan memegang target tim.",
+  "jx": [
+   "Membagi klien ke tim dan mulai melatih mereka bisa dimulai dalam hitungan minggu.",
+   "Cukup kamu dan timmu. Satu tim.",
+   "Pembagian klien gampang diatur ulang."
+  ],
   "fw": "sdt",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -4194,6 +5424,11 @@
   "rep": 0,
   "trap": "Kelihatannya cuma soal tanda tangan yang menumpuk.",
   "why": "Usaha yang bergantung penuh pada owner itu rapuh. Merancang pembagian wewenang dan menyiapkan orang di bawahnya adalah pekerjaan strategis owner.",
+  "jx": [
+   "Ketergantungan pada owner akan terasa bertahun-tahun.",
+   "Produksi, pengiriman, dan seluruh usaha bergantung pada satu orang.",
+   "Pembagian wewenang bisa disesuaikan, walau repot."
+  ],
   "fw": "chart",
   "lvl": 2,
   "verdict": "Pegang"
@@ -4211,6 +5446,11 @@
   "rep": 1,
   "trap": "Kelihatannya cukup dibalas dengan promo dan bonus untuk tim sales.",
   "why": "Pesaing ini serius merebut pelanggan dan orang-orangmu sekaligus, dan angkanya sudah turun. Cara bertahan dan bersaing diputuskan pimpinan.",
+  "jx": [
+   "Pesaing yang serius akan menekan pasar bertahun-tahun.",
+   "Pesaing dan pelanggan adalah pihak luar, dan pangsa pasar seluruh perusahaan turun.",
+   "Pelanggan dan salesman yang sudah pindah susah ditarik kembali."
+  ],
   "fw": "kernel",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -4228,6 +5468,11 @@
   "rep": 0,
   "trap": "Semua yang dilihat direktur terasa penting.",
   "why": "Kalau dibiarkan, usaha tidak akan terdampak apa-apa. Direktur tidak perlu memikirkannya; panitia yang mengurus.",
+  "jx": [
+   "Desain undangan selesai dalam hitungan hari.",
+   "Cukup panitia acara. Satu tim.",
+   "Desain gampang dibuat ulang."
+  ],
   "fw": "eisenhower",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -4245,6 +5490,11 @@
   "rep": 0,
   "trap": "Kelihatannya cukup menambah orang di semua bagian.",
   "why": "Yang membatasi seluruh usaha hanya ruang masak. Menambah kurir tidak menambah porsi. Pilihan merenovasi dapur, menyewa dapur kedua, atau memakai maklon menentukan pertumbuhan bertahun-tahun, jadi owner yang memutuskan.",
+  "jx": [
+   "Kapasitas dapur menentukan pertumbuhan bertahun-tahun.",
+   "Dapur, pengiriman, dan penjualan terlibat, jadi beberapa bagian.",
+   "Renovasi dapur atau sewa dapur kedua mahal kalau salah."
+  ],
   "fw": "toc",
   "lvl": 2,
   "verdict": "Pegang"
@@ -4262,6 +5512,11 @@
   "rep": 0,
   "trap": "Kelihatannya ini urusan mengatur lembur di bagian produksi.",
   "why": "Lembur di bagian potong hanya menambah tumpukan, karena kapasitas seluruh pabrik ditentukan mesin finishing. Manajer produksi bisa memaksimalkan mesin itu sekarang, misalnya dengan istirahat bergilir supaya mesin tidak menganggur. Membeli mesin kedua adalah keputusan direksi.",
+  "jx": [
+   "Mesin kedua akan dipakai bertahun-tahun.",
+   "Bagian potong, finishing, dan pengiriman terlibat, jadi beberapa bagian.",
+   "Membeli mesin Rp1,5 miliar itu mahal kalau ternyata salah."
+  ],
   "fw": "toc",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -4279,6 +5534,11 @@
   "rep": 0,
   "trap": "Kelihatannya iklannya kurang bagus, jadi ingin menambah anggaran iklan.",
   "why": "Calon pembelinya banyak; yang bocor ada di tahap membalas pesan. Kepala marketing dan admin memperbaiki kecepatan balasan dulu sebelum menambah iklan.",
+  "jx": [
+   "Memperbaiki kecepatan balasan dan alur pendaftaran butuh beberapa bulan.",
+   "Marketing dan admin terlibat, jadi beberapa bagian.",
+   "Cara membalas pesan gampang diubah."
+  ],
   "fw": "pipeline",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4296,6 +5556,11 @@
   "rep": 0,
   "trap": "Targetnya besar, jadi direktur merasa harus turun sendiri.",
   "why": "Masalahnya ada di tahap dari penawaran ke deal yang bocor. Sales manager menghitung mundur dari target, mencari tahap yang paling bocor, lalu memperbaikinya. Direktur cukup memantau angkanya.",
+  "jx": [
+   "Memperbaiki tahap penjualan butuh beberapa bulan.",
+   "Sales, marketing, dan tim teknis untuk presentasi terlibat, jadi beberapa bagian.",
+   "Cara menyusun penawaran gampang diubah."
+  ],
   "fw": "pipeline",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -4313,6 +5578,11 @@
   "rep": 0,
   "trap": "Kelihatannya kontennya kurang sering.",
   "why": "Masalahnya ada di pesan, bukan di seberapa sering mengunggah. Manajer marketing menyusun ulang pesannya: pelanggan sebagai hero, satu ajakan yang jelas, lalu dipakai sama di semua saluran.",
+  "jx": [
+   "Pesan baru diuji dan terasa hasilnya dalam beberapa bulan.",
+   "Marketing dan 12 outlet terlibat, jadi beberapa bagian.",
+   "Pesan promosi gampang diubah."
+  ],
   "fw": "message",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4330,6 +5600,11 @@
   "rep": 0,
   "trap": "Owner yang dulu menulis brosurnya, jadi merasa harus merevisi sendiri.",
   "why": "Pesannya menceritakan klinik, bukan masalah pasien. Manajer marketing menulis ulang dari sudut pandang pasien dan mengujinya ke chat yang masuk.",
+  "jx": [
+   "Menulis ulang dan menguji pesan butuh beberapa bulan.",
+   "Marketing dan admin chat terlibat, jadi beberapa bagian.",
+   "Brosur dan website gampang direvisi."
+  ],
   "fw": "message",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -4347,6 +5622,11 @@
   "rep": 0,
   "trap": "Kelihatannya cuma perlu lebih rajin membuat konten.",
   "why": "Belum ada alur dari orang yang belum kenal sampai menjadi pelanggan setia. Manajer marketing menyusun 9 kotaknya, dimulai dari mencatat sumber pesanan dan menghubungi pelanggan lama secara rutin.",
+  "jx": [
+   "Menyusun alur marketing dan melihat hasilnya butuh beberapa bulan.",
+   "Marketing, sales, dan admin pesanan terlibat, jadi beberapa bagian.",
+   "Rencana marketing gampang diubah."
+  ],
   "fw": "onepage",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4364,6 +5644,11 @@
   "rep": 0,
   "trap": "Kelihatannya tinggal menyusun jadwal iklan.",
   "why": "Masuk ke kota baru menentukan pasar mana yang dikejar dan memakai anggaran besar. Direksi memegang rencana utuhnya: sasaran, pesan, cara mengumpulkan calon siswa, sampai meminta referral dari siswa pertama.",
+  "jx": [
+   "Masuk ke kota baru menentukan arah usaha bertahun-tahun.",
+   "Calon siswa di kota baru adalah pihak luar, dan anggaran besar seluruh perusahaan dipakai.",
+   "Rencana bisa disesuaikan setelah melihat hasil awal, walau repot."
+  ],
   "fw": "onepage",
   "lvl": 2,
   "verdict": "Pegang"
@@ -4381,6 +5666,11 @@
   "rep": 1,
   "trap": "Kelihatannya mekaniknya yang kurang rapi.",
   "why": "Masalahnya bukan di orangnya. Kepala mekanik mengatur supaya setiap alat punya tempat tetap yang diberi label, lalu mengeceknya sebentar setiap Sabtu.",
+  "jx": [
+   "Menata alat selesai dalam hitungan minggu.",
+   "Cukup tim mekanik. Satu tim.",
+   "Tata letak alat gampang diubah."
+  ],
   "fw": "fives",
   "lvl": 0,
   "verdict": "Pegang"
@@ -4398,6 +5688,11 @@
   "rep": 1,
   "trap": "Pelanggan komplain, jadi owner ingin turun tangan sendiri.",
   "why": "Masalahnya ada di tata letak area kerja di satu cabang. Kepala cabang memisahkan raknya, memberi label, dan membiasakan cara itu sampai jadi kebiasaan.",
+  "jx": [
+   "Memisahkan rak selesai dalam hitungan hari.",
+   "Cukup tim di cabang itu. Satu tim.",
+   "Tata letak rak gampang diubah."
+  ],
   "fw": "fives",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -4415,6 +5710,11 @@
   "rep": 1,
   "trap": "Kelihatannya kepala tokonya kurang berusaha.",
   "why": "Yang diukur hanya hasil akhir. Area manager menelusuri mundur: omzet datang dari jumlah transaksi dan nilai per struk, dan transaksi datang dari pengunjung yang masuk. Angka-angka itu dipantau setiap minggu.",
+  "jx": [
+   "Angka mingguan baru akan terasa hasilnya dalam beberapa bulan.",
+   "Area manager dan 9 kepala toko terlibat, jadi beberapa bagian.",
+   "Angka yang dipantau gampang diganti."
+  ],
   "fw": "measurables",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4432,6 +5732,11 @@
   "rep": 1,
   "trap": "Kehilangan pelanggan membuat direktur ingin memegangnya sendiri.",
   "why": "Kepala customer success mencari kegiatan yang biasanya terjadi sebelum pelanggan memperpanjang kontrak, misalnya login setiap minggu dan sesi review bulanan. Kegiatan itu lalu dijadikan angka yang dipantau setiap minggu.",
+  "jx": [
+   "Membangun angka mingguan dan melihat hasilnya butuh beberapa bulan.",
+   "Customer success dan tim yang memegang data pelanggan terlibat, jadi beberapa bagian.",
+   "Angka yang dipantau gampang diubah."
+  ],
   "fw": "measurables",
   "lvl": 1,
   "verdict": "Delegasikan"
@@ -4449,6 +5754,11 @@
   "rep": 1,
   "trap": "Kelihatannya timnya kekurangan orang.",
   "why": "Terlalu banyak pekerjaan yang dikerjakan bersamaan. Pasang papan Antre–Dikerjakan–Selesai dan batasi 2–3 kartu per orang.",
+  "jx": [
+   "Papan kerja bisa dipasang dan terasa hasilnya dalam hitungan minggu.",
+   "Cukup tim desain. Satu tim.",
+   "Cara kerja dengan papan gampang diubah."
+  ],
   "fw": "kanban",
   "lvl": 0,
   "verdict": "Pegang"
@@ -4466,6 +5776,11 @@
   "rep": 1,
   "trap": "Uang klaim tertahan, jadi owner ingin mengecek setiap berkas sendiri.",
   "why": "Alurnya ada di satu tim kecil. Admin memasang papan alur berkas, lalu setiap pagi melihat berkas mana yang macet.",
+  "jx": [
+   "Papan alur berkas bisa jalan dalam hitungan minggu.",
+   "Cukup tim kecil di klinik itu. Satu tim.",
+   "Alur berkas gampang diatur ulang."
+  ],
   "fw": "kanban",
   "lvl": 0,
   "verdict": "Delegasikan"
@@ -4483,6 +5798,11 @@
   "rep": 0,
   "trap": "Belum ada komplain resmi, jadi supervisor ingin menunggu dulu.",
   "why": "Tegur sekarang, sebelum menjadi kebiasaan. Sebutkan situasinya, perilakunya, dan dampaknya ke pelanggan, lalu tanyakan apa yang sedang terjadi.",
+  "jx": [
+   "Teguran untuk satu kasir selesai dalam hitungan hari.",
+   "Cukup supervisor dan kasir itu. Satu tim.",
+   "Teguran gampang diikuti dengan perbaikan."
+  ],
   "fw": "sbi",
   "lvl": 0,
   "verdict": "Pegang"
@@ -4500,6 +5820,11 @@
   "rep": 0,
   "trap": "Kelihatannya cukup dilaporkan ke atasan supaya atasan yang menegur.",
   "why": "Ini teguran untuk satu orang di satu tim, dan atasan langsungnya adalah orang yang paling tepat. Sebutkan situasi, perilaku, dan dampaknya: anak buahnya ikut tidak memakai helm. Kalau masih berulang setelah ditegur, barulah masalahnya naik.",
+  "jx": [
+   "Teguran untuk satu mandor selesai dalam hitungan hari.",
+   "Cukup atasan langsung dan mandor itu. Satu tim.",
+   "Teguran gampang diikuti dengan perbaikan."
+  ],
   "fw": "sbi",
   "lvl": 0,
   "verdict": "Pegang"
@@ -4517,6 +5842,11 @@
   "rep": 1,
   "trap": "Kelihatannya supervisornya yang kurang inisiatif.",
   "why": "Tugasnya sudah dibagi, tapi arah, ritme rapat, dan harapan untuk tiap supervisor belum jelas. Kepala cabang menilai dirinya dengan checklist Great Boss, lalu memperbaiki praktik yang paling lemah lebih dulu.",
+  "jx": [
+   "Memperbaiki cara memimpin supervisor butuh beberapa bulan.",
+   "Empat supervisor dan bagian-bagiannya terlibat, jadi beberapa bagian.",
+   "Cara memimpin gampang disesuaikan."
+  ],
   "fw": "greatboss",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4534,6 +5864,11 @@
   "rep": 1,
   "trap": "Kelihatannya supervisornya belum siap diberi tanggung jawab.",
   "why": "Orang tidak bisa bertanggung jawab atas hal yang tidak jelas. Manajer menetapkan target untuk tiap orang, membuat rapat mingguan yang rutin, dan mulai mengobrol empat mata dengan mereka setiap 90 hari.",
+  "jx": [
+   "Target, rapat rutin, dan obrolan 90 hari terasa hasilnya dalam beberapa bulan.",
+   "Tiga supervisor dari bagian berbeda terlibat, jadi beberapa bagian.",
+   "Kebiasaan baru gampang disesuaikan."
+  ],
   "fw": "greatboss",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4551,6 +5886,11 @@
   "rep": 1,
   "trap": "Kelihatannya supervisor seniornya yang terlalu sensitif.",
   "why": "Satu gaya tidak cocok untuk orang dengan kesiapan yang berbeda. Supervisor baru masih perlu diarahkan, sementara supervisor senior sudah bisa diberi keleluasaan.",
+  "jx": [
+   "Mengubah gaya memimpin terasa hasilnya dalam beberapa bulan.",
+   "Beberapa supervisor dari lini berbeda terlibat, jadi beberapa bagian.",
+   "Gaya memimpin gampang disesuaikan per orang."
+  ],
   "fw": "situational",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4568,6 +5908,11 @@
   "rep": 0,
   "trap": "Kelihatannya kepala toko barunya kurang mampu.",
   "why": "Kepala toko baru belum siap dilepas. Area manager mengarahkan dan mengecek mereka lebih sering dulu, lalu melepas mereka pelan-pelan saat mereka mulai mampu.",
+  "jx": [
+   "Mendampingi kepala toko baru butuh beberapa bulan.",
+   "Area manager dan beberapa toko terlibat, jadi beberapa bagian.",
+   "Tingkat pendampingan gampang diubah."
+  ],
   "fw": "situational",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4585,6 +5930,11 @@
   "rep": 1,
   "trap": "Kelihatannya operatornya yang kurang disiplin melapor.",
   "why": "Orang berhenti melapor sejak ada yang dimarahi karena jujur. Plant manager membalik kebiasaan itu: berterima kasih atas laporan yang datang lebih awal, dan membahas kesalahan untuk diperbaiki, bukan untuk mencari siapa yang salah.",
+  "jx": [
+   "Mengubah kebiasaan melapor butuh beberapa bulan.",
+   "Produksi, perawatan, dan gudang terlibat, jadi beberapa bagian.",
+   "Cara menanggapi laporan gampang diubah."
+  ],
   "fw": "safety",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4602,6 +5952,11 @@
   "rep": 1,
   "trap": "Kelihatannya cukup dengan menambah aturan wajib lapor.",
   "why": "Aturan tidak membuat orang berani bicara. Head of engineering memulai dengan mengakui kesalahannya sendiri, bertanya dengan pertanyaan terbuka, dan menanggapi kabar buruk dengan tenang.",
+  "jx": [
+   "Membangun rasa aman untuk melapor butuh beberapa bulan.",
+   "Engineering, QA, dan CS terlibat, jadi beberapa bagian.",
+   "Cara memimpin rapat gampang diubah."
+  ],
   "fw": "safety",
   "lvl": 1,
   "verdict": "Pegang"
@@ -4619,6 +5974,11 @@
   "rep": 0,
   "trap": "Kelihatannya cukup dengan mengulang pelatihannya.",
   "why": "Perubahan untuk seluruh perusahaan tidak cukup diumumkan dan dilatih sekali. Direksi perlu memimpinnya: menunjukkan kenapa harus berubah, menyingkirkan penghalang, merayakan toko yang berhasil, dan memasukkan cara baru ke penilaian kepala toko.",
+  "jx": [
+   "Perubahan sistem di seluruh toko berlaku bertahun-tahun.",
+   "Semua 60 toko terlibat, jadi seluruh perusahaan terdampak.",
+   "Cara memimpin perubahan bisa disesuaikan, walau repot."
+  ],
   "fw": "kotter",
   "lvl": 2,
   "verdict": "Pegang"
@@ -4636,6 +5996,11 @@
   "rep": 0,
   "trap": "Kelihatannya cukup tugas GM untuk melatih ulang staf.",
   "why": "Perubahan konsep menyangkut seluruh hotel dan berlaku bertahun-tahun. Owner perlu ikut memimpin perubahan ini bersama GM: menjelaskan alasannya, merangkul kepala bagian yang ragu, dan menunjukkan hasil-hasil awal.",
+  "jx": [
+   "Perubahan konsep hotel berlaku bertahun-tahun.",
+   "Tamu adalah pihak luar, dan seluruh hotel berubah.",
+   "Cara memimpin perubahan bisa disesuaikan, walau repot."
+  ],
   "fw": "kotter",
   "lvl": 2,
   "verdict": "Eskalasikan"
@@ -4653,6 +6018,11 @@
   "rep": 1,
   "trap": "Kelihatannya lebih cepat kalau langsung dijawab.",
   "why": "Kalau selalu dijawab, ia tidak akan belajar berpikir sendiri. CS senior balik bertanya: apa yang ingin dicapai, apa yang sudah dicoba, dan pilihan apa saja yang ada.",
+  "jx": [
+   "Membiasakan staf baru berpikir sendiri bisa dimulai dalam hitungan minggu.",
+   "Cukup tim CS. Satu tim.",
+   "Cara membimbing gampang diubah."
+  ],
   "fw": "grow",
   "lvl": 0,
   "verdict": "Pegang"
@@ -4670,6 +6040,11 @@
   "rep": 0,
   "trap": "Koordinator merasa harus langsung memberi solusi.",
   "why": "Tutor itulah yang paling kenal siswanya. Koordinator membimbingnya lewat pertanyaan supaya tutor menemukan sendiri rencana yang mau ia jalankan.",
+  "jx": [
+   "Membimbing satu tutor selesai dalam hitungan minggu.",
+   "Cukup koordinator dan tutor itu. Satu tim.",
+   "Cara membimbing gampang diubah."
+  ],
   "fw": "grow",
   "lvl": 0,
   "verdict": "Pegang"
@@ -4687,6 +6062,11 @@
   "rep": 1,
   "trap": "Kelihatannya cukup dengan menambah catatan di papan.",
   "why": "Informasi saat pergantian shift tidak sampai. Kepala dapur mengadakan huddle 10–15 menit di setiap pergantian shift: apa yang sudah selesai, apa yang belum, dan apa hambatannya.",
+  "jx": [
+   "Huddle di setiap pergantian shift terasa hasilnya dalam hitungan minggu.",
+   "Cukup tim dapur. Satu tim.",
+   "Cara huddle gampang diubah."
+  ],
   "fw": "huddle",
   "lvl": 0,
   "verdict": "Pegang"
@@ -4704,6 +6084,11 @@
   "rep": 1,
   "trap": "Kelihatannya petugasnya yang kurang teliti.",
   "why": "Prioritasnya tidak pernah disampaikan di awal hari. Supervisor gudang mengumpulkan tim selama 15 menit di awal shift untuk melihat daftar pesanan mendesak dan pembagian tugas hari itu.",
+  "jx": [
+   "Huddle pagi terasa hasilnya dalam hitungan minggu.",
+   "Cukup tim gudang. Satu tim.",
+   "Cara huddle gampang diubah."
+  ],
   "fw": "huddle",
   "lvl": 0,
   "verdict": "Pegang"
@@ -4721,6 +6106,11 @@
   "rep": 1,
   "trap": "Kelihatannya masalahnya ada di anak buah.",
   "why": "Supervisor perlu mulai dari dirinya sendiri: apakah targetnya jelas, apakah anak buah punya bekal yang cukup, dan apa yang bisa ia lakukan secara berbeda. Setelah itu, barulah ia membicarakan orang yang tetap tidak jalan.",
+  "jx": [
+   "Memperbaiki cara memimpin satu tim terasa hasilnya dalam hitungan minggu.",
+   "Cukup supervisor dan timnya. Satu tim.",
+   "Cara memimpin gampang diperbaiki."
+  ],
   "fw": "ownership",
   "lvl": 0,
   "verdict": "Pegang"
@@ -4738,6 +6128,11 @@
   "rep": 1,
   "trap": "Kelihatannya masalahnya memang di aplikasi.",
   "why": "Store leader berhenti mencari kambing hitam. Ia membandingkan cara kerja timnya dengan outlet lain, lalu memperbaiki hal-hal yang bisa ia kendalikan.",
+  "jx": [
+   "Memperbaiki cara kerja tim di outlet terasa hasilnya dalam hitungan minggu.",
+   "Cukup store leader dan timnya. Satu tim.",
+   "Cara kerja tim gampang diperbaiki."
+  ],
   "fw": "ownership",
   "lvl": 0,
   "verdict": "Pegang"
@@ -4755,8 +6150,57 @@
   "rep": 1,
   "trap": "Kelihatannya perlu atasan yang turun tangan menengahi.",
   "why": "Yang belum ada adalah percakapan langsung. Kepala gudang mengajak kepala sales bicara: menyebut faktanya, menyampaikan dugaannya, mendengarkan, lalu menyepakati aturan untuk pesanan mendadak.",
+  "jx": [
+   "Gesekan yang sudah berbulan-bulan butuh beberapa bulan untuk pulih.",
+   "Gudang dan sales adalah dua bagian, jadi beberapa bagian.",
+   "Kesepakatan baru gampang disesuaikan."
+  ],
   "fw": "hardtalk",
   "lvl": 1,
+  "verdict": "Pegang"
+ },
+ {
+  "id": 281,
+  "ind": "F&B",
+  "size": "Menengah",
+  "asker": "Manajer Marketing",
+  "al": 1,
+  "q": "Owner kedai bakso dengan 3 outlet meminta omzet naik 30% tahun depan. Selama ini, satu-satunya strategi marketing yang dipakai adalah diskon di hari-hari tertentu.",
+  "h": 1,
+  "b": 1,
+  "r": 0,
+  "rep": 0,
+  "trap": "Kelihatannya cukup dengan menambah hari diskon.",
+  "why": "Diskon hanya menyentuh satu jalur. Manajer marketing memetakan kelima jalur: mendatangkan pengunjung baru, membuat paket makan siang yang langsung dibeli, menawarkan tambahan minuman dan lauk, memberi kartu stempel untuk pelanggan tetap, dan memberi komisi untuk kantor yang memesan rombongan.",
+  "jx": [
+   "Rencana marketing dan hasilnya terasa beberapa bulan.",
+   "Marketing, ketiga outlet, dan dapur terlibat, jadi beberapa bagian.",
+   "Promo dan paket gampang diubah kalau tidak berhasil."
+  ],
+  "fw": "fiveways",
+  "lvl": 1,
+  "verdict": "Pegang"
+ },
+ {
+  "id": 282,
+  "ind": "Klinik Kecantikan",
+  "size": "Menengah",
+  "asker": "Direktur",
+  "al": 2,
+  "q": "Klinik kecantikan dengan 6 cabang ingin pendapatannya naik dua kali lipat dalam 3 tahun. Sejauh ini, satu-satunya rencana direksi adalah membuka cabang baru.",
+  "h": 2,
+  "b": 2,
+  "r": 1,
+  "rep": 0,
+  "trap": "Kelihatannya satu-satunya cara tumbuh adalah menambah cabang.",
+  "why": "Sebelum membuka cabang yang mahal, direksi melihat kelima jalur pertumbuhan: lebih banyak pasien baru, penawaran yang membuat calon pasien langsung booking, paket perawatan, membership untuk perawatan rutin, dan program referral. Pilihan jalur ini menentukan arah usaha bertahun-tahun.",
+  "jx": [
+   "Rencana menggandakan pendapatan dalam 3 tahun berarti dampaknya bertahun-tahun.",
+   "Pasien dan calon pasien adalah pihak luar, dan arah pertumbuhan seluruh klinik ikut ditentukan.",
+   "Pilihan jalur bisa disesuaikan setelah dicoba, walau repot. Membuka cabang baru jauh lebih mahal kalau salah."
+  ],
+  "fw": "fiveways",
+  "lvl": 2,
   "verdict": "Pegang"
  }
 ]
