@@ -190,7 +190,7 @@
   "why": "Driver lain pasti tahu hasilnya, jadi keputusan ini akan menjadi patokan gaji semua driver. Kepala operasional menyusun aturan gajinya, lalu owner menyetujuinya.",
   "jx": [
    "Keputusan ini akan jadi patokan gaji para driver selama beberapa bulan ke depan. Belum bertahun-tahun, karena aturan gaji bisa ditinjau setiap tahun.",
-   "Yang terlibat hanya tim driver dan atasannya. Driver lain memang ikut tahu hasilnya, tapi mereka masih satu tim.",
+   "Yang terlibat hanya tim driver dan atasannya. Driver lain memang ikut tahu hasilnya, tapi mereka masih satu bagian.",
    "Gaji yang sudah dinaikkan susah diturunkan lagi, jadi repot. Tapi aturan gajinya masih bisa disesuaikan, jadi belum termasuk keputusan yang mahal sekali."
   ],
   "fw": "ids",
@@ -256,7 +256,7 @@
   "why": "Kliennya kecil, dan aturannya sudah jelas: Head of Sales yang memutuskan.",
   "jx": [
    "Satu diskon untuk klien kecil selesai dalam satu transaksi. Dampaknya hitungan minggu.",
-   "Cukup sales dan Head of Sales yang memutuskan, sesuai aturan yang sudah ada. Satu tim.",
+   "Cukup sales dan Head of Sales yang memutuskan, sesuai aturan yang sudah ada. Satu bagian saja.",
    "Diskon yang sudah diberikan bisa jadi patokan klien itu, jadi agak repot ditarik. Tapi kliennya kecil, jadi belum susah."
   ],
   "fw": "nego",
@@ -454,7 +454,7 @@
   "why": "Kejadiannya baru sekali dalam setahun dan sistem sudah pulih. Tim engineering mencari sebabnya, dan CEO cukup membaca laporannya.",
   "jx": [
    "Server sudah pulih, dan ini kejadian pertama dalam setahun. Dampaknya selesai dalam hitungan hari.",
-   "Cukup tim engineering yang mencari sebabnya. Satu tim.",
+   "Cukup tim engineering yang mencari sebabnya. Satu bagian saja.",
    "Perbaikan teknisnya gampang dikoreksi kalau ternyata keliru."
   ],
   "fw": "aar",
@@ -762,7 +762,7 @@
   "why": "Aturannya sudah ada: sales manager boleh memberi diskon sampai 20%. Kalau CEO tetap ikut memeriksa, aturan itu jadi tidak berguna.",
   "jx": [
    "Satu diskon dalam batas wewenang selesai dalam satu transaksi. Dampaknya hitungan minggu.",
-   "Cukup tim sales yang memutuskan, sesuai aturan yang sudah ada. Satu tim.",
+   "Cukup tim sales yang memutuskan, sesuai aturan yang sudah ada. Satu bagian saja.",
    "Diskon dalam batas aturan gampang dikoreksi di transaksi berikutnya."
   ],
   "fw": "eisenhower",
@@ -806,7 +806,7 @@
   "why": "Ada dokter cadangan antarcabang, dan cara penugasannya sudah ada. Area manager yang mengurusnya.",
   "jx": [
    "Ada dokter cadangan, jadi penggantinya bisa ditugaskan dalam hitungan hari atau minggu.",
-   "Cukup area manager dan cabang itu yang mengatur. Satu tim.",
+   "Cukup area manager dan cabang itu yang mengatur. Satu bagian saja.",
    "Penugasan dokter cadangan gampang diubah lagi."
   ],
   "fw": "checklist",
@@ -916,7 +916,7 @@
   "why": "Prosedurnya sudah ada. HR yang memprosesnya, dan owner tidak perlu turun tangan.",
   "jx": [
    "Kasus satu karyawan bisa selesai dalam hitungan minggu sesuai prosedur.",
-   "Cukup HR yang memproses sesuai prosedur. Satu tim.",
+   "Cukup HR yang memproses sesuai prosedur. Satu bagian saja.",
    "Sanksi untuk karyawan, apalagi pemecatan, susah dibatalkan. Jadi repot kalau salah."
   ],
   "fw": "ids",
@@ -960,7 +960,7 @@
   "why": "Masalahnya satu tutor di satu kelas, dan gampang diperbaiki. Koordinator cabang yang mengurusnya.",
   "jx": [
    "Keluhan soal satu tutor bisa diselesaikan dalam hitungan minggu.",
-   "Cukup koordinator cabang dan tutor itu. Satu tim.",
+   "Cukup koordinator cabang dan tutor itu. Satu bagian saja.",
    "Teguran atau penyesuaian cara mengajar gampang dikoreksi."
   ],
   "fw": "complaint",
@@ -1070,7 +1070,7 @@
   "why": "Masalahnya kecil dan gampang diperbaiki. Admin cukup meminta affiliate itu merevisi kontennya.",
   "jx": [
    "Revisi konten satu affiliate selesai dalam hitungan hari.",
-   "Cukup admin affiliate yang meminta revisi. Satu tim.",
+   "Cukup admin affiliate yang meminta revisi. Satu bagian saja.",
    "Konten yang salah gampang diperbaiki."
   ],
   "fw": "checklist",
@@ -1114,7 +1114,7 @@
   "why": "Ini masalah harian, dan cadangannya ada. Supervisor langsung memakai mesin cadangan.",
   "jx": [
    "Mesin cadangan langsung bisa dipakai, jadi dampaknya hanya hari ini.",
-   "Cukup tim outlet itu. Satu tim.",
+   "Cukup tim outlet itu. Satu bagian saja.",
    "Memakai mesin cadangan gampang dibalikin."
   ],
   "fw": "eisenhower",
@@ -1158,7 +1158,7 @@
   "why": "Masalahnya di satu outlet, karena satu orang salah takar. Store leader cukup melatih ulang barista itu.",
   "jx": [
    "Melatih ulang satu barista selesai dalam hitungan hari.",
-   "Cukup tim di satu outlet itu. Satu tim.",
+   "Cukup tim di satu outlet itu. Satu bagian saja.",
    "Takaran yang salah gampang diperbaiki."
   ],
   "fw": "sdt",
@@ -1224,7 +1224,7 @@
   "why": "Ini kejadian harian yang gampang diperbaiki. Admin mengirim ulang paketnya dan mengabari pelanggan.",
   "jx": [
    "Paket bisa dikirim ulang hari ini juga.",
-   "Cukup tim gudang. Satu tim.",
+   "Cukup tim gudang. Satu bagian saja.",
    "Mengirim ulang paket gampang dilakukan."
   ],
   "fw": "5whys",
@@ -1268,7 +1268,7 @@
   "why": "Perubahannya bisa dikembalikan dengan satu klik, dan datanya jelas. Desainer bisa memutuskannya sendiri.",
   "jx": [
    "Perubahan warna tombol bisa dinilai dan diubah dalam hitungan minggu.",
-   "Cukup tim produk. Satu tim.",
+   "Cukup tim produk. Satu bagian saja.",
    "Warna tombol gampang dikembalikan, cukup dengan satu klik."
   ],
   "fw": "pdca",
@@ -1356,7 +1356,7 @@
   "why": "Ini pembatalan biasa. Revenue manager yang mengisi kembali kamar-kamar itu.",
   "jx": [
    "Pembatalan untuk minggu depan bisa diisi kembali dalam hitungan hari.",
-   "Cukup tim revenue dan reservasi. Satu tim.",
+   "Cukup tim revenue dan reservasi. Satu bagian saja.",
    "Harga dan promo untuk mengisi kamar gampang diubah."
   ],
   "fw": "pdca",
@@ -1708,7 +1708,7 @@
   "why": "Ini urusan kendaraan kerja. Supervisor sales dan bagian umum yang mengurusnya.",
   "jx": [
    "Motor bisa diganti atau diperbaiki dalam hitungan hari.",
-   "Cukup supervisor sales dan bagian umum. Satu tim.",
+   "Cukup supervisor sales dan bagian umum. Satu bagian saja.",
    "Mengganti motor kerja gampang diatur ulang."
   ],
   "fw": "eisenhower",
@@ -1862,7 +1862,7 @@
   "why": "Pekerjaan ini muncul setiap minggu dan polanya bisa dibuat. Owner cukup membuat template jadwal dan menunjuk satu kapten shift.",
   "jx": [
    "Jadwal shift disusun tiap minggu, jadi dampaknya hitungan minggu.",
-   "Cukup kedai itu dan 6 karyawannya. Satu tim.",
+   "Cukup kedai itu dan 6 karyawannya. Satu bagian saja.",
    "Template jadwal dan kapten shift gampang diganti kalau kurang pas."
   ],
   "fw": "checklist",
@@ -1928,7 +1928,7 @@
   "why": "Tokonya kecil dan hanya menyumbang 2% omzet. Manajer operasional cukup menghitung apakah toko itu masih untung.",
   "jx": [
    "Kenaikan service charge terasa beberapa bulan sampai toko itu dievaluasi. Bukan bertahun-tahun.",
-   "Cukup manajer operasional yang menghitung. Satu tim, karena tokonya hanya 2% omzet.",
+   "Cukup manajer operasional yang menghitung. Satu bagian saja, karena tokonya hanya 2% omzet.",
    "Hitungan untung toko kecil gampang dievaluasi ulang."
   ],
   "fw": "nego",
@@ -1950,7 +1950,7 @@
   "why": "Antrean Sabtu muncul terus. Kepala klinik membuat sistem janji temu atau menambah petugas di jam ramai.",
   "jx": [
    "Antrean Sabtu bisa diperbaiki dalam hitungan minggu.",
-   "Cukup tim klinik itu. Satu tim.",
+   "Cukup tim klinik itu. Satu bagian saja.",
    "Sistem janji temu atau tambahan petugas gampang diubah lagi."
   ],
   "fw": "5whys",
@@ -2038,7 +2038,7 @@
   "why": "Ini kejadian sekali. Store leader membalas ulasannya dan menegakkan standar kebersihan.",
   "jx": [
    "Satu ulasan buruk bisa dibalas dan ditangani dalam hitungan hari.",
-   "Cukup store leader di outlet itu. Satu tim.",
+   "Cukup store leader di outlet itu. Satu bagian saja.",
    "Membalas ulasan dan menegakkan standar kebersihan gampang dikoreksi."
   ],
   "fw": "complaint",
@@ -2082,7 +2082,7 @@
   "why": "Biayanya masih di dalam anggaran proyek. Project manager yang memutuskan.",
   "jx": [
    "Tambahan tukang hanya untuk mengejar jadwal, jadi dampaknya hitungan minggu.",
-   "Cukup tim proyek itu. Satu tim.",
+   "Cukup tim proyek itu. Satu bagian saja.",
    "Jumlah tukang gampang dikurangi lagi."
   ],
   "fw": "pdca",
@@ -2236,7 +2236,7 @@
   "why": "Mengganti katering kantor adalah urusan harian. Yang perlu dibereskan adalah aturan wewenangnya, karena aturan itu belum jelas.",
   "jx": [
    "Mengganti vendor katering selesai dalam hitungan minggu.",
-   "Cukup tim umum di anak perusahaan itu. Satu tim.",
+   "Cukup tim umum di anak perusahaan itu. Satu bagian saja.",
    "Vendor katering gampang diganti lagi."
   ],
   "fw": "checklist",
@@ -2258,7 +2258,7 @@
   "why": "Display-nya bisa dikembalikan besok. Supervisor yang memutuskan.",
   "jx": [
    "Display promo hanya untuk minggu ini, jadi dampaknya hitungan hari.",
-   "Cukup tim toko. Satu tim.",
+   "Cukup tim toko. Satu bagian saja.",
    "Display gampang dikembalikan besok."
   ],
   "fw": "pdca",
@@ -2302,7 +2302,7 @@
   "why": "Yang terkena cuma 20 dari 2.000 outlet. Salesman dan supervisor area yang menanggapinya.",
   "jx": [
    "Diskon pesaing di 20 outlet bisa ditanggapi dalam hitungan minggu.",
-   "Cukup salesman dan supervisor area. Satu tim.",
+   "Cukup salesman dan supervisor area. Satu bagian saja.",
    "Tanggapan di lapangan gampang disesuaikan."
   ],
   "fw": "pdca",
@@ -2346,7 +2346,7 @@
   "why": "Kesalahannya bisa diperbaiki sekarang. Kirim versi yang benar, minta maaf, lalu kabari atasan.",
   "jx": [
    "File yang benar bisa dikirim hari ini juga.",
-   "Cukup kamu dan timmu. Satu tim.",
+   "Cukup kamu dan timmu. Satu bagian saja.",
    "Mengirim ulang file gampang dilakukan, karena klien belum mencetaknya."
   ],
   "fw": "aar",
@@ -2412,7 +2412,7 @@
   "why": "Stok masih aman untuk sebulan. Bagian pembelian cukup memantaunya.",
   "jx": [
    "Stok aman sebulan, jadi keterlambatan seminggu hanya terasa hitungan minggu.",
-   "Cukup bagian pembelian. Satu tim.",
+   "Cukup bagian pembelian. Satu bagian saja.",
    "Jadwal pemesanan gampang disesuaikan."
   ],
   "fw": "eisenhower",
@@ -2566,7 +2566,7 @@
   "why": "Masalahnya muncul setiap bulan, tapi polanya jelas. Admin membuat pengingat otomatis dan langkah tindak lanjut.",
   "jx": [
    "Tagihan SPP berulang tiap bulan, dan pengingatnya bisa jalan dalam hitungan minggu.",
-   "Cukup admin keuangan. Satu tim.",
+   "Cukup admin keuangan. Satu bagian saja.",
    "Pengingat otomatis gampang diubah."
   ],
   "fw": "checklist",
@@ -2610,7 +2610,7 @@
   "why": "Genset tersedia, dan prosedurnya sudah ada. Supervisor shift yang menjalankannya.",
   "jx": [
    "Listrik padam 3 jam dan genset tersedia, jadi dampaknya hanya hari itu.",
-   "Cukup tim shift yang menjalankan genset. Satu tim.",
+   "Cukup tim shift yang menjalankan genset. Satu bagian saja.",
    "Prosedur genset gampang dijalankan dan dihentikan."
   ],
   "fw": "checklist",
@@ -2654,7 +2654,7 @@
   "why": "Masalahnya cuma satu AC. Chief engineer cukup mengganti unitnya, tidak perlu memperbaikinya lagi.",
   "jx": [
    "Mengganti unit AC selesai dalam hitungan hari.",
-   "Cukup tim engineering hotel. Satu tim.",
+   "Cukup tim engineering hotel. Satu bagian saja.",
    "Unit AC gampang diganti."
   ],
   "fw": "5whys",
@@ -2698,7 +2698,7 @@
   "why": "Kasusnya hanya menyangkut satu orang. HR dan kepala bagian yang mengeceknya.",
   "jx": [
    "Penyesuaian gaji satu orang akan terasa beberapa bulan sampai penilaian berikutnya.",
-   "Cukup HR dan kepala bagiannya. Satu tim.",
+   "Cukup HR dan kepala bagiannya. Satu bagian saja.",
    "Gaji yang sudah dinaikkan agak repot diturunkan lagi."
   ],
   "fw": "hardtalk",
@@ -2984,7 +2984,7 @@
   "why": "Bug-nya sudah ditemukan. IT memperbaikinya, dan CS memberi poin pengganti.",
   "jx": [
    "Bug bisa diperbaiki dan poin diganti dalam hitungan hari.",
-   "Cukup satu tim, yaitu IT yang memperbaiki bug. CS hanya membalas member, tanpa perlu keputusan antarbagian.",
+   "Cukup satu bagian, yaitu IT yang memperbaiki bug. CS hanya membalas member, tanpa perlu keputusan antarbagian.",
    "Poin pengganti gampang diberikan."
   ],
   "fw": "complaint",
@@ -3028,7 +3028,7 @@
   "why": "Masalahnya bisa diatur di tempat, misalnya dengan menyediakan titik tunggu driver. Store leader yang memegangnya.",
   "jx": [
    "Titik tunggu driver bisa diatur dalam hitungan hari.",
-   "Cukup tim outlet. Satu tim.",
+   "Cukup tim outlet. Satu bagian saja.",
    "Pengaturan tempat gampang diubah."
   ],
   "fw": "pdca",
@@ -3138,7 +3138,7 @@
   "why": "Ini keputusan teknis di dalam tim, dan pelanggan tidak terpengaruh. Engineering manager yang menimbangnya.",
   "jx": [
    "Pekerjaannya 2 bulan, jadi dampaknya beberapa bulan.",
-   "Cukup tim engineering, dan pengguna tidak merasakan bedanya. Satu tim.",
+   "Cukup tim engineering, dan pengguna tidak merasakan bedanya. Satu bagian saja.",
    "Pindah framework agak repot dibatalkan di tengah jalan, tapi tidak menyentuh pelanggan."
   ],
   "fw": "rocks",
@@ -3182,7 +3182,7 @@
   "why": "Pekerjaan ini muncul setiap minggu, dan polanya jelas. Kepala perawat memegangnya dengan template, dan owner cukup mengecek sekali.",
   "jx": [
    "Jadwal perawat disusun tiap minggu, jadi dampaknya hitungan minggu.",
-   "Cukup tim perawat di klinik itu. Satu tim.",
+   "Cukup tim perawat di klinik itu. Satu bagian saja.",
    "Template jadwal gampang diubah."
   ],
   "fw": "checklist",
@@ -3226,7 +3226,7 @@
   "why": "Mengatur urutan pengerjaan fitur adalah tugas manajer produk.",
   "jx": [
    "Mengatur urutan fitur dilakukan dalam hitungan minggu.",
-   "Cukup tim produk. Satu tim.",
+   "Cukup tim produk. Satu bagian saja.",
    "Urutan fitur gampang diubah lagi."
   ],
   "fw": "eisenhower",
@@ -3292,7 +3292,7 @@
   "why": "Mengatur shift adalah tugas supervisor.",
   "jx": [
    "Pindah shift satu orang terasa dalam hitungan minggu.",
-   "Cukup supervisor toko. Satu tim.",
+   "Cukup supervisor toko. Satu bagian saja.",
    "Jadwal shift gampang diatur ulang."
   ],
   "fw": "eisenhower",
@@ -3424,7 +3424,7 @@
   "why": "Ini transaksi rutin, dan pembayarannya dijamin bank. Tim ekspor yang mengurusnya.",
   "jx": [
    "Satu pesanan ekspor selesai dalam hitungan minggu.",
-   "Cukup tim ekspor. Satu tim.",
+   "Cukup tim ekspor. Satu bagian saja.",
    "Pembayarannya dijamin bank, jadi gampang diselesaikan."
   ],
   "fw": "checklist",
@@ -3446,7 +3446,7 @@
   "why": "Perubahannya masih dalam wewenang kepala gudang dan bisa dikembalikan.",
   "jx": [
    "Tata letak rak bisa diubah dalam hitungan hari.",
-   "Cukup tim gudang. Satu tim.",
+   "Cukup tim gudang. Satu bagian saja.",
    "Rak gampang dikembalikan ke posisi semula."
   ],
   "fw": "fives",
@@ -3490,7 +3490,7 @@
   "why": "Menentukan pelatihan untuk tim adalah tugas manajer.",
   "jx": [
    "Pelatihan dan hasilnya terasa beberapa bulan.",
-   "Cukup timmu sendiri. Satu tim.",
+   "Cukup timmu sendiri. Satu bagian saja.",
    "Pelatihan gampang diganti kalau tidak cocok."
   ],
   "fw": "ids",
@@ -3578,7 +3578,7 @@
   "why": "Ini pekerjaan rutin tim keamanan dan sales.",
   "jx": [
    "Menjawab kuesioner selesai dalam hitungan minggu.",
-   "Cukup tim keamanan dan sales untuk satu klien. Satu tim.",
+   "Cukup tim keamanan dan sales untuk satu klien. Satu bagian saja.",
    "Jawaban kuesioner gampang diperbaiki kalau keliru."
   ],
   "fw": "checklist",
@@ -3798,7 +3798,7 @@
   "why": "Masalahnya muncul setiap hari, dan polanya jelas. Manajer CS membuat template balasan, memasang chatbot, atau menambah admin.",
   "jx": [
    "Template balasan atau admin tambahan bisa jalan dalam hitungan minggu.",
-   "Cukup tim CS. Satu tim.",
+   "Cukup tim CS. Satu bagian saja.",
    "Template dan chatbot gampang diubah."
   ],
   "fw": "kanban",
@@ -3842,7 +3842,7 @@
   "why": "Tambahannya hanya sementara dan masih masuk anggaran. Area manager yang menyetujuinya.",
   "jx": [
    "Tambahan kasir hanya selama promo, jadi dampaknya hitungan minggu.",
-   "Cukup tim toko. Satu tim.",
+   "Cukup tim toko. Satu bagian saja.",
    "Kasir tambahan gampang dikurangi lagi."
   ],
   "fw": "eisenhower",
@@ -3886,7 +3886,7 @@
   "why": "Yang terdampak cuma 2 orang, dan mereka bisa dipindahkan ke lini lain. Production manager yang memegangnya.",
   "jx": [
    "Pemindahan 2 operator dan mesin barunya terasa beberapa bulan.",
-   "Cukup bagian produksi. Satu tim.",
+   "Cukup bagian produksi. Satu bagian saja.",
    "Penempatan operator gampang diatur ulang."
   ],
   "fw": "ids",
@@ -3930,7 +3930,7 @@
   "why": "Biayanya kecil, dan ini urusan rutin. Manajer operasional yang mencari vendornya.",
   "jx": [
    "Mencari vendor dan menjalankan aturan baru butuh beberapa bulan.",
-   "Cukup bagian operasional. Satu tim.",
+   "Cukup bagian operasional. Satu bagian saja.",
    "Vendor limbah gampang diganti."
   ],
   "fw": "process",
@@ -4040,7 +4040,7 @@
   "why": "Pekerjaan ini muncul setiap pagi. Kepala toko cukup melapor lewat catatan stok sederhana, dan owner melihat ringkasannya.",
   "jx": [
    "Cek stok dilakukan tiap pagi, dan catatan stok bisa jalan dalam hitungan minggu.",
-   "Cukup kepala toko. Satu tim.",
+   "Cukup kepala toko. Satu bagian saja.",
    "Cara melapor stok gampang diubah."
   ],
   "fw": "checklist",
@@ -4106,7 +4106,7 @@
   "why": "Ini cuma urusan format laporan. Admin yang membuatnya.",
   "jx": [
    "Format laporan baru bisa dibuat dalam hitungan hari.",
-   "Cukup admin. Satu tim.",
+   "Cukup admin. Satu bagian saja.",
    "Format laporan gampang diubah."
   ],
   "fw": "checklist",
@@ -4150,7 +4150,7 @@
   "why": "Biayanya kecil, dan tool-nya bisa diganti lagi. Manajer tim yang memutuskan.",
   "jx": [
    "Mengganti tool selesai dalam hitungan minggu.",
-   "Cukup tim itu sendiri. Satu tim.",
+   "Cukup tim itu sendiri. Satu bagian saja.",
    "Tool gampang diganti lagi."
   ],
   "fw": "pdca",
@@ -4194,7 +4194,7 @@
   "why": "Kontennya tidak viral dan tidak menyinggung. Wali kelas cukup mengobrol dengan siswa-siswa itu.",
   "jx": [
    "Konten parodi ringan cukup dibahas dalam hitungan hari.",
-   "Cukup wali kelas dan siswanya. Satu tim.",
+   "Cukup wali kelas dan siswanya. Satu bagian saja.",
    "Obrolan dengan siswa gampang dilanjutkan atau dikoreksi."
   ],
   "fw": "eisenhower",
@@ -4238,7 +4238,7 @@
   "why": "Sesekali boleh. Kalau sudah rutin, artinya belum ada kapten yang siap. Tugas owner adalah menyiapkan orang itu.",
   "jx": [
    "Kebiasaan turun tangan saat ramai terjadi tiap hari, dan menyiapkan kapten bisa dimulai dalam hitungan minggu.",
-   "Cukup tim dapur di outlet itu. Satu tim.",
+   "Cukup tim dapur di outlet itu. Satu bagian saja.",
    "Menunjuk dan melatih kapten gampang diatur ulang."
   ],
   "fw": "sdt",
@@ -4304,7 +4304,7 @@
   "why": "Paketnya bulanan dan bisa diturunkan lagi. Ini masih wewenang tim.",
   "jx": [
    "Paket bulanan, jadi dampaknya hitungan minggu.",
-   "Cukup tim DevOps. Satu tim.",
+   "Cukup tim DevOps. Satu bagian saja.",
    "Paket gampang diturunkan lagi."
   ],
   "fw": "pdca",
@@ -4326,7 +4326,7 @@
   "why": "Harganya sama, dan mereknya bisa diganti lagi. Supervisor yang memutuskan.",
   "jx": [
    "Mengganti sabun selesai dalam hitungan minggu.",
-   "Cukup tim housekeeping. Satu tim.",
+   "Cukup tim housekeeping. Satu bagian saja.",
    "Merek sabun gampang diganti lagi."
   ],
   "fw": "pdca",
@@ -4370,7 +4370,7 @@
   "why": "Pertanyaan ini muncul setiap hari, dan polanya jelas. Daftar harga resmi dan wewenang supervisor sales bisa menggantikan peran owner.",
   "jx": [
    "Pertanyaan harga muncul tiap hari, dan daftar harga resmi bisa jalan dalam hitungan minggu.",
-   "Cukup tim sales dan supervisornya. Satu tim.",
+   "Cukup tim sales dan supervisornya. Satu bagian saja.",
    "Daftar harga gampang diperbarui."
   ],
   "fw": "checklist",
@@ -4458,7 +4458,7 @@
   "why": "Pekerjaan ini muncul setiap hari, dan polanya jelas. Pakai aplikasi kasir dan minta kepala cabang mengecek kas setiap hari. Owner cukup melihat ringkasan mingguan.",
   "jx": [
    "Cek kas harian dan aplikasi kasir bisa jalan dalam hitungan minggu.",
-   "Cukup kepala cabang. Satu tim.",
+   "Cukup kepala cabang. Satu bagian saja.",
    "Cara cek kas gampang diubah."
   ],
   "fw": "cashctl",
@@ -4502,7 +4502,7 @@
   "why": "Masalahnya satu orang, baru dua minggu, dan gampang diperbaiki. Kepala mekanik bicara langsung dengannya. Owner baru dilibatkan kalau perlu sanksi.",
   "jx": [
    "Teguran untuk satu mekanik selesai dalam hitungan minggu.",
-   "Cukup kepala mekanik. Satu tim.",
+   "Cukup kepala mekanik. Satu bagian saja.",
    "Teguran gampang diikuti dengan perbaikan."
   ],
   "fw": "sbi",
@@ -4590,7 +4590,7 @@
   "why": "Aturannya sudah ada, dan syaratnya terpenuhi. Kasir senior memutuskan dan mencatatnya.",
   "jx": [
    "Tempo 2 minggu, jadi dampaknya hitungan minggu.",
-   "Cukup kasir senior sesuai aturan. Satu tim.",
+   "Cukup kasir senior sesuai aturan. Satu bagian saja.",
    "Tempo kecil sesuai aturan gampang dikelola."
   ],
   "fw": "checklist",
@@ -4678,7 +4678,7 @@
   "why": "Barangnya rutin, pemasoknya sama, dan nilainya kecil. Perawat senior bisa langsung memesan.",
   "jx": [
    "Pesan ulang barang rutin selesai dalam hitungan hari.",
-   "Cukup perawat senior. Satu tim.",
+   "Cukup perawat senior. Satu bagian saja.",
    "Jadwal pemesanan gampang disesuaikan."
   ],
   "fw": "cashctl",
@@ -4722,7 +4722,7 @@
   "why": "Untungnya tetap tebal, dan ada pemasok lain. Kepala toko membandingkan dan memutuskan.",
   "jx": [
    "Membandingkan pemasok selesai dalam hitungan minggu.",
-   "Cukup kepala toko. Satu tim.",
+   "Cukup kepala toko. Satu bagian saja.",
    "Pemasok gampang diganti, karena ada dua pilihan lain."
   ],
   "fw": "pdca",
@@ -4766,7 +4766,7 @@
   "why": "Angkanya masih normal. Mandor mencatatnya dan menjalankan prosedur kandang.",
   "jx": [
    "Dua ayam mati adalah angka normal, dan urusannya selesai hari itu.",
-   "Cukup mandor kandang. Satu tim.",
+   "Cukup mandor kandang. Satu bagian saja.",
    "Prosedur kandang gampang dijalankan."
   ],
   "fw": "checklist",
@@ -4832,7 +4832,7 @@
   "why": "Pekerjaan ini muncul setiap bulan, dan polanya jelas. Buat panduan penilaian, lalu delegasikan ke satu tutor senior. Owner cukup mengecek beberapa lembar sesekali.",
   "jx": [
    "Koreksi tes berjalan tiap bulan, dan panduan penilaian bisa dibuat dalam hitungan minggu.",
-   "Cukup owner dan satu tutor senior. Satu tim.",
+   "Cukup owner dan satu tutor senior. Satu bagian saja.",
    "Panduan penilaian gampang diubah."
   ],
   "fw": "checklist",
@@ -4876,7 +4876,7 @@
   "why": "Kejadiannya sekali, dan prosedurnya sudah ada. Tim cabang dan IT yang menangani, sementara kepala cabang memastikan laporannya lengkap.",
   "jx": [
    "ATM sudah pulih dalam hari yang sama.",
-   "Cukup tim cabang dan IT untuk satu kejadian. Satu tim.",
+   "Cukup tim cabang dan IT untuk satu kejadian. Satu bagian saja.",
    "Penanganan keluhan gampang dikoreksi."
   ],
   "fw": "complaint",
@@ -5096,7 +5096,7 @@
   "why": "Targetnya masih bisa dikejar dengan shift tambahan. Supervisor mengatur jadwal, dan site manager memantau target.",
   "jx": [
    "Produksi bisa dikejar dalam bulan yang sama, jadi dampaknya hitungan minggu.",
-   "Cukup tim di lokasi tambang. Satu tim.",
+   "Cukup tim di lokasi tambang. Satu bagian saja.",
    "Jadwal shift gampang diatur ulang."
   ],
   "fw": "eisenhower",
@@ -5140,7 +5140,7 @@
   "why": "Preminya kecil dibanding total premi. Manajer klaim mengecek ulang klaimnya sesuai aturan.",
   "jx": [
    "Mengecek ulang satu klaim selesai dalam hitungan minggu.",
-   "Cukup tim klaim. Satu tim.",
+   "Cukup tim klaim. Satu bagian saja.",
    "Keputusan klaim yang sudah diambil agak repot diubah, karena menyangkut aturan."
   ],
   "fw": "retention",
@@ -5250,7 +5250,7 @@
   "why": "Masalahnya di satu tim, dan bisa diperbaiki. Manajer mencari sebabnya bersama tech lead.",
   "jx": [
    "Memperbaiki cara kerja satu tim butuh beberapa bulan.",
-   "Cukup tim engineering itu dan manajernya. Satu tim.",
+   "Cukup tim engineering itu dan manajernya. Satu bagian saja.",
    "Perbaikan cara kerja gampang dikoreksi."
   ],
   "fw": "fishbone",
@@ -5404,7 +5404,7 @@
   "why": "Melayani klien adalah kerja level Technical. Tugas barumu adalah membagi klien ke tim, melatih mereka, dan memegang target tim.",
   "jx": [
    "Membagi klien ke tim dan mulai melatih mereka bisa dimulai dalam hitungan minggu.",
-   "Cukup kamu dan timmu. Satu tim.",
+   "Cukup kamu dan timmu. Satu bagian saja.",
    "Pembagian klien gampang diatur ulang."
   ],
   "fw": "sdt",
@@ -5470,7 +5470,7 @@
   "why": "Kalau dibiarkan, usaha tidak akan terdampak apa-apa. Direktur tidak perlu memikirkannya; panitia yang mengurus.",
   "jx": [
    "Desain undangan selesai dalam hitungan hari.",
-   "Cukup panitia acara. Satu tim.",
+   "Cukup panitia acara. Satu bagian saja.",
    "Desain gampang dibuat ulang."
   ],
   "fw": "eisenhower",
@@ -5668,7 +5668,7 @@
   "why": "Masalahnya bukan di orangnya. Kepala mekanik mengatur supaya setiap alat punya tempat tetap yang diberi label, lalu mengeceknya sebentar setiap Sabtu.",
   "jx": [
    "Menata alat selesai dalam hitungan minggu.",
-   "Cukup tim mekanik. Satu tim.",
+   "Cukup tim mekanik. Satu bagian saja.",
    "Tata letak alat gampang diubah."
   ],
   "fw": "fives",
@@ -5690,7 +5690,7 @@
   "why": "Masalahnya ada di tata letak area kerja di satu cabang. Kepala cabang memisahkan raknya, memberi label, dan membiasakan cara itu sampai jadi kebiasaan.",
   "jx": [
    "Memisahkan rak selesai dalam hitungan hari.",
-   "Cukup tim di cabang itu. Satu tim.",
+   "Cukup tim di cabang itu. Satu bagian saja.",
    "Tata letak rak gampang diubah."
   ],
   "fw": "fives",
@@ -5756,7 +5756,7 @@
   "why": "Terlalu banyak pekerjaan yang dikerjakan bersamaan. Pasang papan Antre–Dikerjakan–Selesai dan batasi 2–3 kartu per orang.",
   "jx": [
    "Papan kerja bisa dipasang dan terasa hasilnya dalam hitungan minggu.",
-   "Cukup tim desain. Satu tim.",
+   "Cukup tim desain. Satu bagian saja.",
    "Cara kerja dengan papan gampang diubah."
   ],
   "fw": "kanban",
@@ -5778,7 +5778,7 @@
   "why": "Alurnya ada di satu tim kecil. Admin memasang papan alur berkas, lalu setiap pagi melihat berkas mana yang macet.",
   "jx": [
    "Papan alur berkas bisa jalan dalam hitungan minggu.",
-   "Cukup tim kecil di klinik itu. Satu tim.",
+   "Cukup tim kecil di klinik itu. Satu bagian saja.",
    "Alur berkas gampang diatur ulang."
   ],
   "fw": "kanban",
@@ -5800,7 +5800,7 @@
   "why": "Tegur sekarang, sebelum menjadi kebiasaan. Sebutkan situasinya, perilakunya, dan dampaknya ke pelanggan, lalu tanyakan apa yang sedang terjadi.",
   "jx": [
    "Teguran untuk satu kasir selesai dalam hitungan hari.",
-   "Cukup supervisor dan kasir itu. Satu tim.",
+   "Cukup supervisor dan kasir itu. Satu bagian saja.",
    "Teguran gampang diikuti dengan perbaikan."
   ],
   "fw": "sbi",
@@ -5822,7 +5822,7 @@
   "why": "Ini teguran untuk satu orang di satu tim, dan atasan langsungnya adalah orang yang paling tepat. Sebutkan situasi, perilaku, dan dampaknya: anak buahnya ikut tidak memakai helm. Kalau masih berulang setelah ditegur, barulah masalahnya naik.",
   "jx": [
    "Teguran untuk satu mandor selesai dalam hitungan hari.",
-   "Cukup atasan langsung dan mandor itu. Satu tim.",
+   "Cukup atasan langsung dan mandor itu. Satu bagian saja.",
    "Teguran gampang diikuti dengan perbaikan."
   ],
   "fw": "sbi",
@@ -6020,7 +6020,7 @@
   "why": "Kalau selalu dijawab, ia tidak akan belajar berpikir sendiri. CS senior balik bertanya: apa yang ingin dicapai, apa yang sudah dicoba, dan pilihan apa saja yang ada.",
   "jx": [
    "Membiasakan staf baru berpikir sendiri bisa dimulai dalam hitungan minggu.",
-   "Cukup tim CS. Satu tim.",
+   "Cukup tim CS. Satu bagian saja.",
    "Cara membimbing gampang diubah."
   ],
   "fw": "grow",
@@ -6042,7 +6042,7 @@
   "why": "Tutor itulah yang paling kenal siswanya. Koordinator membimbingnya lewat pertanyaan supaya tutor menemukan sendiri rencana yang mau ia jalankan.",
   "jx": [
    "Membimbing satu tutor selesai dalam hitungan minggu.",
-   "Cukup koordinator dan tutor itu. Satu tim.",
+   "Cukup koordinator dan tutor itu. Satu bagian saja.",
    "Cara membimbing gampang diubah."
   ],
   "fw": "grow",
@@ -6064,7 +6064,7 @@
   "why": "Informasi saat pergantian shift tidak sampai. Kepala dapur mengadakan huddle 10–15 menit di setiap pergantian shift: apa yang sudah selesai, apa yang belum, dan apa hambatannya.",
   "jx": [
    "Huddle di setiap pergantian shift terasa hasilnya dalam hitungan minggu.",
-   "Cukup tim dapur. Satu tim.",
+   "Cukup tim dapur. Satu bagian saja.",
    "Cara huddle gampang diubah."
   ],
   "fw": "huddle",
@@ -6086,7 +6086,7 @@
   "why": "Prioritasnya tidak pernah disampaikan di awal hari. Supervisor gudang mengumpulkan tim selama 15 menit di awal shift untuk melihat daftar pesanan mendesak dan pembagian tugas hari itu.",
   "jx": [
    "Huddle pagi terasa hasilnya dalam hitungan minggu.",
-   "Cukup tim gudang. Satu tim.",
+   "Cukup tim gudang. Satu bagian saja.",
    "Cara huddle gampang diubah."
   ],
   "fw": "huddle",
@@ -6108,7 +6108,7 @@
   "why": "Supervisor perlu mulai dari dirinya sendiri: apakah targetnya jelas, apakah anak buah punya bekal yang cukup, dan apa yang bisa ia lakukan secara berbeda. Setelah itu, barulah ia membicarakan orang yang tetap tidak jalan.",
   "jx": [
    "Memperbaiki cara memimpin satu tim terasa hasilnya dalam hitungan minggu.",
-   "Cukup supervisor dan timnya. Satu tim.",
+   "Cukup supervisor dan timnya. Satu bagian saja.",
    "Cara memimpin gampang diperbaiki."
   ],
   "fw": "ownership",
@@ -6130,7 +6130,7 @@
   "why": "Store leader berhenti mencari kambing hitam. Ia membandingkan cara kerja timnya dengan outlet lain, lalu memperbaiki hal-hal yang bisa ia kendalikan.",
   "jx": [
    "Memperbaiki cara kerja tim di outlet terasa hasilnya dalam hitungan minggu.",
-   "Cukup store leader dan timnya. Satu tim.",
+   "Cukup store leader dan timnya. Satu bagian saja.",
    "Cara kerja tim gampang diperbaiki."
   ],
   "fw": "ownership",

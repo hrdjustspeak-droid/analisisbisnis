@@ -381,7 +381,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div class="qgrid" role="table" aria-label="Tiga pertanyaan dan jawabannya per level">
       <div class="krow qhead" role="row"><span role="columnheader" class="kq0"><span class="sr">Pertanyaan</span></span><span role="columnheader" class="h0">Technical</span><span role="columnheader" class="h1">Managerial</span><span role="columnheader" class="h2">Strategist</span></div>
       <div class="krow" role="row"><span role="rowheader" class="qq">Kalau dibiarkan, dampaknya terasa sampai kapan?</span><span role="cell" class="c0">Beberapa hari atau minggu</span><span role="cell" class="c1">Beberapa bulan</span><span role="cell" class="c2">Bertahun-tahun</span></div>
-      <div class="krow" role="row"><span role="rowheader" class="qq">Siapa saja yang terdampak?</span><span role="cell" class="c0">Satu tim saja</span><span role="cell" class="c1">Beberapa bagian</span><span role="cell" class="c2">Seluruh perusahaan &amp; pihak luar</span></div>
+      <div class="krow" role="row"><span role="rowheader" class="qq">Siapa saja yang terdampak?</span><span role="cell" class="c0">Satu bagian saja</span><span role="cell" class="c1">Beberapa bagian</span><span role="cell" class="c2">Seluruh perusahaan &amp; pihak luar</span></div>
       <div class="krow" role="row"><span role="rowheader" class="qq">Kalau keputusannya salah, bisa dibalikin?</span><span role="cell" class="c0">Bisa, gampang</span><span role="cell" class="c1">Bisa, tapi repot</span><span role="cell" class="c2">Susah atau mahal</span></div>
     </div>
     <p class="note" style="margin:12px 0 0">Pihak luar = pelanggan besar, mitra, investor, atau pemerintah. Termasuk juga kalau nasib usaha ikut dipertaruhkan. Susah = mahal, butuh waktu lama, atau jadi patokan untuk keputusan berikutnya.</p>
@@ -451,7 +451,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div class="qrow"><div class="lab"><b>Kalau hal ini dibiarkan terus, dampaknya akan terasa sampai kapan?</b></div>
       <div class="seg stack-sm" data-k="h"><button data-v="0">Beberapa hari atau minggu</button><button data-v="1">Beberapa bulan</button><button data-v="2">Bertahun-tahun</button></div></div>
     <div class="qrow"><div class="lab"><b>Siapa saja yang terdampak?</b><span>Pihak luar = pelanggan besar, mitra, investor, atau pemerintah. Termasuk juga kalau nasib usaha ikut dipertaruhkan.</span></div>
-      <div class="seg stack-sm" data-k="b"><button data-v="0">Satu tim saja</button><button data-v="1">Beberapa bagian</button><button data-v="2">Seluruh perusahaan &amp; pihak luar</button></div></div>
+      <div class="seg stack-sm" data-k="b"><button data-v="0">Satu bagian saja</button><button data-v="1">Beberapa bagian</button><button data-v="2">Seluruh perusahaan &amp; pihak luar</button></div></div>
     <div class="qrow"><div class="lab"><b>Kalau keputusannya ternyata salah, apakah masih bisa dibalikin?</b><span>Susah = mahal, butuh waktu lama, atau jadi patokan untuk keputusan berikutnya.</span></div>
       <div class="seg stack-sm" data-k="r"><button data-v="0">Bisa, gampang</button><button data-v="1">Bisa, tapi repot</button><button data-v="2">Susah atau mahal</button></div></div>
     <div class="qrow"><div class="lab"><b>Jadi, apa yang sebaiknya kamu lakukan?</b><span id="askLab"></span></div>
@@ -508,7 +508,7 @@ kbd{font:12px ui-monospace,monospace;background:var(--track);border-radius:4px;p
     <div class="qrow aParam"><div class="lab"><b>Kalau hal ini dibiarkan terus, dampaknya akan terasa sampai kapan?</b></div>
       <div><div class="seg stack-sm" data-a="h"><button data-v="0">Beberapa hari atau minggu</button><button data-v="1">Beberapa bulan</button><button data-v="2">Bertahun-tahun</button></div></div></div>
     <div class="qrow aParam"><div class="lab"><b>Siapa saja yang terdampak?</b><span>Pihak luar = pelanggan besar, mitra, investor, atau pemerintah. Termasuk juga kalau nasib usaha ikut dipertaruhkan.</span></div>
-      <div><div class="seg stack-sm" data-a="b"><button data-v="0">Satu tim saja</button><button data-v="1">Beberapa bagian</button><button data-v="2">Seluruh perusahaan &amp; pihak luar</button></div></div></div>
+      <div><div class="seg stack-sm" data-a="b"><button data-v="0">Satu bagian saja</button><button data-v="1">Beberapa bagian</button><button data-v="2">Seluruh perusahaan &amp; pihak luar</button></div></div></div>
     <div class="qrow aParam"><div class="lab"><b>Kalau keputusannya ternyata salah, apakah masih bisa dibalikin?</b><span>Susah = mahal, butuh waktu lama, atau jadi patokan untuk keputusan berikutnya.</span></div>
       <div><div class="seg stack-sm" data-a="r"><button data-v="0">Bisa, gampang</button><button data-v="1">Bisa, tapi repot</button><button data-v="2">Susah atau mahal</button></div></div></div>
     <div class="qrow aParam"><div class="lab"><b>Apakah masalah ini terus berulang?</b></div>
@@ -594,7 +594,7 @@ const L = ['Technical','Managerial','Strategist'];
 const LC = ['var(--op)','var(--man)','var(--str)'];
 const LCI = ['var(--op-ink)','var(--man-ink)','var(--str-ink)'];
 const PN = {h:'Lama dampak',b:'Yang terdampak',r:'Bisa dibalikin'};
-const OPT = {h:['Beberapa hari atau minggu','Beberapa bulan','Bertahun-tahun'], b:['Satu tim saja','Beberapa bagian','Seluruh perusahaan & pihak luar'], r:['Bisa, gampang','Bisa, tapi repot','Susah atau mahal']};
+const OPT = {h:['Beberapa hari atau minggu','Beberapa bulan','Bertahun-tahun'], b:['Satu bagian saja','Beberapa bagian','Seluruh perusahaan & pihak luar'], r:['Bisa, gampang','Bisa, tapi repot','Susah atau mahal']};
 const VL = {Delegasikan:'Delegasikan', Pegang:'Selesaikan sendiri', Eskalasikan:'Naikkan ke atasan', Lepaskan:'Lepaskan'};
 const KEY = 'plm-history-v1';
 
@@ -821,7 +821,7 @@ const escH=s=>String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt
 // Gambar SVG: titik asal di kiri bawah, zona berbentuk L bertingkat.
 const MX0=70, MW=86, MY0=232, MH=64;              // asal sumbu, lebar & tinggi tiap tingkat
 const mx=n=>MX0+n*MW, my_=n=>MY0-n*MH;
-const MAP_XT=['Satu tim|saja','Beberapa|bagian','Perusahaan &|pihak luar'];
+const MAP_XT=['Satu bagian|saja','Beberapa|bagian','Perusahaan &|pihak luar'];
 const MAP_YT=['Beberapa|hari/minggu','Beberapa|bulan','Bertahun-|tahun'];
 function zonePath(k){ // bentuk L untuk level k
   if(k===0) return `M${mx(0)} ${my_(0)}H${mx(1)}V${my_(1)}H${mx(0)}Z`;
