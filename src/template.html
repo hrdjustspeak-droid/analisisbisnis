@@ -1294,8 +1294,8 @@ let fwLvl=null; try{ const v=localStorage.getItem('plm-fw-lvl'); if(v!==null) fw
 if(![0,1,2].includes(fwLvl)) fwLvl = [0,1,2].includes(audit.my) ? audit.my : 1;
 // menu dulu, kartu setelah dipilih: satu pilihan per layar
 let fwView=null; // null = menu; {type:'q'|'cat', key}
-function fwCardHTML(c,q){ return `<details class="fwcard" id="fw-${c.id}"><summary><div><div class="fq">${esc(q.label)}${c.deleg?' · untuk delegasi':''}</div><div class="fn">${esc(c.name)}</div><div class="fg">${esc(c.tag)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(c)}</details>`; }
-function fwTopicHTML(t){ const other=t.lvls.filter(l=>l!==fwLvl).map(l=>L[l]); return `<details class="fwcard" id="fw-${t.id}"><summary><div>${other.length?`<div class="fq">Juga di level ${other.join(', ')}</div>`:''}<div class="fn">${esc(t.name)}</div><div class="fg">Framework: ${esc(t.tool)}</div></div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(t)}</details>`; }
+function fwCardHTML(c,q){ return `<details class="fwcard" id="fw-${c.id}"><summary><div><div class="fq">${esc(q.label)}${c.deleg?' · untuk delegasi':''}</div><div class="fn">${esc(c.name)}</div><div class="fg">${esc(c.tag)}</div>${c.note?`<div class="note" style="margin-top:4px">${esc(c.note)}</div>`:''}</div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(c)}</details>`; }
+function fwTopicHTML(t){ const other=t.lvls.filter(l=>l!==fwLvl).map(l=>L[l]); return `<details class="fwcard" id="fw-${t.id}"><summary><div>${other.length?`<div class="fq">Juga di level ${other.join(', ')}</div>`:''}<div class="fn">${esc(t.name)}</div><div class="fg">Framework: ${esc(t.tool)}</div>${t.note?`<div class="note" style="margin-top:4px">${esc(t.note)}</div>`:''}</div><span class="chev" aria-hidden="true">›</span></summary>${fwBody(t)}</details>`; }
 const fwTopicsAt=(cat,l)=>FW.topics.filter(t=>t.cat===cat&&t.lvls.includes(l));
 function fwRender(){
   document.querySelectorAll('#fwLvl button').forEach(b=>{ const on=+b.dataset.v===fwLvl; b.classList.toggle('sel', on); b.classList.toggle('vb', on); });

@@ -359,7 +359,7 @@
    "id": "doors",
    "lvl": 2,
    "q": "putuskan",
-   "name": "One-way vs two-way door + Pre-mortem (bayangkan keputusannya sudah gagal, lalu cari sebabnya)",
+   "name": "One-way vs two-way door + Pre-mortem",
    "tag": "Kenali keputusan yang tidak bisa diulang",
    "when": "Kamu menghadapi keputusan besar, misalnya kontrak panjang, investasi, atau membuka dan menutup lini usaha.",
    "steps": [
@@ -377,7 +377,8 @@
    "fitA": "Keputusan sekali jalan",
    "whenA": "Keputusan besar",
    "exampleA": "Kontrak 10 tahun",
-   "trapA": "Semua dianggap besar"
+   "trapA": "Semua dianggap besar",
+   "note": "Note: pre-mortem adalah cara berpikir dengan membayangkan bahwa keputusan ini sudah gagal, lalu mencari apa saja penyebabnya sebelum keputusan diambil."
   },
   {
    "id": "jtbd",
